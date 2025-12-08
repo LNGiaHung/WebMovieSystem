@@ -1,0 +1,340 @@
+[
+  {
+    "text": "Cốt chuyện dễ đoán, không có nhiều bất ngờ, thông điệp ý nghĩa, diễn viên vào vai xuất sắc, cả bộ phim không có cái gì là lật mặt, cứ tưởng là cuối phim sẽ có một cú twist, nm cái kết có hậu quá cũng k muốn, phải thêm yếu tố lật mặt bất ngờ đọng lại ức chế cho ng xem mới hấp dẫn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cốt chuyện",
+        "start": 0,
+        "end": 10,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "thông điệp",
+        "start": 44,
+        "end": 54,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 64,
+        "end": 73,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc,",
+        "start": 82,
+        "end": 91
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ đoán,",
+        "start": 11,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "không có nhiều bất ngờ,",
+        "start": 20,
+        "end": 43
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 55,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "5/10, phim không quá đặc sắc, các chi tiết cấu tạo nhân vật không rõ ràng, nội dung còn lõng lẽo chưa có tính liên kết. Không đẩy được tấn bi kịch lên cao trào nên k cảm xúc lắm nhưng mà ghi nhận nét diễn của tiktoker Tín Nguyễn. Mọi người có thể xem để ủng hộ điện ảnh nước nhà",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "5/10,",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "role": "OPINION",
+        "text": "không quá đặc sắc,",
+        "start": 11,
+        "end": 29
+      },
+      {
+        "role": "ASPECT",
+        "text": "chi tiết cấu tạo nhân vật",
+        "start": 34,
+        "end": 59,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "không rõ ràng,",
+        "start": 60,
+        "end": 74
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 75,
+        "end": 83,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lõng lẽo chưa có tính liên kết.",
+        "start": 88,
+        "end": 119
+      },
+      {
+        "role": "OPINION",
+        "text": "k cảm xúc",
+        "start": 164,
+        "end": 173
+      },
+      {
+        "role": "ASPECT",
+        "text": "nét diễn của tiktoker Tín Nguyễn.",
+        "start": 196,
+        "end": 229,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Tên phim không phù hợp với nội dung phim. Cách xây dựng nhân vật người mẹ quá hoàn hảo, hoàn hảo đến mức không thực tế. Có bà mẹ cái như thần như thánh giải quyết đc hết chuyện cho đám con...blabla. Chỉ cần xem nửa tập là đã biết phần còn lại có gì luôn. Hơi giống mì ăn liền, sau này sẽ còn ra Lật mặt +99 để hút máu nữa",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Tên phim",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "không phù hợp",
+        "start": 9,
+        "end": 22
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật người mẹ",
+        "start": 56,
+        "end": 73,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "hoàn hảo, hoàn hảo đến mức không thực tế.",
+        "start": 78,
+        "end": 119
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 74,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim rất ý nghĩa và tuyệt vời, viết về một nhóm người yếu thế trong xã hội mà ít khi được mọi người quan tâm: đó là người cao tuổi. Bộ phim khắc hoạ tâm lí của bà Hai quá xuất sắc, là một người ấm áp giàu tình cảm, minh mẫn. Đặc biệt Lý Hải còn lồng ghép rất tốt những trải nghiệm về văn hoá, cuộc sống và con người của cả 3 miền bắc trung nam. Quá thật, quá đời thường, nhưng cực kì sâu sắc. Một bộ phim đề tài gia đình quá xuất sắc  ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời,",
+        "start": 27,
+        "end": 37
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 432,
+        "end": 440
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay và ý nghĩa vừa hài hước vừa cảm động mọi người nên xem. Cảm nhận khi xem xong mình cảm thấy thương ba mẹ hãy quý trọng quan tâm yêu thương ba mẹ và bên cạnh chăm sóc ba mẹ khi còn có thể",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước cảm động",
+        "start": 28,
+        "end": 49
+      },
+      {
+        "role": "MODALITY",
+        "text": "vừa vừa",
+        "start": 24,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Giật mình thon thót cảm động mọi người nên đi xem nha đi với bạn hoặc ngy mình đi 1 mình nên hơi hoảng",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Giật mình",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 20,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Sợ m.n không tin chứ phim cắt hết cảnh nên xem không hiểu nội dung, âm thanh hù chủ yếu nội dung k chặt chẽ lỏng lẻo. Kết xàm kh giải quyết được nút thắc của phim như con mẹ tt ông bsi,  lần đầu tiên coi phim dở như v",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 68,
+        "end": 76,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "hù",
+        "start": 77,
+        "end": 79
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 88,
+        "end": 96,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lỏng lẻo.",
+        "start": 108,
+        "end": 117
+      },
+      {
+        "role": "OPINION",
+        "text": "k chặt chẽ",
+        "start": 97,
+        "end": 107
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kết",
+        "start": 118,
+        "end": 121,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "xàm",
+        "start": 122,
+        "end": 125
+      }
+    ]
+  },
+  {
+    "text": "Nhiều pha giật gân.  Ace nào yếu tim ko nên xem nhé ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "giật gân.",
+        "start": 10,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "Vào xem Phim mà k có 1 ai trong rạp xem cũng rén nhưng mà phim hay đẩy cao trào vs hay bị hù. Nhận xét về chị Việt Hương quá là hy sinh vì nghệ thuật luôn",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 63,
+        "end": 66
+      },
+      {
+        "role": "OPINION",
+        "text": "bị hù.",
+        "start": 87,
+        "end": 93
+      },
+      {
+        "role": "ASPECT",
+        "text": "chị Việt Hương",
+        "start": 106,
+        "end": 120,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hy sinh vì nghệ thuật",
+        "start": 128,
+        "end": 149
+      }
+    ]
+  },
+  {
+    "text": "Bản thân mình thấy hay vs sợ, hù nhiều nha",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ,",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "role": "OPINION",
+        "text": "hù nhiều",
+        "start": 30,
+        "end": 38
+      },
+      {
+        "role": "HOLDER",
+        "text": "Bản thân mình",
+        "start": 0,
+        "end": 13
+      }
+    ]
+  }
+]

@@ -1,0 +1,383 @@
+[
+  {
+    "text": "Tôi đã khóc rất nhiều, bộ phim đáng với số tiền mà mik bỏ ra, các bạn nên đi xem, bộ phim tuyệt vời, cảm động, hài hước, đã xem nhiều lần mà vẫn thấy hay",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mik",
+        "start": 51,
+        "end": 54
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng với số tiền",
+        "start": 31,
+        "end": 47
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời,",
+        "start": 90,
+        "end": 100
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm",
+        "start": 101,
+        "end": 104
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 111,
+        "end": 120
+      }
+    ]
+  },
+  {
+    "text": "Đúng chất của người mình, giấu cảm xúc ít bày tỏ nên dễ bị mọi ng hiểu lầm. Kết mang lại câu chuyện thật xúc động. Thể hiện tâm lý con người âm thầm qua cách bày tỏ.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kết",
+        "start": 76,
+        "end": 79,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "động.",
+        "start": 109,
+        "end": 114
+      }
+    ]
+  },
+  {
+    "text": "Xem nhiều phim Việt gần đây và nhận ra LGVM vẫn là chân ái. Phim chạm đến cảm xúc của mình thật sự khiến mình bỏ qua những lỗi về tình tiết phim. Phim vừa hài, vừa cảm động, vừa nhân văn ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hài,",
+        "start": 155,
+        "end": 159
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động,",
+        "start": 164,
+        "end": 173
+      },
+      {
+        "role": "OPINION",
+        "text": "nhân văn",
+        "start": 178,
+        "end": 186
+      }
+    ]
+  },
+  {
+    "text": "9/10, nhưng diễn xuất hay quá nên mình rate tối đa nha",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "9/10,",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 12,
+        "end": 21,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 22,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Phim hay! Ý nghĩa và đáng xem. Diễn viên diễn xuất quá xuất sắc, kịch bản hay & nhạc phim gây nhiều cảm xúc!",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay!",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "Ý nghĩa",
+        "start": 10,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem.",
+        "start": 21,
+        "end": 30
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 31,
+        "end": 40,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn xuất xuất sắc,",
+        "start": 41,
+        "end": 64
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 51,
+        "end": 54
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 65,
+        "end": 73,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 80,
+        "end": 89,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 74,
+        "end": 77
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm xúc!",
+        "start": 100,
+        "end": 108
+      }
+    ]
+  },
+  {
+    "text": "quá hay luôn á tr coi mà vừa chời vừa khoac cảm động nói k nên lời diễn viên ok kịch bản quá hay luôn á tr , coi mà đã con mắt mấy phim ma viet nam mình đóng cx k thua kém j mấy nước ngoài luôn á",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên kịch bản",
+        "start": 67,
+        "end": 88,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 44,
+        "end": 52
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 93,
+        "end": 96
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 89,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "text": "Phim hay cực kì luôn á, nó cảm động lắm mà gây cấn với k đoán dc kết cục luôn, nói chung là 10/10 nha mấy b oiii, hãy tin tui đii",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực kì",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 27,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "10/10",
+        "start": 92,
+        "end": 97
+      }
+    ]
+  },
+  {
+    "text": "Cảnh quay cx khá mượt, ý nghĩa. Cốt chuyện và cái kết xem giữa phim là bản thân mk cx tự nghĩ ra đc kết quả và mối liên hệ của các nv trong phim.  Đáng xem nha. 8₫",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cảnh quay",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "mượt,",
+        "start": 17,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa.",
+        "start": 23,
+        "end": 31
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 13,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cốt chuyện",
+        "start": 32,
+        "end": 42,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 46,
+        "end": 53,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "8₫",
+        "start": 160,
+        "end": 162
+      }
+    ]
+  },
+  {
+    "text": "Đáng để xem lắm luôn á, má nào dễ khóc như mình thì nên cân nhắc , anh Tuấn thì vai nào cũng đẹp trai kkk, còn chú Hoai Linh thì ko có gì để nói, về kĩ thuật mọi thứ liên quan đến diễn thì rất chỉn chu..",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Đáng để xem",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ thuật",
+        "start": 149,
+        "end": 157,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn",
+        "start": 180,
+        "end": 184,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "chỉn chu..",
+        "start": 193,
+        "end": 203
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay, ý nghĩa vùa bi vừa hài rất đáng để xem cùng gia đình .Tuấn Trấn và Chú Hoài Linh đóng cảm xúc nhân vật rất đỉnh, rất chân thật, nhiều cú twist bất ngờ ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 14,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "bi hài",
+        "start": 26,
+        "end": 36
+      },
+      {
+        "role": "MODALITY",
+        "text": "vùa vừa",
+        "start": 22,
+        "end": 32
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh,",
+        "start": 121,
+        "end": 126
+      },
+      {
+        "role": "OPINION",
+        "text": "chân thật,",
+        "start": 131,
+        "end": 141
+      },
+      {
+        "role": "ASPECT",
+        "text": "cú twist",
+        "start": 148,
+        "end": 156,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "bất ngờ",
+        "start": 157,
+        "end": 164
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 108,
+        "end": 116,
+        "emotion": "optimism"
+      }
+    ]
+  }
+]

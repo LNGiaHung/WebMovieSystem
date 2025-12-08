@@ -1,0 +1,319 @@
+[
+  {
+    "text": "Phim thuộc thể loại chill chill nghe nhạc đồ á, nhạc phim hay cực nha, nghe rất bắt tai, cảm động. Must try",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "chill chill",
+        "start": 20,
+        "end": 31
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 48,
+        "end": 57,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 58,
+        "end": 61
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực",
+        "start": 62,
+        "end": 65
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 76,
+        "end": 79
+      },
+      {
+        "role": "OPINION",
+        "text": "bắt tai,",
+        "start": 80,
+        "end": 88
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động.",
+        "start": 89,
+        "end": 98
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim anime cảm xúc, nhẹ nhàng và đậm chất âm nhạc. Câu chuyện truyền cảm hứng về kết nối, ước mơ và sức mạnh từ những bài hát. Hình ảnh đẹp, thông điệp ý nghĩa, phù hợp với những ai yêu thích Vocaloid và anime chữa lành.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim anime",
+        "start": 4,
+        "end": 17,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm xúc,",
+        "start": 18,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng",
+        "start": 27,
+        "end": 36
+      },
+      {
+        "role": "OPINION",
+        "text": "đậm chất âm nhạc.",
+        "start": 40,
+        "end": 57
+      },
+      {
+        "role": "ASPECT",
+        "text": "Câu chuyện",
+        "start": 58,
+        "end": 68,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "truyền cảm hứng",
+        "start": 69,
+        "end": 84
+      },
+      {
+        "role": "ASPECT",
+        "text": "Hình ảnh",
+        "start": 134,
+        "end": 142,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 143,
+        "end": 147
+      },
+      {
+        "role": "ASPECT",
+        "text": "thông điệp",
+        "start": 148,
+        "end": 158,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 159,
+        "end": 167
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 168,
+        "end": 175
+      }
+    ]
+  },
+  {
+    "text": "Nhạc phim phải nói cực hayy, nghe đến đâu nổi da gà đến đấy. Phim thì khỏi phải bàn, ý nghĩa mà ai hiểu mới cảm nhận được rõ hết từng tình tiết từ cao trào đến lúc tĩnh lặng. Nên đi coi với gia đình, đặc biệt là ông bà hay cha mẹ đã từng tham gia kháng chiến.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 0,
+        "end": 9,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "hayy,",
+        "start": 23,
+        "end": 28
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 61,
+        "end": 65,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "khỏi phải bàn,",
+        "start": 70,
+        "end": 84
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 85,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim thực sự khơi dậy niềm tự hào dân tộc, kích thích sự tò mò, tìm hiểu của khán giả sau khi xem xong bộ phim, mọi người nên tìm hiểu sơ qua về địa đạo Củ Chi để xem đỡ bỡ ngỡ nhé. Nhạc phim cực kì hay, lồng ghép cải lương vào hợp lý. Thường Thái Hoà sẽ là spotlight những ko, Quang Tuấn mới là vai diễn đỉnh nhất. Mình nghĩ phim sẽ cuốn hơn nếu có mạch kể chuyện liên kết hơn, vì vài đoạn cắt cảnh phi tuyến tính nên cảm giác hơi bối rối ko hiểu chuyện gì đang xảy ra",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 4,
+        "end": 11,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "khơi dậy",
+        "start": 20,
+        "end": 28
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 189,
+        "end": 198,
+        "emotion": "surprise"
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực kì",
+        "start": 199,
+        "end": 205
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 206,
+        "end": 210
+      },
+      {
+        "role": "ASPECT",
+        "text": "Quang Tuấn",
+        "start": 285,
+        "end": 295,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh nhất.",
+        "start": 312,
+        "end": 322
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn cắt cảnh",
+        "start": 393,
+        "end": 406,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "phi tuyến tính",
+        "start": 407,
+        "end": 421
+      }
+    ]
+  },
+  {
+    "text": "Phim cảm động, thể hiện được khá rõ sự vất vả của cha ông ta đã hi sinh vì tổ quốc như thế nào. Cảm thấy được mình sinh ra ở Việt Nam là 1 niềm tự hào, cảm nhận được “ ĐỘC LẬP- TỰ DO- HẠNH PHÚC” nó trân quý thế nào. Dù có 1 số bạn nói phim không hay nhưng mình thấy, dù ít hay nhiều, đã đủ để cho các bạn nhìn được họ đã giành lại hoà bình bằng mạng sống của mình như thế nào",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động,",
+        "start": 5,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "thể hiện khá rõ",
+        "start": 15,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "text": "Phim này khá là hay nếu xét về khía cạnh khai thác lịch sử và chiến tranh nhưng chưa thực sự thấy đc hết sự tàn khốc của cuộc chiến. Và thực sự thì nếu khai thác sâu hơn thì bộ phim này nó sẽ ổn hơn ấy vì phim nó ít cảnh quay về cuộc chiến quá mà chỉ tập trung khai thác về cuộc sống khó khăn của ng lính ấy. Nhưng phim nó vẫn nhìn thấy đc 1 phần cuộc sống khó khăn và chiến tranh khốc liệt của cuộc chiến tranh chống lại quân Mỹ của nhân dân ở phòng tuyến quan trọng này. Cảm ơn vì ông cha ta đã quyết tử cho Tổ quốc quyết sinh",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim này",
+        "start": 0,
+        "end": 8,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 16,
+        "end": 19
+      },
+      {
+        "role": "ASPECT",
+        "text": "khai thác lịch sử",
+        "start": 41,
+        "end": 58,
+        "emotion": "sadness"
+      },
+      {
+        "role": "ASPECT",
+        "text": "chiến tranh",
+        "start": 62,
+        "end": 73,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa thực sự thấy đc hết",
+        "start": 80,
+        "end": 104
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 205,
+        "end": 209,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "ít cảnh quay",
+        "start": 213,
+        "end": 225
+      }
+    ]
+  }
+]

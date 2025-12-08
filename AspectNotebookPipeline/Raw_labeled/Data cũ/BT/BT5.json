@@ -1,0 +1,447 @@
+[
+  {
+    "text": "Movie nói về hành trình vượt chông gai của 33 anh tài. Thông qua đó được trải nghiệm nhiều cung bậc cảm xúc khác nhau. Đồng thời được một lần nữa trải nghiệm được cảm xúc của buổi concert",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Movie",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Đã đi xem đến vài lần mà cảm xúc vẫn rưng rưng khi xem phim. Có niềm vui nỗi buồn nhưng trên hết là cho chúng ta hiểu được vì sao chương trình thành công và được yêu quý đến thế, vì sao các \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"anh tài\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" lại luôn nhắc đến ATVNCG với 2 từ \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"gia đình\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\". Họ đã yêu quý, trân trọng và hết mình với nhau và với khán giả như thế nào",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "chương trình",
+        "start": 130,
+        "end": 142,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "thành công",
+        "start": 143,
+        "end": 153
+      }
+    ]
+  },
+  {
+    "text": "Nch cx đáng xem và đã rơi nc mắt vì thương Mai thương cả chính bản thân mình nữa. Sau khi xem tui đữ rút ra đc kn đó là: đell tin thằng nào hết và yêu bản thân mk nhiều vào đừng sống vì ai hãy sống vì chính mình",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 7,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "Đọc rất nhiều bài reviee khen chê đủ cả trên mạng rồi. Giờ đi xem thấy phim hay hơn mình nghĩ nhiều. Phim có đủ yếu tố tình cảm, đời thường, lang mạn. Điểm trừ là một vài đoạn kịch tính ko cần thiết như cảnh mấy bà hóa ma, hoặc cách ghép nhạc 1 số chỗ chưa ổn.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 71,
+        "end": 75,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 76,
+        "end": 79
+      },
+      {
+        "role": "ASPECT",
+        "text": "yếu tố",
+        "start": 112,
+        "end": 118,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "một vài đoạn",
+        "start": 163,
+        "end": 175,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 238,
+        "end": 242,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn.",
+        "start": 257,
+        "end": 260
+      },
+      {
+        "role": "MODALITY",
+        "text": "chưa",
+        "start": 252,
+        "end": 256
+      }
+    ]
+  },
+  {
+    "text": "Mỗi cá nhân sẽ có những trãi nghiệm khác nhau về nội dung phim, vì mỗi người sinh ra đều trong mọi hoàn cảnh rất khác. Mình cảm thấy phim hay khi cha của nhân vật Mai là chú Việt Anh đóng sẽ hay hơn, Trấn Thành đóng mình thấy vẫn còn nét giả trong ánh mắt nhẫn tâm đó khi nhận tiền ép con.Cuộc sống đúng là sẽ muôn màu hơn khi xem phim này! Cảm ơn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 49,
+        "end": 57,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 133,
+        "end": 137,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 138,
+        "end": 141
+      }
+    ]
+  },
+  {
+    "text": "Công nhận ông Thành làm đạo diễn thì phim nào cũng hay. Xem phim thấy đáng đồng tiền, ko chê vào đâu được. Mà cũng công nhận phim được truyền thông tốt thật. Phim mình cho 9 điểm thôi. Người khó khóc như mình thì phim chưa thể làm mình khóc được :)))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "đạo diễn",
+        "start": 24,
+        "end": 32,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 60,
+        "end": 64,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay luôn. Mình đã xem 3 lần với các bạn mình và thấy ấn tượng nhất ở những phân khúc có lời thoại của nhân vật cô Đào, chị Mai, ông Hoàng, thực tế nhất phim. Còn lại các diễn viên cũng đã diễn rất tròn vai và chân thực nhất, từng miếng hài nhẹ nhàng, giải trí rải rác xuyên suốt phim sẽ không khiến nội dung bị nhàm chán. Phim hội tụ những gương mặt thân quen, dàn nghệ sĩ diễn viên gạo cội và các diễn viên trẻ thực lực đã tạo nên một siêu phẩm dịp tết này. Rất đáng để trải nghiệm!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "phân khúc",
+        "start": 84,
+        "end": 93,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 111,
+        "end": 119,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 179,
+        "end": 188,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "chân thực",
+        "start": 218,
+        "end": 227
+      },
+      {
+        "role": "ASPECT",
+        "text": "miếng hài",
+        "start": 239,
+        "end": 248,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng,",
+        "start": 249,
+        "end": 259
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 308,
+        "end": 316,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhàm chán.",
+        "start": 320,
+        "end": 330
+      },
+      {
+        "role": "MODALITY",
+        "text": "không",
+        "start": 296,
+        "end": 301
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 382,
+        "end": 391,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Với mình đây là bộ phim lấy đi nước mắt của mình nhiều nhất, xem xong là mắt tui sưng vì khóc quá nhiều kkk, giờ đang viết cái này tui cũng chạy nước mắt. Nhiều người qtam chuyện tình cảm Mai&Sâu, chứ t quá đau lòng cho số phận Mai và con Mai. Chỉ những ai sinh ra không được 1 gia đình trọn vẹn mới hiểu được Nỗi Đau, Tổn Thương, Tụi Thân, Đau Khổ, Khao Khát Hạnh Phúc của Mai và sự hiểu chuyện đến đau lòng của Bình Minh, nó đau lắm. Haha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 16,
+        "end": 23,
+        "emotion": "sadness"
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 44,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Mai xem hay nha mn!!! 1 bộ phim không quá xuất sắc nhưng thật sự là đáng suy ngẫm, kiểu về nhà e cứ bứt rứt suy mãi về Mai với cái kết ấy. đoạn đầu thì hài lắm nhưng mạch phim khá nhanh, đôi chỗ còn chưa thật sự rõ ràng nhưng tổng thể thì ổn rồi, chuyện tình Mai và Sâu “Sâu Đậm” y như cái tên danh bạ Mai đặt cho Dương. mọi người nên ra rạp trải nghiệm nhé ạ e tự thấy đây là bộ phim hay nhất của Trấn Thành!!  PAD với Tuấn Trần đẹp thật sự luôn ýyyyyy ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 24,
+        "end": 31,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 42,
+        "end": 50
+      },
+      {
+        "role": "MODALITY",
+        "text": "không quá",
+        "start": 32,
+        "end": 41
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 127,
+        "end": 134,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn đầu",
+        "start": 139,
+        "end": 147,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "mạch phim",
+        "start": 166,
+        "end": 175,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tổng thể",
+        "start": 226,
+        "end": 234,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Phim thật sự rất hay,đến nỗi mình phải đi xem lại lần thứ 2.Quá xuất sắc,trao truốt từ mặt hình ảnh đến nội dung,phim đem đến cho mình cảm giác rất thật và khó tả.Dù Mai đã trải qua nhiều sóng gió trong cuộc đời,dù đã gặp đúng người nhưng sai thời điểm,…Nhưng nhờ đó mà giờ đây Mai đã có một tương lai vô tuyệt vời nhờ biết bỏ lại quá khứ đằng sau và tiến bước hằng ngày bằng những nỗ lực không ngừng,mình tin mai sẽ tìm được một mái ấm hạnh phúc trong tương lai",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,đến",
+        "start": 17,
+        "end": 24
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 13,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 91,
+        "end": 99,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung,phim",
+        "start": 104,
+        "end": 117,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Theo góc nhìn riêng bản thân thì thấy phim nói về những xung đột như xã hội, gia đình, đồng nghiệp, tình yêu...Và quan trọng là Phụ Nữ thì tốt nhất vẫn nên dựa vào chính mình. Độc Lập Kinh Tế, Tự Do, rồi sẽ Hạnh Phúc",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "bản thân",
+        "start": 20,
+        "end": 28
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 38,
+        "end": 42,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Ai trải đời rồi thì sẽ thấy bộ phim rất thực tế, hôn nhân phải môn đăng hộ đối, thiếu người yêu ko chết, thiếu tiền mới chết, lgbt bị coi thường, ai cũng có thể bán mình kể cả gia đình, bỏ rác nhà ng khác là vấn đề muôn thuở ở sg, đi làm thì hơn nó là nó ganh  cái kết rất đúng luôn, nếu thành đôi thì cuộc sống quá dễ dàng, thành công trong cs là cái kết thoả đáng cho Mai",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 28,
+        "end": 35,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "thực tế,",
+        "start": 40,
+        "end": 48
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 36,
+        "end": 39
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 347,
+        "end": 354,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "thoả đáng",
+        "start": 355,
+        "end": 364
+      }
+    ]
+  },
+  {
+    "text": "Thật ra xem xong bị lặng đi 1 hồi lâu mới viết được đánh giá đó ạ , tại sao lại có 1 người con gái khổ đến vậy chứ ! Đáng xem nha cả nhà , đừng yêu cầu quá cao ở 1 bộ phim .  Xem để trân trọng hơn hiện tại , để thấy đâu đó cuộc sống của mình vẫn đang rất ổn hơn bao người.Phim diễn viên diễn thì khỏi bàn rồi ! Từ DV chính đến cả những vai nhỏ đều rất đạt . Đáng xem",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Đáng xem",
+        "start": 117,
+        "end": 125
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 164,
+        "end": 171,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 276,
+        "end": 285,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đạt",
+        "start": 351,
+        "end": 354
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 347,
+        "end": 350
+      }
+    ]
+  },
+  {
+    "text": "thấy phim này đứng về khía cạnh của single mom, kiểu giống bắt ctay vì k môn đăng hộ đối và quá khứ k sạch sẽ , quýnh lộn đã mắt zl :)))) mình mới 18 nên cũng chưa hiểu sâu lắm về bộ phim này, mình cảm thấy phim Nhabanu nó bùng nổ hơn đối với mình  nhưng các bộ phim của TT thì phản ánh hiện thực rất nhiều , ỗn áp đấy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim Nhabanu",
+        "start": 207,
+        "end": 219,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim này",
+        "start": 5,
+        "end": 13,
+        "emotion": "optimism"
+      }
+    ]
+  }
+]

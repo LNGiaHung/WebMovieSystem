@@ -1,0 +1,252 @@
+[
+  {
+    "text": "sáng nay phim khá hay và lầy lắm … đáng thử xem nha",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "lầy",
+        "start": 25,
+        "end": 28
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 9,
+        "end": 13,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Phim xứng đáng bỏ tiền ra rạp xem, cách tạo nút thắt và cách giải quyết hợp lý. Nhiều người nhận xét là nhạc nhiều thì nhạc nhiều thiệt nhưng mà hayyyy mà . Phim xứng đáng được ủng hộ nha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 104,
+        "end": 108,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hayyyy",
+        "start": 145,
+        "end": 151
+      },
+      {
+        "role": "OPINION",
+        "text": "xứng đáng",
+        "start": 162,
+        "end": 171
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, dễ hiểu. Phim cho mọi lứa tuổi nhưng hầu hết rạp mình xem là các bé nhỏ. Mình cũng dẫn em mình đi xem. Nội dung quay quang cuộc phiêu lưu của Dế Mèn. Hậu kì tốt. Đánh giá cực ca",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu.",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 100,
+        "end": 104
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 113,
+        "end": 121,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Hậu kì",
+        "start": 160,
+        "end": 166,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt.",
+        "start": 167,
+        "end": 171
+      }
+    ]
+  },
+  {
+    "text": "ấn tượng. nếu t là trẻ con t nhất định sẽ mê tít mất thôi. mn nên xem thử ạ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ấn tượng.",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 14,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "kịch bản của phim không rõ ràng, không rõ phim hướng tới cái gì, thông điệp gì, hay chỉ là phô bày trình độ làm phim hoạt hình của người Việt Nam mà thôi, thỉnh thoảng chèn vào mấy đoạn r",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 0,
+        "end": 8,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "không rõ ràng,",
+        "start": 18,
+        "end": 32
+      },
+      {
+        "role": "OPINION",
+        "text": "phô bày trình độ",
+        "start": 91,
+        "end": 107
+      }
+    ]
+  },
+  {
+    "text": "Cốt truyện ổn áp, nhạc hay, lời hát rap nhưng nghe rất rõ lời, trẻ em dễ theo dõi. Riêng mình thấy chưa ấn tượng về âm lượng ở rạp, âm lượng bé làm mình không thấy cuốn vào bộ phim cho lắ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện",
+        "start": 0,
+        "end": 10,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 18,
+        "end": 22,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "lời hát rap",
+        "start": 28,
+        "end": 39,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn áp,",
+        "start": 11,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 23,
+        "end": 27
+      },
+      {
+        "role": "OPINION",
+        "text": "rõ lời,",
+        "start": 55,
+        "end": 62
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 51,
+        "end": 54
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 89,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "text": "Mình đã kì vọng rất nhiều về hoạt hình VN nhưng sau khi coi thì nhận ra đây chỉ là một bộ phim rỗng tuếch, tầm thường, coi thường iq người xem. Thà coi quảng cáo còn có nội dung hơn.",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "OPINION",
+        "text": "rỗng tuếch,",
+        "start": 95,
+        "end": 106
+      },
+      {
+        "role": "OPINION",
+        "text": "tầm thường,",
+        "start": 107,
+        "end": 118
+      }
+    ]
+  },
+  {
+    "text": "Nhìn có vẻ hay nè. Nếu được trải nghiệm tại rạp sẽ thích biết bao hì hì",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 11,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "text": "Phí hết tiền đi xem,nếu Tô Hoài còn sống chc ông sẽ thất vòng lắm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "thất vòng",
+        "start": 52,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, ê hay từ trong truyện ra ngoài đời lun á trời, tuyệt cà là vời",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      }
+    ]
+  }
+]

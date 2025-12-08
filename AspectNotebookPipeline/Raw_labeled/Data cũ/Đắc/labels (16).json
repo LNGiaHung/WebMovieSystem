@@ -1,0 +1,347 @@
+[
+  {
+    "text": "Coi film mà mà tưởng coi film hài k chứ!ha ha",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 30,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Cốt truyện thì rời rạc!mọi thứ diễn ra hầu như đoán được trước hết",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện",
+        "start": 0,
+        "end": 10,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "rời rạc!mọi",
+        "start": 15,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "đoán được trước hết",
+        "start": 47,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "text": "Phim dài lê thê hù suốt coi xong nhức đầu chả hiểu kiểu gì",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "dài lê thê",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "nhức đầu chả hiểu",
+        "start": 33,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "Trời oi . E bỏ đi về k phải vì dở mà là em quá SỢ mn oi. . Yếu vía như e xem thêm tí nữa chắc e ói e xĩu ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "SỢ",
+        "start": 47,
+        "end": 49
+      },
+      {
+        "role": "HOLDER",
+        "text": "E",
+        "start": 10,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "text": "Bữa tui đi coi 1 mình, tui thấy hay vãi luôn á, ai chê coi lại bản thân dùm cái, diễn xuất của chị như đỉnh vãi, quá hy sinh vì nghệ thuật luôn",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "tui",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 32,
+        "end": 35
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 81,
+        "end": 90,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 103,
+        "end": 107
+      },
+      {
+        "role": "OPINION",
+        "text": "hy sinh vì nghệ thuật",
+        "start": 117,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "text": "Chưa đủ wow, kịch bản bị dài dòng, hù nhiều và liên tục, khúc cao trago cảm xúc cũng được nhưng mà không đủ để cứu cả bộ phim. Nhiều nhân vật xuất hiện làm loãng mạch phim.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 13,
+        "end": 21,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "dài dòng,",
+        "start": 25,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "hù nhiều liên tục,",
+        "start": 35,
+        "end": 56
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc cao trago",
+        "start": 57,
+        "end": 71,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm xúc",
+        "start": 72,
+        "end": 79
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật xuất hiện",
+        "start": 133,
+        "end": 151,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "loãng mạch phim.",
+        "start": 156,
+        "end": 172
+      }
+    ]
+  },
+  {
+    "text": "Coi giải trí thử cảm giác mạnh thì oke. Mình dễ dãi chấm 7đ :)))",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 40,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí",
+        "start": 4,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "text": "Hay điênnn, xem mà giật mình không biết bao nhiêu lần",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "MODALITY",
+        "text": "điênnn,",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 19,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Phim cũng ổn, hù nhiều, diễn xuất hay, có cốt chuyện nhưng khá nhanh, cũng nên thử nếu cuộc sống thiếu sự hù doạ nha mn :))). DV chính diễn đạt lắm lun!!",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "role": "OPINION",
+        "text": "hù",
+        "start": 14,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 24,
+        "end": 33,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt chuyện",
+        "start": 42,
+        "end": 52,
+        "emotion": "fear"
+      },
+      {
+        "role": "ASPECT",
+        "text": "DV chính",
+        "start": 126,
+        "end": 134,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 34,
+        "end": 38
+      },
+      {
+        "role": "OPINION",
+        "text": "khá nhanh,",
+        "start": 59,
+        "end": 69
+      },
+      {
+        "role": "OPINION",
+        "text": "hù doạ",
+        "start": 106,
+        "end": 112
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn đạt",
+        "start": 135,
+        "end": 143
+      }
+    ]
+  },
+  {
+    "text": "Phim đầu tư kịp bản hay, mang yếu tố tâm linh Việt Nam, rất hay các bạn nên trải nghiệm ở rạp",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịp bản",
+        "start": 12,
+        "end": 19,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 20,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "tâm linh",
+        "start": 37,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "Các bộ phim mình xem , thấy bộ film này ý nghĩa nhất luôn , về 2 vk Ck cứ bàn Hoài về film . Tư duy ngược khiến ng xem phải ngẫm . Hay lắm mọi người phải đi xem nha",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 40,
+        "end": 47
+      },
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 131,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "text": "Phim quá tệ!!! Bộ phim ma dở nhất từng xem. Dài dòng, lạm dụng jump-scare, ko nêu được vấn để và cách giải quyết. Nhiều cục sạn to, ko logic. Rất rất tệ!!!",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "tệ!!!",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "Dài dòng,",
+        "start": 44,
+        "end": 53
+      },
+      {
+        "role": "OPINION",
+        "text": "lạm dụng jump-scare,",
+        "start": 54,
+        "end": 74
+      },
+      {
+        "role": "OPINION",
+        "text": "sạn to,",
+        "start": 124,
+        "end": 131
+      },
+      {
+        "role": "OPINION",
+        "text": "ko logic.",
+        "start": 132,
+        "end": 141
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ!!!",
+        "start": 150,
+        "end": 155
+      },
+      {
+        "role": "MODALITY",
+        "text": "Rất rất",
+        "start": 142,
+        "end": 149
+      }
+    ]
+  }
+]

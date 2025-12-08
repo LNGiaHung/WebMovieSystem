@@ -1,0 +1,527 @@
+[
+  {
+    "text": "phim hút lắm nha, không lường trước dc tình tiết, kết khá bất ngờ. để thoát khỏi cái vòng lặp này cần nhận ra điểm quái dị bất thường, nếu không sẽ kẹt lại mãi mãi. mỗi vòng chơi là một sự căng thẳng ám ảnh, rồi nó còn hù mình mấy chặp nữa",
+    "aspects": [
+      "phim",
+      "tình tiết"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "tình tiết",
+        "emotion": "surprise"
+      }
+    ]
+  },
+  {
+    "text": "review exit 8 ga tàu vô tận phim này xem xong thấy vừa creepy vừa ám ảnh, không cần dùng quá nhiều cảnh hù dọa mà vẫn khiến người xem bị cuốn theo. nhịp phim chậm rãi nhưng lại tạo cảm giác căng thẳng liên tục, nhất là lúc nhân vật phải quyết định có nên quay...xem thêm",
+    "aspects": [
+      "phim",
+      "nhịp phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "nhịp phim",
+        "emotion": "surprise"
+      }
+    ]
+  },
+  {
+    "text": "điểm cộng là góc quay của đạo diễn rất cuốn nha, cách diễn của...xem thêm",
+    "aspects": [
+      "đạo diễn"
+    ],
+    "emotion": [
+      {
+        "aspect": "đạo diễn",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "đây là một bộ phim mà ngay cả những người không phải fan cuồng của thể loại kinh dị cũng có thể thưởng thức.",
+    "aspects": [
+      "bộ phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "trò chơi gần như không có cốt truyện, nên tui tự hỏi họ sẽ truyền tải nó như thế nào, nhưng nó được viết rất tốt một cách đáng ngạc nhiên, nó đã tận...xem thêm",
+    "aspects": [
+      "cốt truyện"
+    ],
+    "emotion": [
+      {
+        "aspect": "cốt truyện",
+        "emotion": "surprise"
+      }
+    ]
+  },
+  {
+    "text": "tưởng phim thuần nặng đô ám ảnh tâm lý, rồi cái phim nó thưởng cho mấy quả jump scare bay luôn ly nước",
+    "aspects": [
+      "phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "surprise"
+      }
+    ]
+  },
+  {
+    "text": "kết phim hay, có twist nhỏ  ai sắp làm cha làm mẹ sẽ thấy thêm phần cảm xúc.thu gọn",
+    "aspects": [
+      "kết phim",
+      "twist"
+    ],
+    "emotion": [
+      {
+        "aspect": "kết phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "twist",
+        "emotion": "surprise"
+      }
+    ]
+  },
+  {
+    "text": "mình vốn là fan phim nhật, hay để ý góc quay, cách dựng cảnh, màu phim và cả âm thanh, nên hôm nay đi xem exit 8 thật sự ấn tượng. từng khung hình đều được chăm chút kỹ lưỡng, góc quay tinh tế, màu phim lạnh nhưng ám ảnh, kết hợp hiệu ứng âm thanh sắc bén và...xem thêm",
+    "aspects": [
+      "phim nhật",
+      "màu phim",
+      "khung hình",
+      "màu phim",
+      "hiệu ứng âm thanh"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim nhật",
+        "emotion": "optimism"
+      },
+      {
+        "aspect": "màu phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "khung hình",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "màu phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "hiệu ứng âm thanh",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "tui mới coi xong phim này mà còn rùng mình luôn nè. phim không hề có ma quỷ máu me nhưng vẫn làm mình ám ảnh cực mạnh nha. cái hay là chỉ với bối cảnh ga tàu điện ngầm quen thuộc bên nhật thoi mà đạo diễn biến nó thành một vòng lặp vô tận, càng xem càng nghẹt...xem thêm",
+    "aspects": [
+      "phim",
+      "đạo diễn"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "disgust"
+      },
+      {
+        "aspect": "đạo diễn",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "phim rất hay ạ, phim ẩn dụ về sự vô cảm của con người trong cuộc sống, không dám đối mặt sự thật hay đưa ra quyết định, nên dũng cảm đối mặt với thử thách, một khi đã quyết tâm thì không được từ bỏ",
+    "aspects": [
+      "phim",
+      "cốt truyện"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "cốt truyện",
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "bộ phim exit 8 tuy không có nhiều lời thoại nhưng nhịp độ khá ổn, cộng thêm diễn xuất của nino cùng camera cố gắng duy trì góc nhìn thứ nhất sử dụng một cách tiếp cận tối giản sẽ không làm bạn thất vọng.",
+    "aspects": [
+      "bộ phim exit 8",
+      "lời thoại",
+      "diễn xuất"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim exit 8",
+        "emotion": "optimism"
+      },
+      {
+        "aspect": "lời thoại",
+        "emotion": "sadness"
+      },
+      {
+        "aspect": "diễn xuất",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "đứng trên cương vị một người phụ nữ mình cảm động vì nhân vật chính và đứa con gái hiểu chuyện của cô ấy .",
+    "aspects": [
+      "nhân vật chính"
+    ],
+    "emotion": [
+      {
+        "aspect": "nhân vật chính",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "mặc dù kịch bản không mới, nhưng lại khiến tôi phải suy nghĩ về những gì đã quyết định, đã lựa chọn của mình trong quá khứ... phim có kết cấu rất liền mạch, mọi công đoạn quay phim, cảnh phim rất chỉnh chu, nhạc phim hay khiến cảm xúc người xem rất liền mạch...xem thêm",
+    "aspects": [
+      "kịch bản",
+      "phim",
+      "quay phim",
+      "cảnh phim",
+      "nhạc phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "kịch bản",
+        "emotion": "optimism"
+      },
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "quay phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "cảnh phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "nhạc phim",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "ai trải đời rồi thì sẽ thấy bộ phim rất thực tế, hôn nhân phải môn đăng hộ đối, thiếu người yêu ko chết, thiếu tiền mới chết, lgbt bị coi thường, ai cũng có thể bán mình kể cả gia đình, bỏ rác nhà ng khác là vấn đề muôn thuở ở sg, đi làm thì hơn nó là nó ganh  cái kết rất đúng luôn, nếu thành đôi thì cuộc sống quá dễ dàng, thành công trong cs là cái kết thoả đáng cho maithu gọn",
+    "aspects": [
+      "bộ phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "với mình là một cảm giác vừa đủ, phim không dài cũng không ngắn, dễ hiểu truyền tải thông điệp cụ thể rõ ràng. không có khoảnh khắc nào là thừa thãi và nếu có cố tìm ra 1 cảnh thừa thì có lẽ đó là cảnh đầu phim... không thể phủ nhận tài năng làm phim của tt...xem thêm",
+    "aspects": [
+      "phim",
+      "cảnh đầu phim",
+      "tài năng làm phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "optimism"
+      },
+      {
+        "aspect": "cảnh đầu phim",
+        "emotion": "disgust"
+      },
+      {
+        "aspect": "tài năng làm phim",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "mai là 1 bộ phim cực kì xuất sắc, lột tả rất thực về xã hội bây giờ. bộ phim mang đến rất nhiều khung bậc cảm xúc vui buồn,.... nếu có thời gian tôi vẫn sẽ xem lại mai thêm nhiều lần nữa.",
+    "aspects": [
+      "bộ phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "một bộ phim mì ăn liền, công nghiệp nhưng lại tỏ vẻ là nghệ thuật . lãng phí 105k tiền vé và 130 cuộc đời để xem mai. ai thẩm được thì xin mời chứ riêng tôi thì rất chê, ném quá nhiều thứ vào mặt khán giả, nói đạo lý quá nhiều, tình tiết đôi chỗ...xem thêm",
+    "aspects": [
+      "bộ phim",
+      "tình tiết"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "disgust"
+      },
+      {
+        "aspect": "tình tiết",
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "chắc chưa đủ trải nghiệm nên coi phim cũng thấy bình thường , cuộc đời mai bị đẩy vào nghịch cảnh từ nhỏ hết bán  lo cho mẹ nằm bv xong tự t , lớn lên thì cha báo cờ bạc từ 50tr lên 500tr , xong khúc cuối phim kể lại chuyện cũ để",
+    "aspects": [
+      "phim",
+      "phim kể lại"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "sadness"
+      },
+      {
+        "aspect": "phim kể lại",
+        "emotion": "sadness"
+      }
+    ]
+  },
+  {
+    "text": "bộ phim này rất sâu sắc tuy có thể không lấy đi nhiều nước mắt như bố già . nhưng phim mai là bộ phim đáng để trải nghiệm, màu phim đẹp mình khá thích màu của phim này nó như cuộc đời của nhân vật mai vậy. đối với bản thân mình thì mình thấy cái kết là cái...xem thêm",
+    "aspects": [
+      "bộ phim",
+      "phim mai",
+      "màu phim",
+      "màu của phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "optimism"
+      },
+      {
+        "aspect": "phim mai",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "màu phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "màu của phim",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "sau khi xem xong phim mai tớ cảm thấy cực kì hụt hẫng.. có thể tớ đồng cảm với số phận của mai và thấy được nhiều sự tiếc nuối, tiếc thay cho người con gái rất khó để trao đi niềm tin và tình cảm cho bất cứ người đàn ông nào nhưng khi trao đi rồi lại không...xem thêm",
+    "aspects": [
+      "phim mai"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim mai",
+        "emotion": "sadness"
+      }
+    ]
+  },
+  {
+    "text": "cá nhân mình là fan tt nhưng thành thật thì mình không ấn tượng với phim này lắm , mình thấy bố già vẫn là phim gây nhiều ấn tượng với mình hơn , tình tiết phim nhanh chưa cảm đã chuyển cảnh , bài nhạc cuối phim khiến mình cũng rùng mình , phim ở mức khá",
+    "aspects": [
+      "phim",
+      "tình tiết phim",
+      "phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "sadness"
+      },
+      {
+        "aspect": "tình tiết phim",
+        "emotion": "disgust"
+      },
+      {
+        "aspect": "phim",
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "phim tt luôn thoại kiểu bình dân tới mức chợ búa, ồn ào qua mức, nhiều chuyện quá đángcái này là hư cấu nha, chứ ở ngoài mà nhiều chuyện mức này là ăn đấm rồi. nhất định phải có nhân vật ba tàu, tuấn trần diễn y chang trong đrpn, một màu, cụt lủn nhưng thể...xem thêm",
+    "aspects": [
+      "phim tt",
+      "nhân vật"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim tt",
+        "emotion": "disgust"
+      },
+      {
+        "aspect": "nhân vật",
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "phim mai là một bộ phim mà mình rất muốn xem vì mình đang trong hoàn cảnh tương tự, nó giống như chúng ta tìm được người phù hợp thì ông trời sẽ cho chúng ta một cái thử thách để buộc rời đi vậy. phim chưa chạm đến cảm xúc của người xem hơi lưng chừng nhưng...xem thêm",
+    "aspects": [
+      "phim mai"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim mai",
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "phim khá là tcam, gây cấn lúc mà cha ruột của mai phơi bài tất cả sự thật về quá khứ của mai và bất ngờ thay là người cha chính là người đã bán mai cho bọn xấu",
+    "aspects": [
+      "phim",
+      "cốt truyện"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "cốt truyện",
+        "emotion": "surprise"
+      }
+    ]
+  },
+  {
+    "text": "trước khi đi coi thì cũng đã biết trước cái kết phim rồi, nhưng phim rất đáng để xem trong dịp tết này. vì mình chưa từng trải nghiệm tình huống giống trong phim nên mình chưa đủ đồng cảm với nhân vật và khóc sướt mướt lâu lâu cũng có cảnh làm mình ướt mi xíu...xem thêm",
+    "aspects": [
+      "cái kết phim",
+      "phim",
+      "nhân vật",
+      "phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "cái kết phim",
+        "emotion": "optimism"
+      },
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "nhân vật",
+        "emotion": "sadness"
+      },
+      {
+        "aspect": "phim",
+        "emotion": "sadness"
+      }
+    ]
+  },
+  {
+    "text": "công tâm mà nói, mai là bộ phim tốt nhất của trấn thành, tính đến thời điểm bây giờ, mà cũng có thể là trong suốt cuộc đời đạo diễn của anh.",
+    "aspects": [
+      "bộ phim",
+      "đạo diễn"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "đạo diễn",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "một bộ phim không một chi tiết thừa, góc quay đẹp, thoại đắt giá, và giữ được mood người xem từ đầu đến phút cuối....xem thêm",
+    "aspects": [
+      "bộ phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "một bộ phim mà mình phải coi lại tận hai lần, coi xong 3 ngày sau vẫn còn buồn. thương cho mai quá, cả sâu nữa vì ko có sự lựa chọn. đúng người sai thời điểm, họ đã rất yêu nhau nhưng cuộc đời ko cho phép. người kêu chờ 2 năm nhưng lại đi lấy vợ sinh con,...xem thêm",
+    "aspects": [
+      "bộ phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "sadness"
+      }
+    ]
+  },
+  {
+    "text": "phải nói rằng phim mưa đỏ là mọt bộ phim đáng để xem từng câu thoại từng hành động từng hình ảnh diễn biến trong bộ phim đều cho thấy những sự khắc nghiệt của chiến tranh cho thấy được những sự mất đi những đồng đội những người con đã hi sinh vì quê hương....xem thêm",
+    "aspects": [
+      "phim",
+      "câu thoại",
+      "hình ảnh"
+    ],
+    "emotion": [
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "câu thoại",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "hình ảnh",
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "bộ phim trên cả tuyệt vời, thêm yêu và biết ơn cha anh đã hi sinh vì tổ quốc. tôi đã mua sách ngay sau khi ra rạp và lần 2 xem phim. 81 ngày đêm quá sức khốc liệt, toàn máu và bom đạn nhưng các anh vẫn tỏa sáng bằng tinh thần yêu nước, tâm hồn thơ mộng và tình yêu chứa chan với tổ quốc.thu gọn",
+    "aspects": [
+      "bộ phim",
+      "phim"
+    ],
+    "emotion": [
+      {
+        "aspect": "bộ phim",
+        "emotion": "joy"
+      },
+      {
+        "aspect": "phim",
+        "emotion": "joy"
+      }
+    ]
+  }
+]

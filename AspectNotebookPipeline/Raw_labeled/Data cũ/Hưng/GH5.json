@@ -1,0 +1,529 @@
+[
+  {
+    "text": "Phim hay ý nghĩa lắm mn nên đi coi nheeeee với mik thì mọi thứ dường như đc 9đ đáng xem lắm cộng 1đ vì anh chị tui quá dễ thương",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "role": "HOLDER",
+        "text": "mik",
+        "start": 47,
+        "end": 50
+      },
+      {
+        "role": "ASPECT",
+        "text": "mọi thứ",
+        "start": 55,
+        "end": 62,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 79,
+        "end": 87
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 88,
+        "end": 91
+      },
+      {
+        "role": "ASPECT",
+        "text": "anh chị tui",
+        "start": 103,
+        "end": 114,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 115,
+        "end": 118
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 119,
+        "end": 128
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, ý nghĩa, cười banh rạp luôn. Khúc khóc cungz khóc sướt mướt nha, phim này thiên về tình mẫu tử, Trong đời chuyện gì cũng có lý do của nó, vội hãy đánh giá nhé!!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "Khúc khóc",
+        "start": 39,
+        "end": 48,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "sướt mướt",
+        "start": 60,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "text": "Tui thấy phim này hay nha mà sao ai củng chê.. tui cừ mà con bạn tui nó ngại dùm luôn đó...",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Tui",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 9,
+        "end": 13,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 18,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "Có sự khắc phục hơn phần chiếu trc. Phim hay, đáng xem nha mn ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 36,
+        "end": 40,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 41,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 46,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "Xuất sắc phải coi nha mấy ní ơi , 3phut hù 1 lần , tha hồ làm nũng ny nha :> kết cũng okela luôn yên tâm cốt truyện hay bất ngờ nha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kết",
+        "start": 77,
+        "end": 80,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "okela",
+        "start": 86,
+        "end": 91
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 105,
+        "end": 115,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 116,
+        "end": 119
+      },
+      {
+        "role": "OPINION",
+        "text": "bất ngờ",
+        "start": 120,
+        "end": 127
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim thật tuyệt vời, rất đáng xem, tiếc là không được huy hiệu. Trong phim có nhắc về vụ án trên tàu bắc đẩu nên phải về nha xem lại tập này. Xuất hiện đầy đủ các nhân vật chính, nhiều sự thật hấp dẫn được tiết lộ. Các pha hành động rất gay cấn, tình tiết phá án quá xuất sắc, có nhiều miếng hài. Hy vọng sẽ có thêm nhiều phần quà lưu niệm cho phim conan. Mọi người nên đi xem trực tiếp để trải nghiệm cực phẩm này nhé, không nên bỏ qua một cực phẩm như tbees này. Mình đã đợi từ tháng 4 đến giờ để đưỡ xem. Hihi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời,",
+        "start": 13,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem,",
+        "start": 28,
+        "end": 37
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 24,
+        "end": 27
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật chính,",
+        "start": 166,
+        "end": 181,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn",
+        "start": 196,
+        "end": 203
+      },
+      {
+        "role": "ASPECT",
+        "text": "pha hành động",
+        "start": 222,
+        "end": 235,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 236,
+        "end": 239
+      },
+      {
+        "role": "OPINION",
+        "text": "gay cấn,",
+        "start": 240,
+        "end": 248
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết phá án",
+        "start": 249,
+        "end": 265,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 266,
+        "end": 269
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc,",
+        "start": 270,
+        "end": 279
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, tình tiết có pha lẫn nét hài hước nhẹ, âm nhạc lồng ghép hợp lý, các nhân vật nổi tiếng của seri truyện tề tựu, tuy vẫn còn thiếu nhiều nhân vật yêu thích khác của mình nhưng phim cũng khá ok, tuy nhiên mình thấy cảnh hành động chưa được  nhiều lắm, mong chờ 1 phần movie tập hợp tất cả những nhân vật yêu thích của mình và nhiều pha hành động hoành tráng hơn nữa nè",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 10,
+        "end": 19,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 35,
+        "end": 43
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhẹ,",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm nhạc",
+        "start": 49,
+        "end": 56,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp lý,",
+        "start": 67,
+        "end": 74
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 185,
+        "end": 189,
+        "emotion": "joy"
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 174,
+        "end": 178
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 195,
+        "end": 198
+      },
+      {
+        "role": "OPINION",
+        "text": "ok,",
+        "start": 199,
+        "end": 202
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh hành động",
+        "start": 223,
+        "end": 237,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa được nhiều",
+        "start": 238,
+        "end": 253
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm,",
+        "start": 254,
+        "end": 258
+      }
+    ]
+  },
+  {
+    "text": "Fan trung thành thì phải đi xem suất chiếu sớm thôi, nói chung là ra tập nào năm nào cũng phải đi coi 2 3 lần. Mê quá đi thui, dù cho có ra sao vẫn là siêu phẩm trong lòng tui. Rất là okay nha, mua vé cũng rẻ, cuối tuần mà suất chiếu sớm chỉ có 50 cá, quá đã, quá tuyệt, còn đi xem triển lãm nữa là đủ combo",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "vé",
+        "start": 198,
+        "end": 200,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "rẻ,",
+        "start": 206,
+        "end": 209
+      },
+      {
+        "role": "ASPECT",
+        "text": "suất chiếu sớm",
+        "start": 223,
+        "end": 237,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "50 cá,",
+        "start": 245,
+        "end": 251
+      },
+      {
+        "role": "OPINION",
+        "text": "quá đã,",
+        "start": 252,
+        "end": 259
+      },
+      {
+        "role": "OPINION",
+        "text": "quá tuyệt,",
+        "start": 260,
+        "end": 270
+      }
+    ]
+  },
+  {
+    "text": "Trời ơi tui rất là mê conan luôn, ăn phải mở phim lên xem mới thấy ngon miệng. Được xem ở màn ảnh rộng thì còn gì tuyệt vời hơn nữa. Quá hay, quá hấp dẫn luôn. Mong mỗi tháng ra một movie dài như vậy để ra rạp xem cho đã :))",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "tui",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "mê",
+        "start": 19,
+        "end": 21
+      },
+      {
+        "role": "ASPECT",
+        "text": "conan",
+        "start": 22,
+        "end": 27,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "role": "ASPECT",
+        "text": "màn ảnh rộng",
+        "start": 90,
+        "end": 102,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 114,
+        "end": 123
+      }
+    ]
+  },
+  {
+    "text": "Coi được, sắp xếp tình tiết logic với cách giải đố cũng thú vị, mà phần giữa thấy hơi bị kéo dài trong khi gần cuối thì như bị rush + xuất hiện thêm mấy cái tình tiết kiểu rất là vô tình để giúp end \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"hợp lí\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" =)) nhìn chung vẫn hay hơn năm ngoái nhưng sẽ k coi lại",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 18,
+        "end": 27,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "logic",
+        "start": 28,
+        "end": 33
+      },
+      {
+        "role": "ASPECT",
+        "text": "cách giải đố",
+        "start": 38,
+        "end": 50,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị,",
+        "start": 56,
+        "end": 63
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần giữa",
+        "start": 67,
+        "end": 76,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "kéo dài",
+        "start": 89,
+        "end": 96
+      },
+      {
+        "role": "ASPECT",
+        "text": "gần cuối",
+        "start": 107,
+        "end": 115,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "bị rush",
+        "start": 124,
+        "end": 131
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 157,
+        "end": 166,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "vô tình",
+        "start": 179,
+        "end": 186
+      }
+    ]
+  }
+]

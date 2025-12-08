@@ -1,0 +1,212 @@
+[
+  {
+    "text": "Phim nhân văn, hay và cùng hoàn cảnh với em. Ngoại em giống như bà hai vậy, có rất nhiều con nhưng cuối cùng thì ai cũng dành thời gian riêng cho hạnh phúc của họ chứ chẳng nhớ gì đến mẹ của mình Ấn tượng nhất của em là ceri trong vai vy, vì cô ấy cho em nhớ đến thời điểm em còn nổi loạn khi đi học, cũng chỉ vì gia đình ít quan tâm đến con mình mới khiển ra như vậy mà thôi. Bộ phim trong cuộc đời em coi đi coi lại đã 5 lần rồi",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "em.",
+        "start": 41,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "nhân văn,",
+        "start": 5,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 15,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim nhẹ nhàng tình cảm, lôi cuốn người xem không rời mắt, một người Mẹ thật vĩ đại có thể hy sinh tất cả để lo cho con, cho cháu của mình, khi còn bé ai cũng nghĩ lớn lên sẽ nuôi Mẹ, nhưng đến khi trưỡng thành và có gia đình rồi mấy ai có thể bỏ cơm áo gạo tiền để chạy về khi Mẹ cần. Cãm ơn vì bộ phim để lại nhiều cảm xúc & giúp mọi người sẽ trân trọng thời gian ở bên gia đình mình nhiều hơn",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng",
+        "start": 12,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "tình cảm,",
+        "start": 22,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "lôi cuốn người xem",
+        "start": 32,
+        "end": 50
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều cảm xúc",
+        "start": 318,
+        "end": 331
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình,",
+        "start": 141,
+        "end": 146
+      }
+    ]
+  },
+  {
+    "text": "Lật Mặt 7: \"\"Một Điều Ước\"\" - Dù giờ con đã lớn khôn nhưng vẫn nhỏ bé khi ở bên cạnh mẹ. Cảm ơn vì vẫn còn Mẹ Nay mình đi coi suất chiếu sớm. Phim mang ý nghĩa về gia đình rất lớn. Dù có lớn lên, có đi đâu thì Mẹ vẫn là người luôn mong chờ mình về nhà. Cảm ơn Chú Lý Hải và cả ekip đã làm nên Lật Mặt 7 thật hay ạ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 308,
+        "end": 311
+      }
+    ]
+  },
+  {
+    "text": "Với mình ca sĩ, diễn viên, đạo diễn Lý Hải mặc dù ko pải thuộc hàng top. Nhưng anh ra phim nào là mình đi coi phim đó, vì anh là người nghệ sĩ chân chính, tử tế, biết tiếp thu lắng nghe và tôn trọng khán giả Anh là cả bầu trời tuổi thơ của tuiii đó  mãi luôn yêu quý gđ anh  ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "ca sĩ, diễn viên, đạo diễn Lý Hải",
+        "start": 9,
+        "end": 42,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Những câu thoại thấm thía trong Lật mặt 7: Một điều ước của Lý HảiKhông phải ngẫu nhiên, những câu thoại trong Lật mặt 7 ở một vài thời điểm đã phản ánh nhiều vấn đề khó nói trong gia đình, cuộc sống và mối quan hệ giữa cha mẹ với con cái. Mỗi cây mỗi hoa, mỗi nhà mỗi cảnh, hành trình đến thăm nhà của 5 đứa con của bà Hai đã cho chúng ta đúc kết được nhiều câu thoại nhức nhối.Phim hay mang ý nghĩ nhân văn , những ai còn mẹ nên trân trọng những phút giây tuyệt vời này",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "câu thoại",
+        "start": 6,
+        "end": 15,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "thấm thía",
+        "start": 16,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim đã mang lại cho mình nhiều cung bậc cảm xúc và những điều thiêng liêng về tình mẫu tử , giúp mình hiểu được rằng tình cảm đáng trân quý nhất trên cuộc đời này là tình yêu của mẹ dành cho những đứa con của mình , một bộ phim hay đáng để xem và trải nghiệm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "cung bậc cảm xúc",
+        "start": 35,
+        "end": 51
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 101,
+        "end": 105
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 232,
+        "end": 235
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem trải nghiệm",
+        "start": 236,
+        "end": 262
+      }
+    ]
+  },
+  {
+    "text": "Cá nhân mình thấy phim rất hay đó ạ, series Lật Mặt mình xem chưa xót phần nào, với Lật mặt 7 mình ấn tượng nhất bởi gia đình tư Hậu, dễ thương, diễn rất đạt luôn, cười quá trời cười. Cảm ơn các diễn viên rất nhiều đã cho ra một sản phẩm tuyệt vời, ý nghĩa về gia đình trong lễ lần này",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Cá nhân mình",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 27,
+        "end": 30
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 195,
+        "end": 204,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "tuyệt vời,",
+        "start": 238,
+        "end": 248
+      },
+      {
+        "role": "MODALITY",
+        "text": "ý nghĩa",
+        "start": 249,
+        "end": 256
+      }
+    ]
+  },
+  {
+    "text": "Phim nhân văn, ý nghĩa mình đã cbi khăn giấy để được khóc, mình rất mít ướt nha, nhưng mà khóc được mỗi lúc gia đình Hậu gặp chuyện thôi. Cá nhân mình thấy thoại phim hơi khoa trương, nó không gần gũi với cuộc sống mình, mình không hoà theo cảm xúc phim được.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nhân văn, ý nghĩa",
+        "start": 5,
+        "end": 22
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 23,
+        "end": 27
+      },
+      {
+        "role": "HOLDER",
+        "text": "Cá nhân mình",
+        "start": 138,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim về gia đình hay nhất trước đến giờ mình xem phim chiếu rạp, chú Lý Hải thực sự đầu tư chất xám và kĩ thuật vào vô phim rất tỉ mỉ, trong những phan cảnh bộ phim và vai diễn mình thích lúc bà hai về nhà của tư Hậu nhất lúc đấy cảm nhận được tình cảm của mẹ và vợ như thế nào! mình còn là học sinh khi xem phim này xong phim cảm thấy muốn sắp xếp về bên cạnh mẹ nhiều hơn, xem phim mà thấy rất thương mẹ 10đ cho bộ phim lần này của chú Lý Hải",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 20,
+        "end": 23
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhất trước đến giờ",
+        "start": 24,
+        "end": 42
+      },
+      {
+        "role": "OPINION",
+        "text": "10đ",
+        "start": 409,
+        "end": 412
+      }
+    ]
+  }
+]

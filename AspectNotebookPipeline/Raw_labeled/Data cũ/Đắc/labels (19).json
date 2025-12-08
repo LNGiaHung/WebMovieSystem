@@ -1,0 +1,343 @@
+[
+  {
+    "text": "Phim hay lắm mọi người, rất đáng tiền đi xem. Tuy là phim ma nhưng không có rùng rợn, cười muốn xĩu mà khóc cũng muốn hết nước mắt. Phim khai thác tình cảm gia đình rất sâu sắc.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng tiền",
+        "start": 28,
+        "end": 37
+      },
+      {
+        "role": "OPINION",
+        "text": "cười muốn xĩu",
+        "start": 86,
+        "end": 99
+      },
+      {
+        "role": "OPINION",
+        "text": "khóc hết nước mắt.",
+        "start": 103,
+        "end": 131
+      }
+    ]
+  },
+  {
+    "text": "Ta nói hay tuyệt gời luôn, lâu rồi mới xem bộ phim xuất sắc vậy luôn á, 10 đỉm luôn á, mình ít khi cmt lắm tại toàn đi xem khuya cho vé rẻ về muộn nên không đánh.Giá, nma bộ này hay lắm ai chưa xem thì nên thử đi đảm bảo không phí phút giây nào ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "tuyệt gời",
+        "start": 11,
+        "end": 20
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 51,
+        "end": 59
+      },
+      {
+        "role": "OPINION",
+        "text": "10 đỉm",
+        "start": 72,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "text": "Kiểu phim rất đáng để coi ý mng, nói là ma nhưng nó ko kinh dị, nhiều yếu tố tình cảm, nchung coi rất thương chú Hoài Linh lun…Mng nên coi nhennn, đáng để trải nghiệm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "đáng để trải nghiệm",
+        "start": 147,
+        "end": 166
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để coi",
+        "start": 14,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Phim ma hài, nhưng không sợ và hài:) chỉ buồn, siêu buồn lv max... mình với ny đi xem mong muốn vui vẻ hơn. Ai dè xem hai đứa ngồi khóc nhè. Nhưng nội dung khá sâu sắc và tình cảm. Ai thích thể loại tâm lý có thể xem",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hài:)",
+        "start": 31,
+        "end": 36
+      },
+      {
+        "role": "OPINION",
+        "text": "buồn,",
+        "start": 41,
+        "end": 46
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 67,
+        "end": 71
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 147,
+        "end": 155,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "sâu sắc",
+        "start": 160,
+        "end": 167
+      },
+      {
+        "role": "OPINION",
+        "text": "tình cảm.",
+        "start": 171,
+        "end": 180
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 156,
+        "end": 159
+      }
+    ]
+  },
+  {
+    "text": "Phim mới vào đầu phim thì hài , khúc sau thì buồn khóc trôi rạp luôn   , ai mà thương ba dữ lắm ,  vào xem cẩn thận khóc trôi rạp như tui ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "đầu phim",
+        "start": 13,
+        "end": 21,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc sau",
+        "start": 32,
+        "end": 40,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "buồn khóc",
+        "start": 45,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay và ý nghĩa , vui có buồn có , có nhưng phân cảnh buồn khóc ln á , coi lần một thấy ghiền muốn đi coi lại lần 2 nz luôn , phim này 10đ k có nhưng , rất thích bộ phim , ng thấy đc ma nch vs ma tuy nó hơi ảo diệu nhưng nó là một cái gì đó rất ấn tưởng , những cái kịch tính , cái giá bài học quý giá khi xem phim này",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "vui có buồn có",
+        "start": 26,
+        "end": 40
+      },
+      {
+        "role": "OPINION",
+        "text": "10đ",
+        "start": 143,
+        "end": 146
+      }
+    ]
+  },
+  {
+    "text": "Đây là bộ phim duy nhất mình ra rạp xem đến 3 lần, lần gần nhất là xem 1 mình để tập trung và cảm nhận. Bộ phim thật sự hay, có hơi dài phần đầu n r hài hước, khúc sau cảm động vô cùng về tình cảm cha - con. R thích a Tuấn Trần đóng vai nào cũng nhập tâm và diễn ko diễn, chạm cảm xúc",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 120,
+        "end": 124
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần đầu",
+        "start": 136,
+        "end": 144,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 149,
+        "end": 158
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc sau",
+        "start": 159,
+        "end": 167,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 168,
+        "end": 176
+      },
+      {
+        "role": "ASPECT",
+        "text": "Tuấn Trần",
+        "start": 218,
+        "end": 227,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhập tâm",
+        "start": 246,
+        "end": 254
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn ko diễn,",
+        "start": 258,
+        "end": 271
+      },
+      {
+        "role": "OPINION",
+        "text": "chạm cảm xúc",
+        "start": 272,
+        "end": 284
+      }
+    ]
+  },
+  {
+    "text": "Mình là người dễ cảm động, đặc biệt là tình cảm gia đình. Xem khóc quá trời luôn á, khóc hơn Ma da nữa. Phim hay, plot twist tốt, ấn tượng ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "cảm động,",
+        "start": 17,
+        "end": 26
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 109,
+        "end": 113
+      },
+      {
+        "role": "ASPECT",
+        "text": "plot twist",
+        "start": 114,
+        "end": 124,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt,",
+        "start": 125,
+        "end": 129
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 130,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "text": "mới đầu cười ra nước mắt, lúc sau khóc muốn trôi rạp chú Hoài Linh diễn quá đỉnh quá đạt ạ. Đi 4người cả 4 người đều cảm thấy quá tuyệt vời cho buổi xem phim này ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mới đầu",
+        "start": 0,
+        "end": 7,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cười ra nước mắt,",
+        "start": 8,
+        "end": 25
+      },
+      {
+        "role": "ASPECT",
+        "text": "lúc sau",
+        "start": 26,
+        "end": 33,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "khóc trôi rạp",
+        "start": 34,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "Xem và ngẫm sâu sẽ thấy rõ luật nhân quả, phim thật sự rất hay, chạm cảm xúc của khán giả",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 59,
+        "end": 63
+      },
+      {
+        "role": "OPINION",
+        "text": "chạm cảm xúc",
+        "start": 64,
+        "end": 76
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 55,
+        "end": 58
+      }
+    ]
+  }
+]

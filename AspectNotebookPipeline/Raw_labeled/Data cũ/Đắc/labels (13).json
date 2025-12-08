@@ -1,0 +1,257 @@
+[
+  {
+    "text": "Khá nhiều cảnh giật mình, nên đi chung với người yêu nha hihi,!",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nhiều cảnh giật mình,",
+        "start": 4,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Chẳng hiểu sao mn chê thậm tệ trong khi dự án của ngta làm rất trau chuốt về phần hình ảnh, tại hình, hù doạ, âm thanh.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh, tại hình, hù doạ, âm thanh.",
+        "start": 82,
+        "end": 119,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "hù rất kinh mà hay nha , cốt truyện cuốn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 25,
+        "end": 35,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "hù",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 3,
+        "end": 6
+      }
+    ]
+  },
+  {
+    "text": "Phim hay quá trời. Riêng cá nhân mình thì thấy coi rất đáng tiền, coi này sợ thiệt nha.Khoái nhất tk nhóc mập trog phim rất là duyên dáng",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng tiền,",
+        "start": 55,
+        "end": 65
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ",
+        "start": 74,
+        "end": 76
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 51,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "Phim ok nhưng cho mình hỏi bé Nhung chết khúc nào vậy",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 5,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "text": "Nên xem nhé mọi người. Hiểu hay kh hiểu là do mỗi người nhìn nhận và cảm nhận , ban đầu mình thây mọi người bảo xem kh hiểu với dở mình cũng phân vân nhưng cuối cùng minh vẫn đi xem và thây rất la ok nhé, xem cũng dễ hiểu mà .",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Nên xem",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 197,
+        "end": 199
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu",
+        "start": 214,
+        "end": 221
+      }
+    ]
+  },
+  {
+    "text": "Phim xem cũng ổn. Cảnh quay đẹp rất đẹp. Phim không có gì kinh dị. Có âm thanh lâu lâu thay đổi làm giật mình thôi.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ổn.",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cảnh quay",
+        "start": 18,
+        "end": 27,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp.",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 32,
+        "end": 35
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 70,
+        "end": 78,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 100,
+        "end": 109
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh dị. Có",
+        "start": 58,
+        "end": 69
+      },
+      {
+        "role": "MODALITY",
+        "text": "không có gì",
+        "start": 46,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "text": "Hơi sợ nha  nhưng hãy thử xem một lần nha , đáng sợ là Hiếu , quá trời giật mình nha , mà thấy cũng nên đi xem trải nghiệm thử một lần nha mọi người ơi. ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "sợ",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "role": "MODALITY",
+        "text": "Hơi",
+        "start": 0,
+        "end": 3
+      }
+    ]
+  },
+  {
+    "text": "Lúc đầu thì khá là kịch tính còn đoạn kết tôi đã khóc rất nhiều",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "kịch tính",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn kết",
+        "start": 33,
+        "end": 41,
+        "emotion": "sadness"
+      },
+      {
+        "role": "HOLDER",
+        "text": "tôi",
+        "start": 42,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, cốt truyện hay. Nhưng ai không hiểu sẽ cho là nhạt. Nói chung là mọi thứ đều có căn nguyên của nó.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 10,
+        "end": 20,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 21,
+        "end": 25
+      }
+    ]
+  }
+]

@@ -1,0 +1,401 @@
+[
+  {
+    "text": "Thật tự hào được xem film về cụ Tổ của dòng họ mình. Film rất hay tạo hình đẹp gần gũi vô cùng, con mình rất thích hi vọng tương lai sẽ có những film nội dung như vậy cho các bé",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "tự hào",
+        "start": 5,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "Film",
+        "start": 53,
+        "end": 57,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 58,
+        "end": 61
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 62,
+        "end": 65
+      },
+      {
+        "role": "ASPECT",
+        "text": "tạo hình",
+        "start": 66,
+        "end": 74,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp gần gũi",
+        "start": 75,
+        "end": 86
+      },
+      {
+        "role": "MODALITY",
+        "text": "vô cùng,",
+        "start": 87,
+        "end": 95
+      },
+      {
+        "role": "HOLDER",
+        "text": "con mình",
+        "start": 96,
+        "end": 104
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 105,
+        "end": 108
+      },
+      {
+        "role": "OPINION",
+        "text": "thích",
+        "start": 109,
+        "end": 114
+      }
+    ]
+  },
+  {
+    "text": "Phù hợp với mọi lứa tuổi, phim hay hài hước, rất đáng xem, đồ họa phim đẹp, một siêu phẩm cho phim hoạt hình, kịch bản phim rất hay, nhiều ý tưởng câu chuyện hay được đem vào phim.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Phù hợp",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 26,
+        "end": 30,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 31,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 35,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem,",
+        "start": 49,
+        "end": 58
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 71,
+        "end": 75
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu phẩm",
+        "start": 80,
+        "end": 89
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 128,
+        "end": 132
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 158,
+        "end": 161
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 45,
+        "end": 48
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 124,
+        "end": 127
+      },
+      {
+        "role": "ASPECT",
+        "text": "đồ họa phim",
+        "start": 59,
+        "end": 70,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản phim",
+        "start": 110,
+        "end": 123,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "ý tưởng câu chuyện",
+        "start": 139,
+        "end": 157,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay xuất sắc",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 9,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "text": "Phim hay lắm. Mới đầu tưởng phim dành cho mấy bé nhỏ nhỏ thôi thì sẽ nhạt. Mà cái phim làm mình bất ngờ luôn. Không mấy revew lại khi xem xong đâu. Nên cũng ph gì lắm thì t mới viết đó",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay lắm.",
+        "start": 5,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 82,
+        "end": 86,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "bất ngờ",
+        "start": 96,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "text": "Phim vui, giải trí lắm nè, bối cảnh xinh phết, hài nhất là con trâu, lồng tiếng cũng vui nữa. Hè rồi nên kéo khối nghỉ hè đi xem phim cùng, ủng hộ phim hoạt hình 3D của nước nhà nha mấy mom",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bối cảnh",
+        "start": 27,
+        "end": 35,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "con trâu,",
+        "start": 59,
+        "end": 68,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "vui",
+        "start": 85,
+        "end": 88,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí",
+        "start": 10,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 47,
+        "end": 50
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "role": "MODALITY",
+        "text": "phết,",
+        "start": 41,
+        "end": 46
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhất",
+        "start": 51,
+        "end": 55
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 80,
+        "end": 84
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim hoạt hình 3D tiên phong của Việt Nam. Còn nhiều lỗi nhưng mong nhà sản xuất sẽ cải thiện hơn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim hoạt hình",
+        "start": 4,
+        "end": 21,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tiên phong",
+        "start": 25,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều lỗi",
+        "start": 54,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "Trời ơiiii, phim hoạt hình Việt Nam giờ ở 1 tầm cao mới, đồ hoạ đẹp, có yếu tố dân gian, có cốt truyện, có bài học về gia đình, bạn bè. Rất hay, hài hước, mình là người lớn mà coi còn thấy hay. Khối nghỉ hè nhà mình coi cũng rất thích. Nhà nào có khối nghỉ hè thì nên cho các bé đi coi nha !!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim hoạt hình Việt Nam",
+        "start": 12,
+        "end": 35,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "tầm cao mới,",
+        "start": 44,
+        "end": 56
+      },
+      {
+        "role": "ASPECT",
+        "text": "đồ hoạ",
+        "start": 57,
+        "end": 63,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 64,
+        "end": 68
+      },
+      {
+        "role": "MODALITY",
+        "text": "Rất",
+        "start": 136,
+        "end": 139
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 225,
+        "end": 228
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 140,
+        "end": 144
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 145,
+        "end": 154
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 189,
+        "end": 193
+      },
+      {
+        "role": "OPINION",
+        "text": "thích.",
+        "start": 229,
+        "end": 235
+      },
+      {
+        "role": "HOLDER",
+        "text": "Khối nghỉ hè",
+        "start": 194,
+        "end": 206
+      },
+      {
+        "role": "HOLDER",
+        "text": "người lớn",
+        "start": 163,
+        "end": 172
+      }
+    ]
+  }
+]

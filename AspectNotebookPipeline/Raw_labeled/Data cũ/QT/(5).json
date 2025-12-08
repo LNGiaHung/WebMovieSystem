@@ -1,0 +1,2495 @@
+[
+  {
+    "text": "Phim cứ kiểu nửa chừng . Nhân văn thì chưa nhân văn, kinh dị thì chưa kinh dị, cảm động cũng chưa cảm động, hài cũng chưa hài, nhiều sạn và chưa khớp, kết phim kẻ vô tình giết người 3 năm tù, còn đồng phạm che giấu thì k ai hị gì cả. Phim không hay,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "nửa chừng",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa nhân văn,",
+        "start": 38,
+        "end": 52
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa kinh dị,",
+        "start": 65,
+        "end": 78
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa cảm động,",
+        "start": 93,
+        "end": 107
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa hài,",
+        "start": 117,
+        "end": 126
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều sạn",
+        "start": 127,
+        "end": 136
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa khớp,",
+        "start": 140,
+        "end": 150
+      },
+      {
+        "role": "OPINION",
+        "text": "không hay,,,,,,,",
+        "start": 239,
+        "end": 255
+      }
+    ]
+  },
+  {
+    "text": "Phim nhiều sạn, nhiều lỗ hổng chưa được giải đáp, nội dung không đặc sắc, được mỗi cái nhạc phim hay nhưng không hợp nội dung =))) phim dở tệ,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều sạn,",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều lỗ hổng",
+        "start": 16,
+        "end": 29
+      },
+      {
+        "role": "OPINION",
+        "text": "không đặc sắc,",
+        "start": 59,
+        "end": 73
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 50,
+        "end": 58,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 87,
+        "end": 96,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 97,
+        "end": 100
+      },
+      {
+        "role": "OPINION",
+        "text": "không hợp nội dung",
+        "start": 107,
+        "end": 125
+      },
+      {
+        "role": "OPINION",
+        "text": "dở tệ,,,,,,,,,,",
+        "start": 136,
+        "end": 151
+      }
+    ]
+  },
+  {
+    "text": "Quá hay nhiều tình tiết gây bất ngờ, vì nhiều nên gây ra sự nhàm chán những lần sau sẽ không cảm thấy sợ hãi nữa. Ai tâm lý vững vote nên xem hẹ hẹ,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "MODALITY",
+        "text": "Quá",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 14,
+        "end": 23,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "gây bất ngờ,",
+        "start": 24,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay kinh dị cũng có ma mị cũng có, cùng có hài xíu , nhạc trong phim cũng kĩ xảo phù hợp với bối cảnh diễn viên quá ok diễn xuất cũng quá ok  kịch bản hay đáng để xem,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh dị",
+        "start": 13,
+        "end": 20
+      },
+      {
+        "role": "OPINION",
+        "text": "ma mị",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 52,
+        "end": 55
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 21,
+        "end": 25
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 35,
+        "end": 39
+      },
+      {
+        "role": "MODALITY",
+        "text": "xíu",
+        "start": 56,
+        "end": 59
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc trong phim",
+        "start": 62,
+        "end": 77,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 83,
+        "end": 89,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 90,
+        "end": 97
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 111,
+        "end": 120,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 125,
+        "end": 127
+      },
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 147,
+        "end": 149
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 121,
+        "end": 124
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 143,
+        "end": 146
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 128,
+        "end": 137,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 150,
+        "end": 158,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 159,
+        "end": 162
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem,,,,,,,,,,,",
+        "start": 163,
+        "end": 185
+      }
+    ]
+  },
+  {
+    "text": "t ghét con nữ chính , diễn k ra cgi , thấy ghét dữ lun á tr , dc nửa bộ t ghét nét diễn của nó t về lun , phim dở , ndung k hiểu j , uổng tiền,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "role": "OPINION",
+        "text": "ghét",
+        "start": 2,
+        "end": 6
+      },
+      {
+        "role": "OPINION",
+        "text": "k ra cgi",
+        "start": 27,
+        "end": 35
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn",
+        "start": 22,
+        "end": 26,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "thấy ghét",
+        "start": 38,
+        "end": 47
+      },
+      {
+        "role": "OPINION",
+        "text": "ghét nét diễn",
+        "start": 74,
+        "end": 87
+      },
+      {
+        "role": "OPINION",
+        "text": "dở",
+        "start": 111,
+        "end": 113
+      },
+      {
+        "role": "OPINION",
+        "text": "k hiểu j",
+        "start": 122,
+        "end": 130
+      },
+      {
+        "role": "OPINION",
+        "text": "uổng tiền,,,,,,,",
+        "start": 133,
+        "end": 149
+      },
+      {
+        "role": "ASPECT",
+        "text": "ndung",
+        "start": 116,
+        "end": 121,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, t xem mà khóc luôn á, sợ thì sợ thật nma vẫn cảm động, phim cho cảm nhận được về lòng tham của con người đáng sợ như thế nào:) có mỗi t khóc trôi rạp thôi vì t bị dở hơi. Nói chung phim hay (t ít khi chê lắm nên có thể coi đây là seeding hihi),,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "xem mà khóc",
+        "start": 12,
+        "end": 23
+      },
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 10,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ thì sợ",
+        "start": 32,
+        "end": 41
+      },
+      {
+        "role": "OPINION",
+        "text": "nma vẫn cảm động,",
+        "start": 47,
+        "end": 64
+      },
+      {
+        "role": "OPINION",
+        "text": "khóc trôi rạp",
+        "start": 146,
+        "end": 159
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 196,
+        "end": 199
+      },
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 144,
+        "end": 145
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 191,
+        "end": 195,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Mình đã rất cố để hiểu phim nhưng phim làm mình bay não từ lần này đến lần khác, nhân vật, cốt truyện, độ logic mỗi thứ một phương trời, ko có tí mạch lạc nào. Bí ẩn, kinh dị, tâm linh, tâm lý, phép thuật, tình cảm,...cái gì phim cũng cố nhét cho hết vào bằng những pha chuyển cảnh liên tục một cách miễn cưỡng, cùng với đó là lạm dụng cực nhiều cảnh jumpscare ở đầu phim đễn nỗi quá dễ đoán, chắc có mỗi vai ông Danh của Mạc Văn Khoa là tạm tròn vai, còn lại thì thất vọng thiệt...haizzz",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật,",
+        "start": 81,
+        "end": 90,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện,",
+        "start": 91,
+        "end": 102,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "độ logic",
+        "start": 103,
+        "end": 111,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko có tí mạch lạc",
+        "start": 137,
+        "end": 154
+      },
+      {
+        "role": "OPINION",
+        "text": "miễn cưỡng,",
+        "start": 300,
+        "end": 311
+      },
+      {
+        "role": "ASPECT",
+        "text": "pha chuyển cảnh",
+        "start": 266,
+        "end": 281,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lạm dụng",
+        "start": 327,
+        "end": 335
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh jumpscare",
+        "start": 346,
+        "end": 360,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "thất vọng thiệt...haizzz",
+        "start": 464,
+        "end": 488
+      }
+    ]
+  },
+  {
+    "text": "Thấy mn khen nên đi xem nhưng hơi thất vọng . Lúc xem t nhớ xem kỹ lắm mà xem xong ko đọng lại nhiều. Nói chung là vì vậy ko bt nên nói j nữa... huhu. Vs lại con quỷ không đáng sợ lắm.,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 54,
+        "end": 55
+      },
+      {
+        "role": "OPINION",
+        "text": "xem kỹ",
+        "start": 60,
+        "end": 66
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 67,
+        "end": 70
+      },
+      {
+        "role": "OPINION",
+        "text": "ko đọng lại nhiều.",
+        "start": 83,
+        "end": 101
+      },
+      {
+        "role": "OPINION",
+        "text": "không đáng sợ",
+        "start": 166,
+        "end": 179
+      },
+      {
+        "role": "ASPECT",
+        "text": "con quỷ",
+        "start": 158,
+        "end": 165,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Phim hù nhiều nha , lâu rồi chưa phim Việt nào kinh dị , mà kĩ xảo lắm nha xem cuốn nội dung dễ hiểu , diễn viên dễ ổn ko bị đơ , rcm nên xem nha ,xem xong còn nghiền,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hù",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhiều",
+        "start": 8,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim Việt",
+        "start": 33,
+        "end": 42,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh dị",
+        "start": 47,
+        "end": 54
+      },
+      {
+        "role": "OPINION",
+        "text": "kĩ xảo",
+        "start": 60,
+        "end": 66
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn",
+        "start": 79,
+        "end": 83
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu",
+        "start": 93,
+        "end": 100
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 67,
+        "end": 70
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 84,
+        "end": 92,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 103,
+        "end": 112,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn ko bị đơ",
+        "start": 116,
+        "end": 127
+      }
+    ]
+  },
+  {
+    "text": "Quả phim rời rạc nhất thế giới. Xem chán đời, ko liền mạch, bình thường mình sợ ma vleu mà mình xem còn chả sợ í, tạo hình thì giả giả, mấy đoạn nhìn kĩ xảo gì ảo như hoạt hình, có mỗi đoạn cuối là cảm động tí thôi,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 4,
+        "end": 8,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "rời rạc",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhất thế giới.",
+        "start": 17,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "chán đời,",
+        "start": 36,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "ko liền mạch,",
+        "start": 46,
+        "end": 59
+      },
+      {
+        "role": "OPINION",
+        "text": "chả sợ",
+        "start": 104,
+        "end": 110
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 91,
+        "end": 95
+      },
+      {
+        "role": "OPINION",
+        "text": "giả giả,",
+        "start": 127,
+        "end": 135
+      },
+      {
+        "role": "ASPECT",
+        "text": "tạo hình",
+        "start": 114,
+        "end": 122,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 150,
+        "end": 156,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "ảo như hoạt hình,",
+        "start": 160,
+        "end": 177
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn cuối",
+        "start": 185,
+        "end": 194,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 198,
+        "end": 206
+      },
+      {
+        "role": "MODALITY",
+        "text": "tí",
+        "start": 207,
+        "end": 209
+      }
+    ]
+  },
+  {
+    "text": "Phim được Mạc Văn Khoa diễn hay hài, còn lại chán, nội dung phim thì rời rạc lủng củng, hù ma thì giả chân sử dụng hình thức tạo dựng giả nhiều, mấy khúc hù lãng xẹt, phim dở chán, mang tiếng kêu lấy văn hoá cải lương hay hát bội nhưng thấy chưa nói lên được gì hay nhấn vào vấn đề đó,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mạc Văn Khoa",
+        "start": 10,
+        "end": 22,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn hay hài,",
+        "start": 23,
+        "end": 36
+      },
+      {
+        "role": "ASPECT",
+        "text": "còn lại",
+        "start": 37,
+        "end": 44,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "chán,",
+        "start": 45,
+        "end": 50
+      },
+      {
+        "role": "OPINION",
+        "text": "rời rạc",
+        "start": 69,
+        "end": 76
+      },
+      {
+        "role": "OPINION",
+        "text": "lủng củng,",
+        "start": 77,
+        "end": 87
+      },
+      {
+        "role": "OPINION",
+        "text": "giả chân",
+        "start": 98,
+        "end": 106
+      },
+      {
+        "role": "OPINION",
+        "text": "lãng xẹt,",
+        "start": 157,
+        "end": 166
+      },
+      {
+        "role": "OPINION",
+        "text": "dở chán,",
+        "start": 172,
+        "end": 180
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung phim",
+        "start": 51,
+        "end": 64,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hù ma",
+        "start": 88,
+        "end": 93,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "mấy khúc hù",
+        "start": 145,
+        "end": 156,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 167,
+        "end": 171,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Phim thể loại kinh dị xem cũng tạm ổn gọi là xem để biết để có trải nghiệm chứ cũng không có nhiều cái gọi là quá ấn tượng sâu sắc đáng nhớ cũng rất đáng sợ,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh dị",
+        "start": 14,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "tạm ổn",
+        "start": 31,
+        "end": 37
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 26,
+        "end": 30
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 110,
+        "end": 113
+      },
+      {
+        "role": "OPINION",
+        "text": "không",
+        "start": 84,
+        "end": 89
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng sâu sắc",
+        "start": 114,
+        "end": 130
+      }
+    ]
+  },
+  {
+    "text": "Nội dung phim hơi sạn nha. Với lại cho em hỏi nữ 9 với UL từ đầu đến cuối phim có mqh gì mà cuối phim đứng hát vọng cổ chị chị em em chung zị mng  Nhạc phim hay,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nội dung phim",
+        "start": 0,
+        "end": 13,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "sạn",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 146,
+        "end": 155,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,,,,,,,,,,,,,",
+        "start": 156,
+        "end": 172
+      }
+    ]
+  },
+  {
+    "text": "Phim xem cũng được ok doạ dật mk nhiều tại hình nv xấu k đẹp lắm không kinh dị mấy ma mãnh nhìn giống mấy mụ phù thuỷ đun thuốc độc hơn . Mn nên đi xem trải nghiệm,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "được",
+        "start": 14,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 19,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "doạ dật mk nhiều",
+        "start": 22,
+        "end": 38
+      },
+      {
+        "role": "ASPECT",
+        "text": "tại hình nv",
+        "start": 39,
+        "end": 50,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "xấu k đẹp",
+        "start": 51,
+        "end": 60
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 61,
+        "end": 64
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "OPINION",
+        "text": "không kinh dị",
+        "start": 65,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "text": "Góc quay cảnh đẹp, kỹ xảo ổn, màu sắc phù hợp phim kinh dị. Diễn xuất của các diễn viên chính, phụ đều ổn định & tròn vai. Kịch bản hay. Nhạc phim ma mị qua giọng hát Lan Hương. Cảm quan thấy hài lòng khi xem phim! Cám ơn đoàn làm phim! ,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Góc quay",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kỹ xảo",
+        "start": 19,
+        "end": 25,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu sắc",
+        "start": 30,
+        "end": 37,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 60,
+        "end": 69,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 123,
+        "end": 131,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 137,
+        "end": 146,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảnh đẹp,",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 38,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn định",
+        "start": 103,
+        "end": 110
+      },
+      {
+        "role": "OPINION",
+        "text": "tròn vai.",
+        "start": 113,
+        "end": 122
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 132,
+        "end": 136
+      },
+      {
+        "role": "OPINION",
+        "text": "ma mị",
+        "start": 147,
+        "end": 152
+      },
+      {
+        "role": "OPINION",
+        "text": "thấy hài lòng",
+        "start": 187,
+        "end": 200
+      }
+    ]
+  },
+  {
+    "text": "phim này dành cho mấy đứa ích kỉ keo kiệt :))) khá ý nghĩa nha nói về những người tham lam và kết tham thì thâm đoạn đầu hù sợ vcd nchubg nhân vật diễn khá tuyệt mng nên xem thử câu chuyện xoay quoanh lòng tham và lòng người .Xem đi tụi màyyyyyyy,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 51,
+        "end": 58
+      },
+      {
+        "role": "OPINION",
+        "text": "hù sợ vcd",
+        "start": 121,
+        "end": 130
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt",
+        "start": 156,
+        "end": 161
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 47,
+        "end": 50
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn đầu",
+        "start": 112,
+        "end": 120,
+        "emotion": "fear"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật diễn",
+        "start": 138,
+        "end": 151,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Coi thấy bình thường, mình coi chỉ bị giật mình khúc đầu do xuất hiện bất ngờ, còn lại khúc sau coi mình thấy buồn ngủ, phim k quá hay như lời review nhưng nếu đi coi giải trí thì chắc cũng ổn. Phim không đáng sợ đâu,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "thấy bình thường,",
+        "start": 4,
+        "end": 21
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 22,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 38,
+        "end": 47
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc đầu",
+        "start": 48,
+        "end": 56,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc sau",
+        "start": 87,
+        "end": 95,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "thấy buồn ngủ,",
+        "start": 105,
+        "end": 119
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 100,
+        "end": 104
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 120,
+        "end": 124,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "k quá hay",
+        "start": 125,
+        "end": 134
+      },
+      {
+        "role": "OPINION",
+        "text": "coi giải trí thì ổn.",
+        "start": 163,
+        "end": 193
+      },
+      {
+        "role": "OPINION",
+        "text": "không đáng sợ",
+        "start": 199,
+        "end": 212
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 194,
+        "end": 198,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Út Lan: Oán linh giữ của hay Út Cưng hay Út Gù rất gì và này nọ nha. Body-horror xem cũng khá là sợ, hôm qua ngồi cũng bịt mắt bịt tai các thứ! Nên thử nha mọi người!,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "gì và này nọ",
+        "start": 51,
+        "end": 63
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 47,
+        "end": 50
+      },
+      {
+        "role": "ASPECT",
+        "text": "Body-horror",
+        "start": 69,
+        "end": 80,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ,",
+        "start": 97,
+        "end": 100
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 90,
+        "end": 93
+      },
+      {
+        "role": "OPINION",
+        "text": "bịt mắt",
+        "start": 119,
+        "end": 126
+      },
+      {
+        "role": "OPINION",
+        "text": "bịt tai",
+        "start": 127,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "text": "Cũng tạm ổn khúc cuối hơi không hiểu cần làm rõ hơn xíu.Nhiều tình tiết khuất mắc mà chưa làm rõ cho lắm nói chung cũng đáng để xem thử diễn viên và kĩ xảo cũng tốt,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "role": "MODALITY",
+        "text": "Cũng tạm",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc cuối",
+        "start": 12,
+        "end": 21,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "không hiểu",
+        "start": 26,
+        "end": 36
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 62,
+        "end": 71,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "khuất mắc",
+        "start": 72,
+        "end": 81
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa làm rõ",
+        "start": 85,
+        "end": 96
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem thử",
+        "start": 120,
+        "end": 135
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 136,
+        "end": 145,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 149,
+        "end": 155,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt,,,,,,,,,,,,,",
+        "start": 161,
+        "end": 177
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 156,
+        "end": 160
+      }
+    ]
+  },
+  {
+    "text": "Lần đầu làm chuyện ấy phim hay kinh dị nhưng không sợ lắm âm thanh sống động mà rạp có mùi hơi kì màn hình đẹp rộng rãi tuyệt vời màng hình to siêu okê kịch bản hay diễn viên siu xinh kĩ xảo tuyệt vời,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 22,
+        "end": 26,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 27,
+        "end": 30
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh dị",
+        "start": 31,
+        "end": 38
+      },
+      {
+        "role": "OPINION",
+        "text": "không sợ",
+        "start": 45,
+        "end": 53
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 54,
+        "end": 57
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 58,
+        "end": 66,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "sống động",
+        "start": 67,
+        "end": 76
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 152,
+        "end": 160,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 161,
+        "end": 164
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 165,
+        "end": 174,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh",
+        "start": 179,
+        "end": 183
+      },
+      {
+        "role": "MODALITY",
+        "text": "siu",
+        "start": 175,
+        "end": 178
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 184,
+        "end": 190,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời,,,,,,,,,,,,,",
+        "start": 191,
+        "end": 213
+      }
+    ]
+  },
+  {
+    "text": "Hình ảnh, âm thanh chỉn chu. Kết mở khá hợp lí. Diễn xuất của Lâm Thanh Mỹ tốt, Rima Thanh Vy bthg hay bị nói là đơ thì giờ oke hơn nhiều (chắc hợp vai Tấm). Đáng xem nha!,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Hình ảnh,",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 10,
+        "end": 18,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "chỉn chu.",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kết",
+        "start": 29,
+        "end": 32,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "mở",
+        "start": 33,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp lí.",
+        "start": 40,
+        "end": 47
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 36,
+        "end": 39
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 48,
+        "end": 57,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt,",
+        "start": 75,
+        "end": 79
+      },
+      {
+        "role": "ASPECT",
+        "text": "Rima Thanh Vy",
+        "start": 80,
+        "end": 93,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "bthg",
+        "start": 94,
+        "end": 98
+      },
+      {
+        "role": "OPINION",
+        "text": "giờ oke",
+        "start": 120,
+        "end": 127
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơn nhiều",
+        "start": 128,
+        "end": 137
+      }
+    ]
+  },
+  {
+    "text": "Hic phim coi đúng kiểu dark horror, sợ ghê, cốt truyện nhiều plot twist bất ngờ, cái vibes đạo diễn nhìn là biết chung với làng địa ngục và kẻ ăn hồn, vừa coi vừa rén, tạo hình nhân vật kì công và đáng sợ. Phim Cám đáng để xem nha! ,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 4,
+        "end": 8,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "dark horror,",
+        "start": 23,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ",
+        "start": 36,
+        "end": 38
+      },
+      {
+        "role": "OPINION",
+        "text": "plot twist bất ngờ,",
+        "start": 61,
+        "end": 80
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 44,
+        "end": 54,
+        "emotion": "surprise"
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhiều",
+        "start": 55,
+        "end": 60
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem",
+        "start": 215,
+        "end": 226
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 206,
+        "end": 210,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Nếu nói về phim kinh dị phim này đủ kinh dị. Cốt truyện có thay đổi, Nhưng cũng tương tự. Chỉ có khúc cuối nếu Tấm sống lại thì hay hơn. Nói chung là đáng xem.  Tấm và Cám ai cũng xinh ,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 11,
+        "end": 15,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "đủ kinh dị.",
+        "start": 33,
+        "end": 44
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện",
+        "start": 45,
+        "end": 55,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "có thay đổi,",
+        "start": 56,
+        "end": 68
+      },
+      {
+        "role": "OPINION",
+        "text": "tương tự.",
+        "start": 80,
+        "end": 89
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem.",
+        "start": 150,
+        "end": 159
+      },
+      {
+        "role": "ASPECT",
+        "text": "Tấm và Cám",
+        "start": 160,
+        "end": 170,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh",
+        "start": 179,
+        "end": 183
+      }
+    ]
+  },
+  {
+    "text": "Theo cảm nhận của mình thì phim cũng có những đoạn rùng rợn, xem xong chỉ sợ ám ảnh vì có mấy chi tiết máu me với buồn nôn quá. Thấy nhiều người chê phim nhưng mình đánh giá phim này cũng được khoảng 8đ đối với mình rồi. Mặc dù cái kết hơi lãng xẹt vì bằng hình vẽ. Nhưng cũng đáng trải nghiệm. Mình thấy không tệ tới nỗi như mọi người nóinên thử he,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 27,
+        "end": 31,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "rùng rợn,",
+        "start": 51,
+        "end": 60
+      },
+      {
+        "role": "OPINION",
+        "text": "ám ảnh",
+        "start": 77,
+        "end": 83
+      },
+      {
+        "role": "OPINION",
+        "text": "buồn nôn",
+        "start": 114,
+        "end": 122
+      },
+      {
+        "role": "OPINION",
+        "text": "máu me",
+        "start": 103,
+        "end": 109
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 18,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "8đ",
+        "start": 200,
+        "end": 202
+      },
+      {
+        "role": "MODALITY",
+        "text": "khoảng",
+        "start": 193,
+        "end": 199
+      },
+      {
+        "role": "HOLDER",
+        "text": "đối với mình",
+        "start": 203,
+        "end": 215
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 228,
+        "end": 235,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lãng xẹt",
+        "start": 240,
+        "end": 248
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 236,
+        "end": 239
+      }
+    ]
+  },
+  {
+    "text": "Mình đi xem 1m do tò mò vì phần trailer khá cuốn, phim nhiều tình tiết giật gân, cái kết tuy k xứng lắm vì chưa giải quyết được vấn đề triệt để. Mong kết trọn vẹn hơn cho người ở hiền gặp lành, ác thì ác trừng trị thôi  mê Tấm vì quá xinhhhh .Mê ekip làm phim nên vẫn đánh giá cao nha, mình cũng thuộc bạo mà xem phim giật mình mấy lần. Xứng đáng đi coi nha mọi người ơiiii,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phần trailer",
+        "start": 27,
+        "end": 39,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn,",
+        "start": 44,
+        "end": 49
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 40,
+        "end": 43
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 50,
+        "end": 54,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "giật gân,",
+        "start": 71,
+        "end": 80
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 81,
+        "end": 88,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "k xứng",
+        "start": 93,
+        "end": 99
+      },
+      {
+        "role": "OPINION",
+        "text": "giải quyết được vấn đề",
+        "start": 112,
+        "end": 134
+      }
+    ]
+  },
+  {
+    "text": "Không phải xuất sắc quá nhưng đáng xem. Phim nhiều cảnh dùng rợn. Phim tựa tấm cám cũ nhưng khai thác thêm cốt truyện mới làm cho phim thêm sống động hơn. Điên viên diễn đều rất tốt nhưng cốt trưyen lần sau làm được sâu sắc hơn nữa thì phim quá ok. Phim cũng mang lại nhiều góc nhìn thêm về thời cổ đại,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Không xuất sắc",
+        "start": 0,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem.",
+        "start": 30,
+        "end": 39
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 20,
+        "end": 23
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 40,
+        "end": 44,
+        "emotion": "fear"
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhiều",
+        "start": 45,
+        "end": 50
+      },
+      {
+        "role": "OPINION",
+        "text": "cảnh dùng rợn.",
+        "start": 51,
+        "end": 65
+      },
+      {
+        "role": "OPINION",
+        "text": "sống động",
+        "start": 140,
+        "end": 149
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 107,
+        "end": 117,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Điên viên",
+        "start": 155,
+        "end": 164,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn tốt",
+        "start": 165,
+        "end": 181
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 174,
+        "end": 177
+      }
+    ]
+  },
+  {
+    "text": "Phim cũng khá là hay không đến nỗi nào mà mình thấy nhiều người chê quá. Diễn viên đẹp, diễn xuất tốt, bối cảnh đẹp, nhạc phim cũng hay. Nói chung là mọi người nên tự trải nghiệm để cảm nhận rõ hơn về bộ phim, có điều tạo hình Bạch Lão nhìn không có đáng sợ, nhìn nó kiểu bị giả giả sao á. Tổng quan thì phim ở mức khá,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "role": "OPINION",
+        "text": "không đến nỗi nào",
+        "start": 21,
+        "end": 38
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 73,
+        "end": 82,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 88,
+        "end": 97,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bối cảnh",
+        "start": 103,
+        "end": 111,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 83,
+        "end": 87
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt,",
+        "start": 98,
+        "end": 102
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 112,
+        "end": 116
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 117,
+        "end": 126,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 132,
+        "end": 136
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 127,
+        "end": 131
+      },
+      {
+        "role": "ASPECT",
+        "text": "tạo hình",
+        "start": 218,
+        "end": 226,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "không đáng sợ,",
+        "start": 241,
+        "end": 258
+      },
+      {
+        "role": "OPINION",
+        "text": "giả giả",
+        "start": 275,
+        "end": 282
+      }
+    ]
+  },
+  {
+    "text": "Kịch bản lỏng. Cái vòng cổ giúp quỷ không động đến được nhưng sao mấy ông vẫn bị nhập. Khi Cám bị tế Bờm đến để làm gì, Cám biết là Bờm sẽ chết nhưng không Bờm vẫn sống kỳ diệu. Tại sao lại là Tấm cơ thể tấm  để trường sinh bất lão. Cuối cùng lại thì con quỷ đấy chỉ lừa gia tộc này để giết người. Các vị trưởng làng vô dụng. Con quỷ yếu quá, đấu tay đôi vs Tấm suýt chết, cái vòng đấy lực yếu phạm vi tác động 10cm. Là tôi tôi rèn thành kiếm thì có sát thương hơn,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lỏng.",
+        "start": 9,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "text": "toa nói thật chứ suốt 120p xem vẫn đang ko hiểu xem cái gì, cốt truyện thì tụt ngủn , làm cảnh máu me thì nhiều thật sự cảm thấy quá tốn tiền của đi xem và điểm sáng duy nhất của phim chắc là diễn viên tấm, trời mê chị này mà kết như l vậy,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "toa",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "ko hiểu",
+        "start": 40,
+        "end": 47
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 60,
+        "end": 70,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "tụt ngủn",
+        "start": 75,
+        "end": 83
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh máu me",
+        "start": 90,
+        "end": 101,
+        "emotion": "disgust"
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhiều",
+        "start": 106,
+        "end": 111
+      },
+      {
+        "role": "OPINION",
+        "text": "quá tốn tiền của",
+        "start": 129,
+        "end": 145
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên tấm,",
+        "start": 192,
+        "end": 206,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "điểm sáng",
+        "start": 156,
+        "end": 165
+      },
+      {
+        "role": "MODALITY",
+        "text": "duy nhất",
+        "start": 166,
+        "end": 174
+      }
+    ]
+  },
+  {
+    "text": "Không phải là quá xuất sắc nhưng phải dành lời khen cho phim. Đôi khi sự yêu thương không được diễn đạt đúng cách cũng dẫn đến nhiều hệ lụy. Cũng là Tấm Cám nhưng được khai thác sâu hơn, ma mị hơn và không kém phần kịch tính. Đây là bộ phim kinh dị Việt Nam mình theo dõi hết vì không đoán trước được kết quả mặc dù đã đọc Tấm Cám. 1 bộ phim rất đáng để xem,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Không xuất sắc",
+        "start": 0,
+        "end": 26
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "dành lời khen",
+        "start": 38,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Phim việt nhưng cũng khá ổn cốt chuyện thay đổi khá nhiều diễn viên bạn đóng vai Cám khá oke nhập vai nma do còn phần 2 nên kết đang bị hẫng tình tiết đoạn thái tử xử Cám giả quá nhanh vì bằng mỗi 1 cái ảnh . Phim có một số đoạn kinh dị cũng được nói chung là tuỳ quan điểm mn nên xem để có cái nhing khách quan hơn,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "khá ổn",
+        "start": 21,
+        "end": 27
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt chuyện",
+        "start": 28,
+        "end": 38,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "thay đổi khá nhiều",
+        "start": 39,
+        "end": 57
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên đóng vai Cám",
+        "start": 58,
+        "end": 84,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "oke",
+        "start": 89,
+        "end": 92
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 85,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "Phim kinh dị này chắc do đạo diễn làm nhầm hay sao chứ , Như phim hài, nhân vật phụ gì toàn ngu ngơ, coi thường iq người xem à,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim kinh dị",
+        "start": 0,
+        "end": 12,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "Như phim hài,",
+        "start": 57,
+        "end": 70
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật phụ",
+        "start": 71,
+        "end": 83,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "toàn ngu ngơ,",
+        "start": 87,
+        "end": 100
+      },
+      {
+        "role": "OPINION",
+        "text": "coi thường iq người xem",
+        "start": 101,
+        "end": 124
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, coi cuốn lắm luôn á, kết csaus phim chặt chez nữa, mà vui là tui canh lịch gaowj đoan fphim luôn quá đã luôn ấy, xem đươcj chụp hình với các diễn viên,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn",
+        "start": 14,
+        "end": 18
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "role": "ASPECT",
+        "text": "kết csaus phim",
+        "start": 31,
+        "end": 45,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "chặt chez",
+        "start": 46,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "Nói thiệt là coi vì Lâm Thanh Mỹ với Rima Thanh Vy thôi, tình tiết phim chưa rõ ràng, khai thác còn \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"văn mẫu\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" quá, nhất là ở cái thoại á! Nhưng vẫn mê điệu múa quỷ thần nha 8/10 thoi\"\"\"\"\"\"\"\",,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tình tiết phim",
+        "start": 57,
+        "end": 71,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa rõ ràng,",
+        "start": 72,
+        "end": 85
+      },
+      {
+        "role": "OPINION",
+        "text": "\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"văn mẫu\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"",
+        "start": 100,
+        "end": 139
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá,",
+        "start": 140,
+        "end": 144
+      },
+      {
+        "role": "OPINION",
+        "text": "mê",
+        "start": 178,
+        "end": 180
+      },
+      {
+        "role": "ASPECT",
+        "text": "điệu múa quỷ thần",
+        "start": 181,
+        "end": 198,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "8/10",
+        "start": 203,
+        "end": 207
+      }
+    ]
+  },
+  {
+    "text": "Phim hơi nhạt một xíu không biết phải do cắt nhiều cảnh quá hay không nên mình thấy nó không liên mạch lắm. Còn về việc hóa trang các nhân vật thì chỉnh chu đẹp mà cũng ghê lắm,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhạt",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "không liên mạch",
+        "start": 87,
+        "end": 102
+      }
+    ]
+  },
+  {
+    "text": "Phim hơi nhạt, các tình tiết ma chưa đáng sợ. Cảm thấy k hay cho lắm nha,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhạt,",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 19,
+        "end": 28,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa đáng sợ.",
+        "start": 32,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "Cảm thấy k hay",
+        "start": 46,
+        "end": 60
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 65,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "text": "Thích phum này lắm luôn. Phim siêu hay, nhiều pha hành động thú vị, hơi bị thích bé răng sún trong phim. Ai rảnh nên thử đi cho biết, hay lắm luôn,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Thích",
+        "start": 0,
+        "end": 5
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 15,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 25,
+        "end": 29,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 35,
+        "end": 39
+      },
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 30,
+        "end": 34
+      },
+      {
+        "role": "ASPECT",
+        "text": "pha hành động",
+        "start": 46,
+        "end": 59,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị,",
+        "start": 60,
+        "end": 67
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 134,
+        "end": 137
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 138,
+        "end": 141
+      }
+    ]
+  },
+  {
+    "text": "Live action như vậy là đã thành công rồi nhưng mà tuyến nhân vật chưa chặt chẽ mấy rồng chúa gì được cái mã chứ toàn đứng cho tụi kia đánh thoại hơi đơ,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tuyến nhân vật",
+        "start": 50,
+        "end": 64,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa chặt chẽ",
+        "start": 65,
+        "end": 78
+      },
+      {
+        "role": "ASPECT",
+        "text": "thoại",
+        "start": 139,
+        "end": 144,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "đơ,,,,,,,,,,,,,",
+        "start": 149,
+        "end": 164
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 145,
+        "end": 148
+      }
+    ]
+  },
+  {
+    "text": "siu rcm nha phim hay lắm bám sát bản hoạt hình mà cgiac xem rạp nó đỉnh lắm mng, âm thanh hình ảnh đỉnh chóp luôn á. phim này tuổi thơ của nh ng trong đó có t quá là mê r,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 12,
+        "end": 16,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 81,
+        "end": 89,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 90,
+        "end": 98,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh chóp",
+        "start": 99,
+        "end": 108
+      }
+    ]
+  },
+  {
+    "text": "hoàn hảo cho một bản live action mặc dù đã xem lại bản hoạt hình hàng chục lần nhma vẫn ko hề cảm thấy chán khi xem phim,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hoàn hảo",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "ko hề cảm thấy chán",
+        "start": 88,
+        "end": 107
+      }
+    ]
+  },
+  {
+    "text": "Khá hay ạ. Có yếu tố hài. Mình đi xem với bạn mà cười thôi dồi:))) mình rất thích Răng sún tròi oi nhìn đáng iu xỉu. Nhìn RS là mình lại nghĩ tới con mều béo của mình.,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "Khá",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "OPINION",
+        "text": "yếu tố hài.",
+        "start": 14,
+        "end": 25
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình với bạn",
+        "start": 26,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "cười thôi dồi:)))",
+        "start": 49,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "text": "Xem về cảm giác còn lân lân mãi. Có ai xem Chú rồng mà ra con Mèo Đen giống tui không, đáng yêu không chịu nổi luôn á. Xem hơi trễ nhưng có than điểm 1000 tui cũng cho hết kkk ,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "cảm giác còn lân lân",
+        "start": 7,
+        "end": 27
+      },
+      {
+        "role": "ASPECT",
+        "text": "Chú rồng",
+        "start": 43,
+        "end": 51,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng yêu",
+        "start": 87,
+        "end": 95
+      }
+    ]
+  }
+]

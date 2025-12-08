@@ -1,0 +1,327 @@
+[
+  {
+    "text": "Một bộ phim thể loại thể thao kịch tính ko thể bỏ qua, khi xem mình lại hồi tưởng đến những cái tên như Ford vs Ferrari, Rush, Gran Turismo. Tất cả đều là siêu phẩm đưa người xem vào những cuộc đua thật sự",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 4,
+        "end": 11,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính",
+        "start": 30,
+        "end": 39
+      },
+      {
+        "role": "OPINION",
+        "text": "ko thể bỏ qua,",
+        "start": 40,
+        "end": 54
+      }
+    ]
+  },
+  {
+    "text": "Phim này quá ư là hay nha mọi người mọi người phải xem nha vì diễn viên  tôi có thấy hay Máy pha hành động đúng đỉnh luôn mọi người",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "role": "ASPECT",
+        "text": "pha hành động",
+        "start": 92,
+        "end": 105,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 111,
+        "end": 115
+      }
+    ]
+  },
+  {
+    "text": "Quá tuyệt vời, không có từ ngữ nào để diễn tả. Dàn diễn viên phụ toàn là những tay đua F1 thật sự. Bộ phim cho tôi thấy cái nhìn chân thực phía sau bánh lái của những tay đua F1.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "diễn viên phụ",
+        "start": 51,
+        "end": 64,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "thật",
+        "start": 90,
+        "end": 94
+      },
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 99,
+        "end": 106,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "chân thực",
+        "start": 129,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "text": "Y như Tên Phim.F1 rất xịn xò và nhiều tình tiết hay,gay cấn.Rất đáng để ra rạp cuối tuần này ah",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim.F1",
+        "start": 10,
+        "end": 17,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "xịn xò",
+        "start": 22,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay các bạn nên xem thử.Hay hơn khi ra rạp xem nhé và hãy xem cùng bạn bè, gia đình và người thân.Kĩ xảo phim này đỉnh dã man. Nhạc phim oke",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 114,
+        "end": 118,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 123,
+        "end": 127
+      },
+      {
+        "role": "MODALITY",
+        "text": "dã man.",
+        "start": 128,
+        "end": 135
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 136,
+        "end": 145,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "oke",
+        "start": 146,
+        "end": 149
+      }
+    ]
+  },
+  {
+    "text": "Phim okela duyệt nên xem, phim hay, kĩ xảo hay, đỉnh,nhạc phim hay, kịch bản tốt, diễn viên biểu cảm xuất sắc, phim hay kĩ xảo tuyệt vời anh em k nên bỏ qua",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "okela",
+        "start": 5,
+        "end": 10
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 26,
+        "end": 30,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 31,
+        "end": 35
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 36,
+        "end": 42,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 43,
+        "end": 47
+      },
+      {
+        "role": "ASPECT",
+        "text": "đỉnh,nhạc phim",
+        "start": 48,
+        "end": 62,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 63,
+        "end": 67
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 68,
+        "end": 76,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt,",
+        "start": 77,
+        "end": 81
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 82,
+        "end": 91,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc,",
+        "start": 101,
+        "end": 110
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 111,
+        "end": 115,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 116,
+        "end": 119
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 120,
+        "end": 126,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 127,
+        "end": 136
+      }
+    ]
+  },
+  {
+    "text": "Phim f1 ra phải gọi là sống động góc quay cực đỉnh của chóp , không có gì để chê cho phim F1 lần này phải gọi là kinh điển",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim f1",
+        "start": 0,
+        "end": 7,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "sống động",
+        "start": 23,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "góc quay",
+        "start": 33,
+        "end": 41,
+        "emotion": "surprise"
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực",
+        "start": 42,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 46,
+        "end": 50
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim F1",
+        "start": 85,
+        "end": 92,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh điển",
+        "start": 113,
+        "end": 122
+      }
+    ]
+  }
+]

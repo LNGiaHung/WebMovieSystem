@@ -1,0 +1,392 @@
+[
+  {
+    "text": "Phim doraemon rất hayy, nhân vật dễ thương đồ hoạ màu sắc tươi sáng phù hợp với độ tuổi thiếu nhi, nội dung ý nghĩa, mình coi bản lồng tiếng vì tò mò nhưng cũng không đến nỗi nào",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hayy,",
+        "start": 18,
+        "end": 23
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 24,
+        "end": 32,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Má t đoán quá đỉnh hay do phim dễ đoán nhỉ =))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 26,
+        "end": 30,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ đoán",
+        "start": 31,
+        "end": 38
+      },
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 3,
+        "end": 4
+      }
+    ]
+  },
+  {
+    "text": "Phim hay ổn lăm nha mẫy bà, cũng vui nữa xem phim với tâm thế đừng đặt quá nhiều kì vọng là được thôi chứ đừng đánh giá cao quá nha. Vui vẻ mà đi xem thôi là được rồi nè nên đi xem nha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay ổn",
+        "start": 5,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "text": "phim hay nắm, đoạn đầu hơi chán xí, nhân vật tiếng hay mà bố mẹ bé tóc vàng kia giọng khác nghe không hợp xíu nào, cơ mà doraemon trong tranh cutii nên vẫn rcm xem nhaaa",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn đầu",
+        "start": 14,
+        "end": 22,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "chán",
+        "start": 27,
+        "end": 31
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 36,
+        "end": 44,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Phim thật sự rất hay, lồng tiếng của cậu họa sĩ có thể tệ nhưng mà câu \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"nobita kỳ nha\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\" đã khiến tui phải xem bằng được lồng tiếng â trời, phim quá ư là dthw",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 17,
+        "end": 21
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 13,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 22,
+        "end": 32,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ",
+        "start": 55,
+        "end": 57
+      },
+      {
+        "role": "MODALITY",
+        "text": "có thể",
+        "start": 48,
+        "end": 54
+      },
+      {
+        "role": "HOLDER",
+        "text": "tui",
+        "start": 606,
+        "end": 609
+      }
+    ]
+  },
+  {
+    "text": "Các tập phim nào mình xem ở rạp cũng đều hay hết á, âm thanh đồ hoạ tuyệt,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tập phim",
+        "start": 4,
+        "end": 12,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 52,
+        "end": 60,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "đồ hoạ",
+        "start": 61,
+        "end": 67,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt,",
+        "start": 68,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "text": " tuy nhiên phim có vài đoạn lồng tiếng nghe không được xuôi tai lắm, hụt mood.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 10,
+        "end": 14,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 27,
+        "end": 37,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuôi tai",
+        "start": 54,
+        "end": 62
+      },
+      {
+        "role": "MODALITY",
+        "text": "không được",
+        "start": 43,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "Phim vậy cũng hay rồi cũng tương tự các tập truyện dài doraemon hồi trước dễ đoán kịch bản, nhưng mà lồng tiếng thập cẩm quá lung tung nghe cứ sao sao á còn phim thì rất ok",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "MODALITY",
+        "text": "vậy cũng",
+        "start": 5,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản,",
+        "start": 82,
+        "end": 91,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 101,
+        "end": 111,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nếu hiểu biết về bối cảnh lịch sử giữa Hàn và Nhật, đan xen giữa tâm linh, chính trị. Nội dung triển khai sự kiện có thật trong lịch sử, lấy nguồn cảm hứng từ các nhân vật có thật ngày xưa nên phải hiểu biết thì mới hiểu đc ngụ ý nội dung phim. Còn vài chi tiết hơi dài dòng giữa các nhân vật nhưng cơ bản mình thấy nội dung mới mẻ không bao gồm yếu tố giật gân nên yên tâm chỉ hù do nhạc nền thôi chứ cũng không sợ lắm! Tạm đc",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "bối cảnh",
+        "start": 26,
+        "end": 34,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 95,
+        "end": 103,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 172,
+        "end": 180,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "chi tiết",
+        "start": 262,
+        "end": 270,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "dài dòng",
+        "start": 275,
+        "end": 283
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 271,
+        "end": 274
+      },
+      {
+        "role": "ASPECT",
+        "text": "yếu tố giật gân",
+        "start": 355,
+        "end": 370,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc nền",
+        "start": 393,
+        "end": 401,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Phải nói là đỉnh luôn á, phim có nói về lịch sử Hàn Quốc, Triều Tiên, Nhật Bán. Nói về phong thuỷ, thuyết ngũ hành và tâm linh. Không có gì để chê hết. Phim sẽ không ghê theo kiểu ma quỷ hay kinh dị mà thiên về yếu tố lịch sử và tâm linh. Nên ai mà kỳ vọng phim phải giật gân như phim ma của Mỹ hay ghê rợn như Nhật hoặc Thái thì mình nghĩ sẽ không thích phim này lắm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 12,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 25,
+        "end": 29,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Các cảnh phim chủ yếu màu tối. Mỗi hình ảnh phim đều có những ý nghĩa nhất định. Mạch phim chậm, âm thanh hỗ trợ các cảnh kinh dị sống động gây cảm giác hồi hộp, kịch tính. Phim không có các cảnh hù dọa, tình tiết tập trung chủ yếu là câu chuyện liên quan tâm linh và phong thủy nhưng vẫn gây ấn tượng cho người xem. Tuy nhiên, nếu không tìm hiểu trước sẽ thấy phim có nhiều hình ảnh và chi tiết gây khó hiểu. Tóm lại, Exhuma vẫn là một bộ phim tâm linh, bí ẩn đáng xem. ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cảnh phim",
+        "start": 4,
+        "end": 13,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh phim",
+        "start": 35,
+        "end": 48,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 62,
+        "end": 69
+      },
+      {
+        "role": "ASPECT",
+        "text": "Mạch phim",
+        "start": 81,
+        "end": 90,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 97,
+        "end": 105,
+        "emotion": "optimism"
+      }
+    ]
+  }
+]

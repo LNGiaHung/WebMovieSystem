@@ -1,0 +1,417 @@
+[
+  {
+    "text": "Tui thích xem nội dung giống vầy lắm, phim này hài nha tui cười mấy khúc luôn. Kaity Nguyễn đẹp dữ thần luôn, xem phim tui thấy giống thực tế nha có mấy bà biết mấy ông bạn thân thích mình luôn nma vẫn như v á, nói chung y chang phim luôn",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Tui",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "MODALITY",
+        "text": "thích",
+        "start": 4,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung hài",
+        "start": 14,
+        "end": 50,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Hay nên xem nha đi cùng bạn bè người thân hoặc với người yêu thì nhức lách luôn nhé rất hài lòng với bộ phim này nhá vừa đi xem phim vừa diện đồ thì thôi rồi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim này",
+        "start": 101,
+        "end": 112,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "nhức lách luôn",
+        "start": 65,
+        "end": 79
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất hài lòng",
+        "start": 84,
+        "end": 96
+      },
+      {
+        "role": "MODALITY",
+        "text": "nên xem",
+        "start": 4,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "text": "Phim hay lắm nha mọi người từ nhẹ nhàng, từ thân tới yêu xong lại cưới 1 tình yêu vun đắp cho người xem thấy chỉ cần có nhau thì luôn vui vẻ hạnh phúc, nói chung cái kết khác viên mãn mọi người nên xem thử nhé #yeunhambanthan",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay lắm",
+        "start": 5,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "cái kết viên mãn",
+        "start": 162,
+        "end": 183
+      },
+      {
+        "role": "OPINION",
+        "text": "vui vẻ hạnh phúc,",
+        "start": 134,
+        "end": 151
+      },
+      {
+        "role": "MODALITY",
+        "text": "nên xem thử",
+        "start": 194,
+        "end": 205
+      }
+    ]
+  },
+  {
+    "text": "phim hay cốt truyện tạm được nói chung cũng xứng đáng đi xem diễn viên diễn cũng okay khôbg phải đơ quá",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 9,
+        "end": 19,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 61,
+        "end": 70,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tạm được",
+        "start": 20,
+        "end": 28
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "xứng đáng",
+        "start": 44,
+        "end": 53
+      },
+      {
+        "role": "OPINION",
+        "text": "khôbg phải đơ quá",
+        "start": 86,
+        "end": 103
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng okay",
+        "start": 76,
+        "end": 85
+      }
+    ]
+  },
+  {
+    "text": "Phim khá hấp dẫn mọi người hãy thử , hài lòng đáng xem  cũng tạm ý nghiwax tnsh cảm động ít giả trí cho vui nếu không có dì để làm hãi chọn pim để coi cũng khá ổn áp",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá hấp dẫn",
+        "start": 5,
+        "end": 16
+      },
+      {
+        "role": "OPINION",
+        "text": "hài lòng",
+        "start": 37,
+        "end": 45
+      },
+      {
+        "role": "MODALITY",
+        "text": "đáng xem",
+        "start": 46,
+        "end": 54
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá ổn áp",
+        "start": 155,
+        "end": 164
+      },
+      {
+        "role": "OPINION",
+        "text": "tạm",
+        "start": 60,
+        "end": 63
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 79,
+        "end": 87
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, ý nghĩa, nội dung phim nói về tình cảm gia đình, nhất là giữa cha và con, diễn viên đóng hay, phim được đầu tư chỉnh chu. Đáng đi xem nha mọi người",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay, ý nghĩa,",
+        "start": 5,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 19,
+        "end": 27,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 84,
+        "end": 93,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 99,
+        "end": 103
+      },
+      {
+        "role": "OPINION",
+        "text": "Đáng đi xem",
+        "start": 132,
+        "end": 143
+      }
+    ]
+  },
+  {
+    "text": "Mình 24 tuổi dù có thể phim gây thất vọng tí, nhưng những gì đọng lại thật sự rất ý nghĩa. Mình xem phim xong là 01h30 phút sáng điều đầu tiên mình bước ra khỏi rạp là nhắn cho ba một tin nhắn “ thương ba quá, ba ngủ ngon nha “",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 23,
+        "end": 27,
+        "emotion": "sadness"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất ý nghĩa.",
+        "start": 78,
+        "end": 90
+      },
+      {
+        "role": "MODALITY",
+        "text": "thất vọng tí,",
+        "start": 32,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "Mình không nghĩ khi xem bộ phim này có góc nhìn khác về người cha luôn nghiêm khắc, khắc khe với mình nỗi lo người cha càng lớn, yêu thương con càng nhiều. Nhân vật Tâm và chú Phước giống mình và cha quá, Khi mình chuẩn bị thi tốt nghiệp12 muốn học ngành nghề mình yêu thích nhưng cha thì không bắt buộc mình phải theo ý cha nhưng rồi học ngành theo ý cha cho vui rồi.....Và từ đó khiến mình và cha dần xa cách hơn nữa. Coi xong phim này mình muốn về ôm ba. Phim quá ý nghĩa luôn ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 24,
+        "end": 31,
+        "emotion": "sadness"
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 458,
+        "end": 462,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 463,
+        "end": 466
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 467,
+        "end": 474
+      }
+    ]
+  },
+  {
+    "text": "Phim thì tuỳ theo cảm xúc vs lại ng xem, ai có hoàn cảnh giống hay tương tự như phim thì đặt ng coi vào phim sẽ rất hay và cảm động nó chạm đến trái tim ng xem rất nhìu. Tóm lại những ng nào có tư tưởng hay hoàn cảnh giống phim sẽ hỉu phim hơn nó sẽ cuốn và hồi hộp coi đến cuối",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "sadness"
+      },
+      {
+        "role": "HOLDER",
+        "text": "ng xem,",
+        "start": 33,
+        "end": 40
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 123,
+        "end": 131
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 116,
+        "end": 119
+      },
+      {
+        "role": "OPINION",
+        "text": "chạm đến trái tim",
+        "start": 135,
+        "end": 152
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn",
+        "start": 250,
+        "end": 254
+      },
+      {
+        "role": "OPINION",
+        "text": "hồi hộp coi đến cuối",
+        "start": 258,
+        "end": 278
+      }
+    ]
+  },
+  {
+    "text": "Thực sự mỗi phần phim đều mang các thông điệp khác nhau, cách LH khai thác về chủ đề gia đình lần này nhẹ nhàng, tình tiết đan xen giữa quan niệm khác nhau của 3 thế hệ, đi từ những mâu thuẫn nội tâm chuyển sang sự thấu hiểu, thông cảm, ủng hộ . Nhạc nền phim hay, bối cảnh phim rất đẹp, gần gũi, khúc cuối dù có thể đoán được nhưng vẫn xúc động .Diễn viên rất dễ thương, duyên dáng từ dàn chính đến phụ.Phim thích hợp khi trải nghiệm cùng gia đình",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 17,
+        "end": 21,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "thông điệp khác nhau,",
+        "start": 35,
+        "end": 56
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng,",
+        "start": 102,
+        "end": 112
+      },
+      {
+        "role": "OPINION",
+        "text": "thấu hiểu,",
+        "start": 215,
+        "end": 225
+      },
+      {
+        "role": "OPINION",
+        "text": "thông cảm, ủng hộ",
+        "start": 226,
+        "end": 243
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc nền",
+        "start": 246,
+        "end": 254,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": ".Diễn viên",
+        "start": 346,
+        "end": 356,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "thích hợp",
+        "start": 409,
+        "end": 418
+      }
+    ]
+  }
+]

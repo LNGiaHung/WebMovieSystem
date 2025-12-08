@@ -1,0 +1,448 @@
+[
+  {
+    "text": "Với mình là một cảm giác vừa đủ, phim không dài cũng không ngắn, dễ hiểu truyền tải thông điệp cụ thể rõ ràng. Không có khoảnh khắc nào là thừa thãi và nếu có cố tìm ra 1 cảnh thừa thì có lẽ đó là cảnh đầu phim... Không thể phủ nhận tài năng làm phim của TT sau tới 3 bộ phim bùng nổ như vậy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 33,
+        "end": 37,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "thông điệp",
+        "start": 84,
+        "end": 94,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "rõ ràng.",
+        "start": 102,
+        "end": 110
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh đầu phim...",
+        "start": 197,
+        "end": 213,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Mai là 1 bộ phim cực kì xuất sắc, lột tả rất thực về xã hội bây giờ. Bộ phim mang đến rất nhiều khung bậc cảm xúc vui buồn,.... Nếu có thời gian tôi vẫn sẽ xem lại Mai thêm nhiều lần nữa.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 9,
+        "end": 16,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc,",
+        "start": 24,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Chắc chưa đủ trải nghiệm nên coi phim cũng thấy bình thường , cuộc đời Mai bị đẩy vào nghịch cảnh từ nhỏ hết bán **** lo cho mẹ nằm bv xong tự t* , lớn lên thì cha báo cờ bạc từ 50tr lên 500tr , xong khúc cuối phim kể lại chuyện cũ để",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 33,
+        "end": 37,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "bình thường",
+        "start": 48,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim này rất sâu sắc tuy có thể không lấy đi nhiều nước mắt như “Bố Già” . Nhưng phim “Mai” là bộ phim đáng để trải nghiệm, màu phim đẹp mình khá thích màu của phim này nó như cuộc đời của nhân vật Mai vậy. Đối với bản thân mình thì mình thấy cái kết là cái đáng giá nhất, không mơ mộng như các bộ phim sau bao nhiêu sóng gió thì ta lại bên nhau,nó như cái tát cho những người thích mơ mộng như mình lúc đó khiến mình không kiềm được nước mắt vì thấy thương cho cuộc đời của Mai. Nói chung là tuỳ gu người xem nhưng bản thân thấy ổn nên xemmm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "sâu sắc",
+        "start": 16,
+        "end": 23
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu phim",
+        "start": 127,
+        "end": 135,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 136,
+        "end": 139
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 140,
+        "end": 144
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 246,
+        "end": 253,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Mua đâu cũng đc nhưng ko nên mua cgv vĩnh trung đn nha mn, xem phim mà điều hoà nóng, thang máy đi thì ko có xem trong đợi thang máy muốn xỉu. Ko bh ghé lần 2. Cùng tiền qua galaxy xem ổn hơn.Về phim khá hay tuy nhiên tuỳ cảm nhận mỗi người khác nhau và quan trọng là độ trải đời nữa. Chúc mừng trấn thành",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 195,
+        "end": 199,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 204,
+        "end": 207
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 200,
+        "end": 203
+      }
+    ]
+  },
+  {
+    "text": "Phim khá hay. Nhưng mình chê kết phim nha. Mình để ý thấy trong phim Mai vẫn chờ Sâu ( đeo cộng dây chuyền Sâu tặng ) nhưng Sâu đã có gia đình. Nếu kết Mai cũng có gia đình hạnh phúc hoặc 2 người gặp lại rồi hạnh phúc cùng nhau sẽ hay hơn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "kết phim",
+        "start": 29,
+        "end": 37,
+        "emotion": "disgust"
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 20,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "Không biết có phải mình là người duy nhất chê Mai không. Nhưng đây là bộ phim thiếu chiều sâu nhất mình từng xem. Tò mò vì đọc seeding trên mạng vài câu thoại viral tách lẻ những đoạn cut thì có vẻ hay đó nhưng xem tổng thể cgi cũng không tới. Các tuyến nhân vật không đi sâu vào mạch cảm xúc xũng không tròn đc vai. Chắc 2 nhân vật ấn tượng nhất là chị Ngọc và Tiểu Vy. Chốt lại bỏ ra 150k thì mình sẽ chọn mua cốc 2land rồi lên netflix xem phim. Quan điểm cá nhân thôi ạ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 19,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "chê",
+        "start": 42,
+        "end": 45
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 70,
+        "end": 77,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tổng thể",
+        "start": 215,
+        "end": 223,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 254,
+        "end": 262,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Cá nhân mình là fan TT nhưng thành thật thì mình không ấn tượng với phim này lắm , mình thấy Bố Già vẫn là phim gây nhiều ấn tượng với mình hơn , tình tiết phim nhanh chưa cảm đã chuyển cảnh , bài nhạc cuối phim khiến mình cũng rùng mình , phim ở mức khá",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 68,
+        "end": 72,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 55,
+        "end": 63
+      },
+      {
+        "role": "MODALITY",
+        "text": "không",
+        "start": 49,
+        "end": 54
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết phim",
+        "start": 146,
+        "end": 160,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc cuối phim",
+        "start": 197,
+        "end": 211,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "huhuhuhu mình kh biết nói như nào nữa nhưng phim đỉnh lắm, đúng là phim Trấn Thành phân cảnh nào cũng ẩn ý sâu sắc hi vọng mng sẽ đón nhận phim đông đảo hơn nữaaaaa. Coi xong ra khỏi rạp vẫn còn khóc ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 44,
+        "end": 48,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 49,
+        "end": 53
+      },
+      {
+        "role": "ASPECT",
+        "text": "phân cảnh",
+        "start": 83,
+        "end": 92,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, cảnh hành động siu đỉnh, đỉnh nóc kịch trần, đáng xem nha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh hành động",
+        "start": 10,
+        "end": 24,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh,",
+        "start": 29,
+        "end": 34
+      },
+      {
+        "role": "MODALITY",
+        "text": "siu",
+        "start": 25,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Phim khá hay, lâu rồi mới lại được trải nghiệm cảm giác xem một bộ phim Toku ngoài rạp. Là một fan của dòng phim Ultraman nói riêng hay Tokusatsu nói chung chắc chắn không thể bỏ lỡ!!!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 5,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim các bé rất thích thú, 1 vài nhân vật lồng tiếng chưa hay nhưng cũng ko ảnh hưởng nhiều đến bộ phim. Rất đáng để dẫn các bé đi trải nghiệm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 36,
+        "end": 44,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nhm lồng tiếng quốc vương và vk ko đc hay cho lắm nhm phim hay lắm nha đáng để đi xem kịch bản vui nhộn hài hước hy vọng lần sau doremon sẽ chọn ng lồng tiếng phù hợp hơn cảm ơn ạ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 95,
+        "end": 103,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui nhộn",
+        "start": 104,
+        "end": 112
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Nội dung phim hay nhưng mà lồng tiếng của Salim Long hạt nhài làm giảm 1 nửa độ hay. Đến đoạn thoại của Salim, Long chỉ ước gì bị tắt tiếng. Chưa xem phim nào có lồng tiếng giở như này….",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nội dung phim",
+        "start": 0,
+        "end": 13,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 27,
+        "end": 37,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "giở",
+        "start": 173,
+        "end": 176
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim dành cho khối nghỉ hè...nhưng các khối khác vẫn bon chen tìm về tuổi thơ được nha. Xem cùng gia đình là một lựa chọn hợp lý để cùng dành thời gian bên nhau ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "optimism"
+      }
+    ]
+  }
+]

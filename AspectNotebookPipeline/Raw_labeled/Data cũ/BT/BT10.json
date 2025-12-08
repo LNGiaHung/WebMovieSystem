@@ -1,0 +1,682 @@
+[
+  {
+    "text": "Thất vọng vì thấy nhiều nơi khen ghê quá. Đầu voi, đuôi chuột, tham lam chi tiết và xử lý nhiều chỗ đúng kiểu bỏ lửng, vội vã. Chất lượng hình ảnh cgv ngày càng tệ. Tầm 1 năm nay phim thường xuyên bị các “vạch” (k fai hình sọc mà kiểu loé lên “cắt” vào hình), nhìn rất khó chịu. Anw cái kết có thể coi là có hậu thôi cũng gọi là đỡ u ám. Nói chung chắc chỉ tầm 6-6.5/10",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Thất vọng",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "Chất lượng",
+        "start": 127,
+        "end": 137,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 138,
+        "end": 146,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "6-6.5/10",
+        "start": 361,
+        "end": 369
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, cài cắm rất nhiều yếu tố và bắt người xem phải tập trung theo dõi để không bỏ lỡ yếu tố nào. Giữa phim còn có plot twist khiến người xem nghĩ câu chuyện đã được giải quyết, nhưng lại mở ra 1 câu chuyện khác. Phim cũng có cài yếu tố lịch sử và chính trị Hàn Nhật. Âm thanh rất kịch tính. Diễn viên diễn rất tốt",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hay, yếu tố",
+        "start": 5,
+        "end": 34,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "plot twist",
+        "start": 120,
+        "end": 130,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Trước khi đi xem thì mình được những người bạn review là phim rất hay, rất đáng xem nên có lẽ mình đã kỳ vọng khá cao. Nhưng xem xong thì mình thấy bộ phim có vẻ không được như mình kỳ vọng, nội dung khá rời rạc, tình tiết cũng không hấp dẫn lắm, phần giải mã cho những thắc mắc mình đặt ra khi xem phim cũng không đủ nên mình chấm 6/10",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 21,
+        "end": 25
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 57,
+        "end": 61,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 66,
+        "end": 70
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 148,
+        "end": 155,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 191,
+        "end": 199,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 213,
+        "end": 222,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn",
+        "start": 234,
+        "end": 241
+      },
+      {
+        "role": "MODALITY",
+        "text": "không",
+        "start": 228,
+        "end": 233
+      },
+      {
+        "role": "OPINION",
+        "text": "rời rạc,",
+        "start": 204,
+        "end": 212
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 200,
+        "end": 203
+      }
+    ]
+  },
+  {
+    "text": "Đi coi xong thấy hối hận, TẠI SAO KO ĐI XEM SỚM HƠNNNNNNN. Tr ơi ta nói đỉnh ai chê thì chê chứ t thấy hayyyyyyy 10000000 đỉm lun á. T coi nổi hết cả da gà và phim làm tâm lí t sợ hãi lun á. Đáng xem nhaaaaa rcm mn chưa coi đi coi liền i",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 159,
+        "end": 163,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hayyyyyyy",
+        "start": 103,
+        "end": 112
+      }
+    ]
+  },
+  {
+    "text": "Phim có sự chỉn chu về mặt hình ảnh, cốt truyện mặc dù về chủ đề tâm linh nhưng cũng được xây dựng một cách có hệ thống, bài bản và rành mạch nên những người không rành về tâm linh như mình cũng vẫn có thể xem và hiểu được. Diễn xuất của dàn diễn viên đều tốt, có hồn và nhập tâm. Về độ kinh dị thì không có quá nhiều jumpscare hay hù dọa vô lý như phim ma nên đây cũng là một điểm cộng của phim đối với mình",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh,",
+        "start": 27,
+        "end": 36,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 37,
+        "end": 47,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 224,
+        "end": 233,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 242,
+        "end": 251,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Tuy không có quá nhiều cảnh rùng rợn và quá đáng sợ nhưng cũng kịch tính, tiết tấu phim hơi nhanh cùng âm thanh sống động đủ để kích thích, tạo bất ngờ. Phim xoay quanh nội tâm nv, tuy nhiên nó chưa thể hiện rõ hết mức. Mặc dù là người hay đoán trc tình tiết phim nhưng phim này khiến mình khá hồi hộp và ko suy luận vì cảnh phim mang hướng nặng lòng đến nghẹt thở. Bn nào coi nhớ chú ý vì có thể ko hiểu hết cốt chuyện bộ phim",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cảnh rùng rợn",
+        "start": 23,
+        "end": 36,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tiết tấu",
+        "start": 74,
+        "end": 82,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hơi nhanh",
+        "start": 88,
+        "end": 97
+      },
+      {
+        "role": "OPINION",
+        "text": "âm thanh sống động",
+        "start": 103,
+        "end": 121
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 153,
+        "end": 157,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt chuyện",
+        "start": 410,
+        "end": 420,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh phim",
+        "start": 321,
+        "end": 330,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay,không kinh dị về mảng hù mà thiên về khai thác yếu tố tâm linh khiến ng xem thấy sợ. Phim còn giới thiệu yếu tố lịch sử đất nước chiến tranh. Nói chung là coi phim 1 mình trong rạp cũng tận hưởng đc sự rùng rợn mang lại một cách trọn vẹn:))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,không",
+        "start": 5,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "text": "Rất rất đáng xem luôn nha mọi người ơi, ban đầu mình cũng không háo hức mấy mà tới lúc xem nó cuốn hơn bánh cuốn nữa, kiểu mình bị cuốn vào câu chuyện trong phim luôn, ông bồ mình mới vô rạp buồn ngủ ngáp ngắn ngáp dài mà lúc xem cái tỉnh hẳn ra kêu phim hay quá hết buồn ngủ luôn:))",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 157,
+        "end": 161,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Không có khai thác sâu về mỗi nhân vật, giống như chỉ đi chiều ngang mà không có chiều dọc. Mọi thứ đều nông nông chưa tới. Và tất nhiên một bộ phim phải xem nhiều review thì mới hiểu sâu được mà không phải là thêm thắt chi tiết cho ng xem phim hiểu thì mình ko đánh giá cao :))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nhân vật,",
+        "start": 30,
+        "end": 39,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nông nông",
+        "start": 104,
+        "end": 113
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 141,
+        "end": 148,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "chi tiết",
+        "start": 220,
+        "end": 228,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "So với incantation chú nguyền còn thua xa. Mạch dài, vẫn là Hàn mở bài lê thê, dẫn bối cảnh đi dài quá, càng về sau mới hay hơn chút. thấy khen nhiều, lại còn so với incantation nên thành ra thất vọng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mạch",
+        "start": 43,
+        "end": 47,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "dài,",
+        "start": 48,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "Phim tình tiết quá dễ đoán, với mấy chị em đi xem thì chủ yếu là thích xem lee do huyn là chính chứ chắc tình tiết phim thì cx chắc không để ý đâu. Phim thì dựa trên chính trị và tôn giáo để khai thác thành kinh dị, ít jumpscare, nội dung khá ổn nhưng quá cụt, đầu phim thì rất có nhiều kì vọng cho cuối nhưng càng về sau càng cụt. Nói chung 50k cho 1 vé thì nếu có điều kiện cx nên thử trải nghiệm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 5,
+        "end": 14,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ đoán,",
+        "start": 19,
+        "end": 27
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết phim",
+        "start": 105,
+        "end": 119,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 230,
+        "end": 238,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Phim khá hay. Chấm 8/10. Nội dung hấp dẫn, kịch tính, khơi dậy được sự sợ hãi của người xem vì ma Nhật cổ vẫn là điều gì đó khá kinh dị. Điểm trừ thì không nhiều: lạm dụng màu tối để nước phim trông u ám nên xem ko rõ mặt con ma gì cả. Cảnh trừ tà nên làm đáng sợ hơn chút",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "8/10.",
+        "start": 19,
+        "end": 24
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 25,
+        "end": 33,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn,",
+        "start": 34,
+        "end": 42
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính,",
+        "start": 43,
+        "end": 53
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cảnh",
+        "start": 236,
+        "end": 240,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Dàn diễn viên thực lực. Phim nặng về yếu tố chính trị và phong tục tập quán, tín ngưỡng, hiểu sẽ thấy rất hay và sâu sắc, còn yếu tố kinh dị là phụ. Ngoài lề thì mình thấy PR phim mác kinh dị vô hình chung làm khán giả có những mong đợi khác.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 4,
+        "end": 13,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "thực lực.",
+        "start": 14,
+        "end": 23
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 24,
+        "end": 28,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "yếu tố kinh dị",
+        "start": 126,
+        "end": 140,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Xem review thấy có nhiều ý kiến chê về mạch phim các thứ nên mình có tìm hiểu qua trc thì thực sự đây là 1 bộ phim quá đáng xem luôn. Hay cực kì! Nhất là về yếu tố tâm linh, hầu như dàn cast chính lột tả chân thực thực sự…Rất hayyyyy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mạch phim",
+        "start": 39,
+        "end": 48,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 107,
+        "end": 114,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 119,
+        "end": 127
+      },
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 134,
+        "end": 137
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực kì!",
+        "start": 138,
+        "end": 145
+      },
+      {
+        "role": "ASPECT",
+        "text": "dàn cast",
+        "start": 182,
+        "end": 190,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "dc cái anh huy đẹp chai nhma ít thoại vs cạ gần cuối phim ảnh nằm 1 chỗ luon=)))) phim bthuong vảiiii. hong thấy sợ gi luong, mấy khúc tình tiết gây cấn thì đoán dc hết nchung là ko đáng xem lắm kiểu xem không thấy hồi hộp, không thấy sợ, không gây cấn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 82,
+        "end": 86,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "bthuong",
+        "start": 87,
+        "end": 94
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết gây cấn",
+        "start": 135,
+        "end": 152,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "tình tiết còn hơi mơ hồ , không có nói cho biết rõ về nhân vật pháp sư hồ ly , linh hồn thì 3 chương đầu thì toàn nhìn qua gương mà không thấy rõ nét , không có gì đáng sợ , phân cảnh hù doạ cũng chưa gọi là thật sự đủ đô để giật mình . Phim không tệ , coi cũng được nên cho 6/10",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "mơ hồ",
+        "start": 18,
+        "end": 23
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 54,
+        "end": 62,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phân cảnh hù doạ",
+        "start": 174,
+        "end": 190,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 237,
+        "end": 241,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ",
+        "start": 248,
+        "end": 250
+      },
+      {
+        "role": "MODALITY",
+        "text": "không",
+        "start": 242,
+        "end": 247
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim xuất sắc lồng ghép các yếu tố tâm linh và lịch sử. Cta không phải là người Hàn Quốc, nên chỉ cần cảm nhận đúng về những thông điệp bộ phim đưa ra. Ngoài ra những bạn biết ít nhìu về phong thủy, ngũ hành nên đi xem vì nó rất là cuốn nha ^^",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 4,
+        "end": 11,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 12,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "text": "Nên xem nha mọi người ơi, không quá kinh dị đâu. Phim cài cắm nhiều yếu tố văn hoá, chính trị Hàn - Nhật nên nếu chỉ xem qua trailer rồi coi phim sẽ thấy hơi khó hiểu 1 chút. Về đọc các bài phân tích tình tiết phim rỗi ngẫm lại sẽ thấy phim rất logic luôn ấy.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 49,
+        "end": 53,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Motip phim không mới lạ lắm nhưng cũng rất nhẹ nhàng, nhân văn và dễ thương. Tuy nhiên phim lại có cái kết để lại nhiều trăn trở cho người xem, có những chi tiết nên bộc lộ nhiều hơn í. Đợt đó đi xem là để ủng hộ Tú vs Nhi nè. Chưa thực sự xuất sắc lắm thui",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Motip phim",
+        "start": 0,
+        "end": 10,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng,",
+        "start": 43,
+        "end": 53
+      },
+      {
+        "role": "OPINION",
+        "text": "nhân văn",
+        "start": 54,
+        "end": 62
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương.",
+        "start": 66,
+        "end": 76
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 99,
+        "end": 106,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "trăn trở",
+        "start": 120,
+        "end": 128
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim đáng để bạn xem: Suy ngẫm về nội dung lôi cuốn,với nhiều tình huống vui nhộn.Thực tế và hư không tồn tại trong tâm trí bạn làm bạn lưu lạc giữa cánh đồng ký ức. Hãy trải nghiệm chính bạn sẽ rút ra được ý nghĩa! Cảm ơn bạn đã đọc.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 4,
+        "end": 11,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 41,
+        "end": 49,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "lôi cuốn,với",
+        "start": 50,
+        "end": 62
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình huống",
+        "start": 69,
+        "end": 79,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui nhộn.Thực",
+        "start": 80,
+        "end": 93
+      }
+    ]
+  }
+]

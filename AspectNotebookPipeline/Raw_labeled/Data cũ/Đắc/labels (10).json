@@ -1,0 +1,355 @@
+[
+  {
+    "text": "Mạch phim khá giống với cốt truyện, gần gũi, dễ xem, dễ hiểu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mạch phim",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện,",
+        "start": 24,
+        "end": 35,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "gần gũi,",
+        "start": 36,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ xem,",
+        "start": 45,
+        "end": 52
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu",
+        "start": 53,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Quá đáng tiền khi chọn xem phim chất lượng, mng nên xem",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "chất lượng,",
+        "start": 32,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "phim rất hay và cảm xúc, nói tht lúc xem mà thấy hay",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm xúc,",
+        "start": 16,
+        "end": 24
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "text": "Nội dung khá thú vị và hài hước ấn tượng nhất là bài hát phim",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 0,
+        "end": 8,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bài hát phim",
+        "start": 49,
+        "end": 61,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị",
+        "start": 13,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 23,
+        "end": 31
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 9,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "text": "Phim siêu hay luôn ạ. Ủng hộ phim Việt Nam. Lồng tiếng rất hay, nhạc đỉnh, phim mượt mà, xem rất dễ hiểu luôn ạ. Phù hợp cho trẻ nhỏ và cả người lớn. Mười điểm",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "Lồng tiếng",
+        "start": 44,
+        "end": 54,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 64,
+        "end": 68,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 59,
+        "end": 63
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh,",
+        "start": 69,
+        "end": 74
+      },
+      {
+        "role": "OPINION",
+        "text": "mượt mà,",
+        "start": 80,
+        "end": 88
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 55,
+        "end": 58
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu",
+        "start": 97,
+        "end": 104
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 93,
+        "end": 96
+      },
+      {
+        "role": "OPINION",
+        "text": "Mười điểm",
+        "start": 150,
+        "end": 159
+      }
+    ]
+  },
+  {
+    "text": "Bài hát của phim hay, giọng lồng tiếng có đủ bắc, trung, nam. Đôi khi giọng lồng tiếng không có cảm xúc mấy. Kĩ xảo đối với phim hoạt hình Việt Nam quá ổn, oke lắm nhất là các bạn ấy là s",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bài hát",
+        "start": 0,
+        "end": 7,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "giọng lồng tiếng",
+        "start": 22,
+        "end": 38,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 17,
+        "end": 21
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kĩ xảo",
+        "start": 109,
+        "end": 115,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 152,
+        "end": 155
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 148,
+        "end": 151
+      },
+      {
+        "role": "OPINION",
+        "text": "oke",
+        "start": 156,
+        "end": 159
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hây rất thích thú mong bạn sẽ ra tâp nhiều hơn thik bôn phim nay làm xứa đa 5sao",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hây",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "thích thú",
+        "start": 17,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "5sao",
+        "start": 85,
+        "end": 89
+      },
+      {
+        "role": "MODALITY",
+        "text": "xứa đa",
+        "start": 78,
+        "end": 84
+      }
+    ]
+  },
+  {
+    "text": "Phim nhẹ nhàng, đáng yêu. Sát với nguyên tác và tôn trọng bản quyền. Nêm đưa em, cháu đi xem nha, vui lắm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng,",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng yêu.",
+        "start": 16,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "thấy phim ổn nha nhưbg chưa đủ wow lắm còn nhiều chi tiết cấn cấn",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 10,
+        "end": 12
+      },
+      {
+        "role": "MODALITY",
+        "text": "chưa đủ",
+        "start": 23,
+        "end": 30
+      },
+      {
+        "role": "OPINION",
+        "text": "wow",
+        "start": 31,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều chi tiết cấn cấn",
+        "start": 43,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "Phim gia đình nhẹ nhàng, nhân văn, ý nghĩa. Mình cứ nghĩ sẽ có nhiều màn lật mặt, hồi hộp, kịch tính nhưng chú Lý Hải đã mang đến người xem một cảm nhận khác ở phần phim này, rất đáng là",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng,",
+        "start": 14,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "nhân văn,",
+        "start": 25,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa.",
+        "start": 35,
+        "end": 43
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "role": "OPINION",
+        "text": "hồi hộp,",
+        "start": 82,
+        "end": 90
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính",
+        "start": 91,
+        "end": 100
+      }
+    ]
+  }
+]

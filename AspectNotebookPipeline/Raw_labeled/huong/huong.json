@@ -1,0 +1,2991 @@
+[
+  {
+    "text": "Có khi là tệ nhất trong cả series\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "series\"\"",
+        "start": 27,
+        "end": 35,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ",
+        "start": 10,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "text": "Kịch bản như kiểu một đứa trẻ 10t viết ra",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "như kiểu một đứa trẻ",
+        "start": 9,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "đây là đỉnh cao, đỉnh cao của xàm l**, quả phim ko khác j đái vào hình tượng alien dc xây dựng hàng chục năm nay",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 43,
+        "end": 47,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "xàm l**,",
+        "start": 30,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "Nếu có meme cho cái bộ phim.này thì phải là meme con ngựa. 1 2 3 4 như rồng như hổ, đủ thứ khiến ng ta bàn tán và bùm 5 6 7 8 như 1 cục shit quăng vào mặt khán giả, nguyên tác về xeno, nguyên chiều dài lịch sử dòng phim Alien và Pre. Gọi những đạo diễn của phim Alien trước là đbrr khi mấy con gà biết gì. Xeno cũng chỉ là cún con thôi nghe hiểu nó là nó làm pet ngay ấy mà.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "đạo diễn",
+        "start": 244,
+        "end": 252,
+        "emotion": "surprise",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "shit",
+        "start": 136,
+        "end": 140
+      },
+      {
+        "role": "OPINION",
+        "text": "cún",
+        "start": 323,
+        "end": 326
+      }
+    ]
+  },
+  {
+    "text": "Coi rồi thấy diễn viên mờ nhạt, lãng xẹt lạt nhách chán nên bỏ từ tập 3",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 13,
+        "end": 22,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "mờ nhạt, lãng xẹt lạt nhách chán",
+        "start": 23,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "chắc phim đi đúng với timeline là Prodigy sẽ lụi bại nên cook ra thằng Boy K hơi ngu ngu xíu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 5,
+        "end": 9,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "ngu ngu",
+        "start": 81,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "các nhà khoa học trong phim thực sự IQ rất thấp",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nhà khoa học",
+        "start": 4,
+        "end": 16,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "IQ rất thấp",
+        "start": 36,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Tôi vào đây chỉ để cmt. Phim này xem tệ vl",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 24,
+        "end": 28,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ",
+        "start": 37,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "chưa thấy phần nào tệ hại như phần phim này, quá thảm hoạ quá nhảm nhí.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 35,
+        "end": 39,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ hại",
+        "start": 19,
+        "end": 25
+      },
+      {
+        "role": "OPINION",
+        "text": "thảm hoạ",
+        "start": 49,
+        "end": 57
+      },
+      {
+        "role": "OPINION",
+        "text": "nhảm nhí.",
+        "start": 62,
+        "end": 71
+      }
+    ]
+  },
+  {
+    "text": "Thằng đạo diễn viết phim cho trẻ con à. Ailen là tài sản cả tỷ đô mà lớp bảo vệ duy nhất là 1 cánh cửa.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "đạo diễn",
+        "start": 6,
+        "end": 14,
+        "emotion": "disgust",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "cho trẻ con",
+        "start": 25,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Cảm ơn Phê phim đã xem và review để mình không phải xem cái phim củ chuối này\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 11,
+        "end": 15,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "củ chuối",
+        "start": 65,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "text": "Chung quy là phần TV series này là rác của cái vũ trụ này, phí tg xem thật sự á, đúng là đầu voi nhưng đuôi chỉ là con kiến",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "TV series",
+        "start": 18,
+        "end": 27,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "rác phí tg đầu voi nhưng đuôi chỉ là con kiến",
+        "start": 35,
+        "end": 123
+      }
+    ]
+  },
+  {
+    "text": "Cả 1 tập đoàn lớn k làm ra nổi 1 cái nút tắt nguồn từ xa cho bọn hybrid =))) film vớ vẩn vl",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "film",
+        "start": 77,
+        "end": 81,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "vớ vẩn",
+        "start": 82,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "Phim rác vãi . Được đúng 2 tập đầu hay mấy tập sau xem tốn thời gian éo chịu được.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "rác",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "tốn thời gian",
+        "start": 55,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "text": "Sống đủ lâu để thấy clip Phê Phim phân tích Muholland Drive  Được thì mình làm thêm Caddo Lake với mấy phim cổ cổ tí đi ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 29,
+        "end": 33,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "Sống đủ lâu để thấy",
+        "start": 0,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "Tưởng chừng sẽ bỏ dở ở nửa đoạn phim nhưng có điều gì đó đã làm mình xem đến cuối cùng và sau đó phải lên mạng để tìm hiểu giải thích để hiểu nội dung phim",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 32,
+        "end": 36,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "xem đến cuối cùng",
+        "start": 69,
+        "end": 86
+      }
+    ]
+  },
+  {
+    "text": "twin peaks đi shop ơi, mong chờ lâu lắm rồi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "shop",
+        "start": 14,
+        "end": 18,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "mong chờ",
+        "start": 23,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "Trời ơi, sau bao lâu từ lúc tôi comment cuối cùng clip về bộ phim này cũng ra đời. Cảm ơn Phê Phim.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 58,
+        "end": 65,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      }
+    ]
+  },
+  {
+    "text": "Làm về phim  \"\"Thị trấn twin peaks\"\" luôn đi AD. Phim đó hay quá mà tới giờ chưa có cái kết.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 48,
+        "end": 52,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 56,
+        "end": 59
+      }
+    ]
+  },
+  {
+    "text": "Ta cuối cùng đã có 1 video Mulholland Drive của Phê Phim trước GTA VI\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 52,
+        "end": 56,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      }
+    ]
+  },
+  {
+    "text": "Kịch bản của Việt Anh ấn tượng quá. Cảm ơn PP.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 22,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "text": "Cloud như một phiên bản hiện đại của bi kịch cổ điển: thay vì thần linh trừng phạt, ở đây là tập thể mạng xã hội. Và điều làm mình đáng rợn là: không ai nghĩ mình chịu trách nhiệm, nhưng tất cả đều có máu dính trên tay.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cloud",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hiện đại",
+        "start": 24,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Mặc dù bản thân là 1 đứa yếu tim, nhưng mình rất thích các thể loại phim khắc họa xã hội đương thời như này. Vì đơn giản, 1 bộ phim phải truyền tải được sâu sắc về vấn đề mà nó muốn phản ánh, nếu không thì nó thật hời hợt và tách rời so với thực tế.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 68,
+        "end": 72,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "sâu sắc",
+        "start": 153,
+        "end": 160
+      }
+    ]
+  },
+  {
+    "text": "Thực tế nó không giống trong phim đâu nha mấy bạn, để bán được 1 thứ đỏ cả con mắt chứ ko có đơn giản thích là bán được như trong phim đâu, nên đừng có học theo.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 29,
+        "end": 33,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không giống",
+        "start": 11,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "text": "khúc Enid hóa sói cứu Wednesday xong 2 bả nhìn nhau tui rưng rưng lun á, thương Enid quá tr",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Enid",
+        "start": 5,
+        "end": 9,
+        "emotion": "sadness",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "rưng rưng",
+        "start": 56,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "Wednesday là 1 trong số ít những bộ phim khiến mình cảm thấy mong ngóng từng tập, nét diễn rất duyên của chị tư, Enid và đặc biệt là Agnes. Mình chỉ muốn nhận xét là: BRING ME SEASON 333333333333333333!!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 36,
+        "end": 40,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "duyên",
+        "start": 95,
+        "end": 100
+      }
+    ]
+  },
+  {
+    "text": "phân đoạn Wednesday với Enid hoán đổi thân xác với nhau phải nói là đỉnh, từ phần kịch bản đến khả năng diễn xuất của 2 diễn viên trẻ. Và mùa 2 này đoạn nhảy của Enid với Agnes cũng ấn tượng không kém gì của Wednesday mùa 1",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 82,
+        "end": 90,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 104,
+        "end": 113,
+        "emotion": "optimism",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 182,
+        "end": 190
+      }
+    ]
+  },
+  {
+    "text": "các nhân vật phụ bị giết hơi đơn giản =))) chắc do series có mỗi 8 tập",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "series",
+        "start": 51,
+        "end": 57,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đơn giản",
+        "start": 29,
+        "end": 37
+      }
+    ]
+  },
+  {
+    "text": "chắc có thể thương nhất người Cha Gomez Addams, ổng hiền khô, bị mẹ vợ chê lên chê xuống, mất hết sức mạnh từ thằng bạn thân (Issacs Night)...kkkk",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cha Gomez Addams,",
+        "start": 30,
+        "end": 47,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "hiền khô,",
+        "start": 52,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "bộ đôi nguyên tử Wed và Enid thì rất hay rồi,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Wed và Enid",
+        "start": 17,
+        "end": 28,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 37,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": " mùa 2 này thì nhân vật mới mà tôi ấn tượng nhất là cái con bé annabelle  rất có cá tính, tuy thời lượng xuất hiện không nhiều.\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mùa 2",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật mới",
+        "start": 14,
+        "end": 26,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "cá tính,",
+        "start": 79,
+        "end": 87
+      }
+    ]
+  },
+  {
+    "text": "Tui lại thấy mùa 2 này gay cấn với cuốn hơn mùa 1 nữa á, hóng mùa 3 dữ lắm rồi nha ^^",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mùa 2",
+        "start": 13,
+        "end": 18,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "gay cấn cuốn",
+        "start": 23,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "Wednesday với Stranger Things đúng 2 bộ phim với mình là đỉnh luôn :))).",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 40,
+        "end": 44,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 57,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "Diễn viên qua 2 mùa càng khẳng định được thực lực của mình, kịch bản thì quá tốt!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 60,
+        "end": 68,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt!",
+        "start": 77,
+        "end": 81
+      },
+      {
+        "role": "OPINION",
+        "text": "khẳng định được thực lực",
+        "start": 25,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "Tính ra hơi tiếc cho bà HT cũ p1 vì NV của bả hay, có chuyển biến tâm lý NV, có hậu, tốt nhưng kết hơi hụt, may mà p2 này mang bả quay lại",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "NV",
+        "start": 36,
+        "end": 38,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 46,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "thiếu độ hài của bản gốc. nhưng vẫn xem được. nếu ai xem movie và bản hoạt hình sẽ thấy bản này hơi kém",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "movie bản hoạt hình",
+        "start": 57,
+        "end": 79,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "kém",
+        "start": 100,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "text": "Wednesday 2 gánh nửa cái netflix. Chờ Stranger Things 5 gánh nốt phần còn lại",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Wednesday 2",
+        "start": 0,
+        "end": 11,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "gánh",
+        "start": 12,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "text": "3 tập đầu không hiểu gì thì 3 tập cuối nổ mẹ đầu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "3 tập đầu 3 tập cuối",
+        "start": 0,
+        "end": 38,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "nổ mẹ đầu",
+        "start": 39,
+        "end": 48
+      },
+      {
+        "role": "OPINION",
+        "text": "không hiểu gì",
+        "start": 10,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "Nội dung hay và chính xác về đúng những gì mà những công nghệ đó đang vận hành, ít nhất là dưới góc nhìn của người đang nghiên cứu về machine learning như mình. Respect cho cây viết của kênh và cả phê phim team :p",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay chính xác",
+        "start": 9,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "- nội dung chất lượng kém cả về chất lượng và nội dung.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 2,
+        "end": 10,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chất lượng kém",
+        "start": 11,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Mình luôn ưu tiên các video mà Phê Phim làm về những phim tài liệu mang chủ đề xh như thế này. Vừa được nghe phân tích bóc tách vấn đề vừa có thêm kiến thức cần thiết khi hoạt động trên mxh và có cái nhìn sâu hơn với những thứ đang diễn ra xung quanh mình. 1 Like video mà 1 share từ mình️",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 35,
+        "end": 39,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "sâu",
+        "start": 205,
+        "end": 208
+      }
+    ]
+  },
+  {
+    "text": "sếch đã thao túng và lợi dùng mình như này sao",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "sếch",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thao túng lợi dùng",
+        "start": 8,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "Mong phê phim tham khảo và đánh giá giúp mình bộ Ride Your Wave. 1 bộ phim mình khá tâm đắc",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 9,
+        "end": 13,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tâm đắc",
+        "start": 84,
+        "end": 91
+      }
+    ]
+  },
+  {
+    "text": "Những video của phê phim rất hay, nên đăng lên cả tik tok để tiếp cận được nhiều người xem hơn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 20,
+        "end": 24,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 29,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Mạng xã hội kinh khủng thật chứ, ngay chính mình luôn, coi phim này mấy lần xong quyết tâm bỏ, vẫn cứ không thoát nổi. :(",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 59,
+        "end": 63,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không thoát nổi. :(",
+        "start": 102,
+        "end": 121
+      }
+    ]
+  },
+  {
+    "text": "tạo hẳn acc face mới để ko bị đề xuất mấy cái vớ vẩn, thế nhưng chỉ 2 tháng thôi face tôi tràn ngập đề xuất, hầu hết  page còn ko theo dõi nhưng vẫn hiện đều đều, moá cay mà ko biết phải làm gì",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "page",
+        "start": 117,
+        "end": 121,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "cay",
+        "start": 166,
+        "end": 169
+      }
+    ]
+  },
+  {
+    "text": "Phê Phim đang thao túng tôi, trước khi ngủ đều phải nghe",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 4,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thao túng",
+        "start": 14,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "Ko lẽ thuật toán fb giờ bị ngoo r hả ta chứ bên feed của t hiện toàn qq gì đâu k á, bạn bè thì ko hiện, lướt  ngày ko tới 5p nữa.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "thuật toán fb",
+        "start": 6,
+        "end": 19,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "ngoo",
+        "start": 27,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "hãy xem mạng xã hội như đồ ăn đưa vào cơ thể, ở đây là não bộ,  không ai muốn phải đưa vào bản thân những sản phẩm kém chất lượng.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mạng xã hội",
+        "start": 8,
+        "end": 19,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "như đồ ăn",
+        "start": 20,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "mạng xã hội như Facebook đang sắp chết dần rồi, mục đích ban đầu là kết nối những người thân quen với nhau, giờ lên thì news feed toàn quảng cáo, tin tức, video nhảm....",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mạng xã hội",
+        "start": 0,
+        "end": 11,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chết dần nhảm....",
+        "start": 34,
+        "end": 169
+      }
+    ]
+  },
+  {
+    "text": "Sao dạo này kênh ít view vậy, làm phim tài liệu k ai coi đâu, làm chi cho mất công, mất thu nhập cho kênh",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kênh",
+        "start": 12,
+        "end": 16,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "ít view mất công, mất thu nhập",
+        "start": 17,
+        "end": 96
+      }
+    ]
+  },
+  {
+    "text": "Mình là người xem phim nhiều và cũng từng hỗ trợ cho các sản phẩm tượng tự như kênh PHÊ PHIM này, và mình khuyên thật là nếu thực sự nghiêm túc với việc phân tích phim thế này thì nên cải thiện chuyên môn đi PHÊ PHIM ạ, hoặc là làm cà rỡn cà rỡn như bên The Reviewer, còn không thì giải tán đi PHÊ PHIM ơi chứ chuyên môn thấp thế này mà phân tích cái gì, làm sai lên sai xuống, bịa tới bịa lui !!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "PHIM",
+        "start": 88,
+        "end": 92,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "cà rỡn cà rỡn giải tán thấp sai bịa",
+        "start": 232,
+        "end": 389
+      }
+    ]
+  },
+  {
+    "text": "Ad phải giỏi văn và IQ cao tới đâu ms có thể phân tích đc hết bộ phim khó hiểu này v tr",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 65,
+        "end": 69,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "khó hiểu",
+        "start": 70,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "text": "Mình thấy phần này hay, gay cấn, xem ghiền quá. Có cái hơi hụt hẫn đoạn cái bà quạ xây dựng khá hầm hố, nguy hiểm qua 4 tập mà lúc ở viện tâm thần thì hơi ấy ấy:)). Diễn xuất của diễn viên đóng vai bác fester đỉnh, coi mà mê ông bác. Với lại bạn Agnes dễ thương:))) Đoạn hoạt hình cây sọ người cũng khá hay, muốn phim lồng thêm nhiều đoạn giống vậy hoặc làm một seri hoạt hình luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 165,
+        "end": 174,
+        "emotion": "optimism",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "mê dễ thương:))) hay,",
+        "start": 222,
+        "end": 307
+      }
+    ]
+  },
+  {
+    "text": "Rất thích những số tất tần tần của phê phim , mong phê phim làm về tất tần tần mấy phần phim hoa sơn luận kiếm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 39,
+        "end": 43,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thích",
+        "start": 4,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "text": "Phim xem bánh cuốn lắm trời ơi, ko bỏ sót phút nào luôn. Hài hước miếng nào tròn miếng đó, ko bị sượng xíu nào. Nhân vật nào cũng hấp dẫn, tình tiết cũng đa dạng. Hóng sự trở lại của hiệu trưởng Weems 🥹🥹",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "bánh cuốn Hài hước",
+        "start": 9,
+        "end": 65
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhân vật",
+        "start": 112,
+        "end": 120,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn,",
+        "start": 130,
+        "end": 138
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 139,
+        "end": 148,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "đa dạng.",
+        "start": 154,
+        "end": 162
+      }
+    ]
+  },
+  {
+    "text": "Mình thấy Wed 2 ai cũng có đất diễn và thể hiện được năng lực của mình. Có lẽ phần 1 chủ yếu giới thiệu tuyến nhân vật. Đặc biệt phần này bàn tay Thing được thể hiện quá cảm xúc. Từ các biểu cảm giận dỗi đến đi họp với các bộ phận khác đến cuối phim. Quá đỉnhhhhh Hóng phần 3 tận 2027 cơ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bàn tay Thing",
+        "start": 138,
+        "end": 151,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "quá cảm xúc.",
+        "start": 166,
+        "end": 178
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnhhhhh",
+        "start": 255,
+        "end": 263
+      }
+    ]
+  },
+  {
+    "text": "Thật sự bất ngờ với thân phận của bà quạ Judy, mỗi nhân vật đều có lý do để xuất hiện và ko thừa một vai trò nào. Rất hóng chờ vai trò của ông thầy hiệu trưởng và bà cô dạy nhạc. Nếu mà Agnes lật mặt làm phản diện thì còn wow hơn nữa :)))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Agnes",
+        "start": 186,
+        "end": 191,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "wow",
+        "start": 222,
+        "end": 225
+      }
+    ]
+  },
+  {
+    "text": "phim không suất sắc đến mức phải gọi là siêu phẩm nhưng đã xem là không rời mắt được, xem như muốn nuốt trọn từng khung hình",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không rời mắt nuốt trọn từng khung hình",
+        "start": 66,
+        "end": 124
+      }
+    ]
+  },
+  {
+    "text": "Mê phê phim ra vid là nhào vô xem liền",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 7,
+        "end": 11,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "Mê",
+        "start": 0,
+        "end": 2
+      }
+    ]
+  },
+  {
+    "text": "thích phim quá nên thấy review là vô coi luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 6,
+        "end": 10,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thích",
+        "start": 0,
+        "end": 5
+      }
+    ]
+  },
+  {
+    "text": "chờ tập 5 sang tháng, công nhận phim nó đỉnh",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 32,
+        "end": 36,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 40,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "cứ thấy bà  Agnes dễ thương ýyyyy. Em mình gọi bn ấy là Annabell=))))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Agnes",
+        "start": 11,
+        "end": 16,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 17,
+        "end": 26
+      }
+    ]
+  },
+  {
+    "text": "Bà Emma Myers xinh v, lí do duy nhất để xem phim",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Emma Myers",
+        "start": 3,
+        "end": 13,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh",
+        "start": 14,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "text": "có ai thấy Enid với Bruno ko có tí chem nào ko. :)))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Enid với Bruno",
+        "start": 11,
+        "end": 25,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko có tí chem",
+        "start": 26,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "Sang p2 thấy tội Ajax vãi, yêu thật lòng, nhưng mà đối phương lại cắm sừng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Ajax",
+        "start": 17,
+        "end": 21,
+        "emotion": "sadness",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "tội",
+        "start": 13,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "text": "Enid phần này mình thấy chán vl Crush ajex rồi hẹn họ 1 thời gian xong rồi lúc có thể hoá sói lại quay ra yêu thằng khác mà không hề chia tay đàng hoàng tí nào",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Enid",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "chán",
+        "start": 24,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Coi tới đoạn lúc e lên 5 tuổi bị cả gia đình hắt hủi đuổi ra khỏi nhà phải chạy trốn vào rừng sống 1 mình tới 8 tuổi thì bị cả làng đuổi giết trong đó có cả bố ruột của e mà mình là ctrai cũng không cầm được nước mắt . Truyện của nhật nó mang tính nhân văn thực sự đọc rất cảm xúc",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Truyện",
+        "start": 219,
+        "end": 225,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "HOLDER",
+        "text": "nhân văn cảm xúc",
+        "start": 248,
+        "end": 280
+      }
+    ]
+  },
+  {
+    "text": "Bộ này hay xĩu healing chữa lành nhẹ nhàng voãiii, rất chân thực dễ hiểu ko có bị làm quá lên âm thanh, voice cũng nhẹ nhàng ko có ồn như mấy bộ anime khác nch là chữa lành cực kiag",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "âm thanh, voice",
+        "start": 94,
+        "end": 109,
+        "emotion": "optimism",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng chữa lành",
+        "start": 115,
+        "end": 172
+      }
+    ]
+  },
+  {
+    "text": "đi làm về mệt xem mấy bộ như này healing ghê, ko có đánh nhau đau đầu nhức óc, tình tiết xoắn não j cho mệt người",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 22,
+        "end": 24,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "healing",
+        "start": 33,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Đã xem xong vào ngày 17/8/2025. Hy vọng sẽ được xem mùa thứ hai. Rất cảm động và khá chân thật như bước vào vị trí của Ivy vậy",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "cảm động khá chân thật",
+        "start": 69,
+        "end": 94
+      },
+      {
+        "role": "ASPECT",
+        "text": "mùa thứ hai.",
+        "start": 52,
+        "end": 64,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      }
+    ]
+  },
+  {
+    "text": "Bộ này hay quá trời kuoon, sao giờ mới thấy nhỉ! Mong có tiêos ss2 quá đi.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 7,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "text": "ai cũng cute hết trơn, nhờ xem review mới biết đến, bỏ thgian xem không phí chút nào",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "ai",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "cute",
+        "start": 8,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "text": "Bị cuộc sống vùi dập lại mò tới bộ này xem để thấy bé nó còn khổ hơn mình mà có thể sống sót vượt qua đc. Chắc là lần thứ 5 xem lại rồi. Thương bé thật sự",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 32,
+        "end": 34,
+        "emotion": "sadness",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "Thương",
+        "start": 137,
+        "end": 143
+      }
+    ]
+  },
+  {
+    "text": "Theo mn thấy thì nữ chính có phải là có vẻ đẹp phi giới tính ko",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nữ chính vẻ đẹp phi giới tính",
+        "start": 17,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Chữa lành lại dễ thương nhạc đầu cuối nhẹ nhàng chill dễ sợ luôn, thích mấy bộ như này",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 24,
+        "end": 28,
+        "emotion": "optimism",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "Chữa lành dễ thương nhẹ nhàng chill thích",
+        "start": 0,
+        "end": 71
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 76,
+        "end": 78,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      }
+    ]
+  },
+  {
+    "text": "Những bộ như này xem mà sửi ấm tôm hồn khô rát, rạn nức của tôi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 6,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "sửi ấm",
+        "start": 24,
+        "end": 30
+      }
+    ]
+  },
+  {
+    "text": "Thề luôn bộ này tui coi hoai không biết chán á,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 9,
+        "end": 11,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "coi hoai không biết chán",
+        "start": 20,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "Nữ chính là con gái thì xinh,là con trai thì lại đẹp trai ấy.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nữ chính",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh,là đẹp trai",
+        "start": 24,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "text": "Phim hay thật đó, tiếc là hơi ngắn đối với tui",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hơi ngắn",
+        "start": 26,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Cô bé tội nghiệp, và rất may còn rất nhiểu người tốt",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cô bé",
+        "start": 0,
+        "end": 5,
+        "emotion": "sadness",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "tội nghiệp,",
+        "start": 6,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "text": "Con báo nhảy ra là t thấy ưng nhất rồi đấy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Con báo",
+        "start": 0,
+        "end": 7,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "ưng",
+        "start": 26,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "Giới thiệu tui thêm mấy bộ chữa lành như này với",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 24,
+        "end": 26,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chữa lành",
+        "start": 27,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Xem phim này mình muốn khóc ghê nhìn thấy thương gì đâu á gja đình vứt bỏ, cả làng đuổi giết",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 4,
+        "end": 8,
+        "emotion": "sadness",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "khóc thương",
+        "start": 23,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Ui bộ này hay thiệc tình tiết riêng biệt mà nội dung rất hay cái kết cũng rất viên mãn đáng xem lắm ya",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 3,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết nội dung",
+        "start": 20,
+        "end": 52,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "riêng biệt hay viên mãn đáng xem",
+        "start": 30,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "text": "Bộ anime mới coi khá hay, muốn coi phần tiếp theo đi tấp thế giới của lvy sẽ ra sao",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ anime",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 21,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Coi phim chỉ để ý mỗi em slime , ẻm cute thực sự",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "em slime",
+        "start": 22,
+        "end": 30,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "cute",
+        "start": 36,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Tính ra con bé như làm trùm z ha có best quá đỉnh luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "con bé",
+        "start": 8,
+        "end": 14,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "best quá đỉnh",
+        "start": 36,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "Lần đầu bỏ ra 2 ngày xem hết bộ anime này mà không chán",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ anime",
+        "start": 29,
+        "end": 37,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không chán",
+        "start": 45,
+        "end": 55
+      }
+    ]
+  },
+  {
+    "text": "Hay quá đi, ít có bộ anime kiểu phiêu lưu mà main là nữ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ anime",
+        "start": 18,
+        "end": 26,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      }
+    ]
+  },
+  {
+    "text": "Có bộ nào có slime đáng yêu như vầy nữa hem",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 3,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "slime",
+        "start": 13,
+        "end": 18,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng yêu",
+        "start": 19,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "text": "1 bộ Anime đúng chill guy nhẹ nhàng thư giản",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ Anime",
+        "start": 2,
+        "end": 10,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chill guy nhẹ nhàng thư giản",
+        "start": 16,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "Con bé nó Trong sáng đáng yêu dthg j đâu ý",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Con bé",
+        "start": 0,
+        "end": 6,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "Trong sáng đáng yêu dthg",
+        "start": 10,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim hay k lạm dụng sức mạnh nhưng vẫn cuốn siêu cuốn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 3,
+        "end": 7,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn siêu cuốn",
+        "start": 42,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Siêu hay lần đầu coiii hết 1 bộ pilm anime cho em xin thêm tên vài bộ pilm nữa đc hk ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "pilm",
+        "start": 32,
+        "end": 36,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "Siêu hay",
+        "start": 0,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "text": "bộ này có ss2 kh mng ơi, hay quá tr luôn á",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 25,
+        "end": 28
+      }
+    ]
+  },
+  {
+    "text": "Mong ad ra bản lòng tiếng chứ ngòi coi bản Nhật riết chán quá",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bản lòng tiếng",
+        "start": 11,
+        "end": 25,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chán",
+        "start": 53,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "text": "25.09.2025: Phim chữa lành, nữ chính đáng yêu, những người quý mến cổ cũng rất rất đáng yêu.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 12,
+        "end": 16,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chữa lành,",
+        "start": 17,
+        "end": 27
+      },
+      {
+        "role": "ASPECT",
+        "text": "nữ chính",
+        "start": 28,
+        "end": 36,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng yêu,",
+        "start": 37,
+        "end": 46
+      },
+      {
+        "role": "ASPECT",
+        "text": "người",
+        "start": 53,
+        "end": 58,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng yêu.",
+        "start": 83,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "text": "Mấy phim anime novel này toàn làm 1 ss để bán sách, nên đừng mong đợi có SS2",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "toàn làm 1 ss",
+        "start": 25,
+        "end": 38
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 4,
+        "end": 8,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đừng mong đợi",
+        "start": 56,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "text": "𝗧𝗮̣̂𝗽 𝗰𝘂𝗼̂́𝗶 𝗿𝗼̂̀𝗶 𝗮́ 𝗵𝗮̉ 𝗺𝗼𝗻𝗴 𝗻𝗲̂́𝘂 𝗸𝗼 𝘁𝗵𝗶̀ 𝗿𝗮 𝗽𝗵𝗮̂̀𝗻 𝟮 𝗮̣ 𝘆𝗲̂𝘂 𝗜𝗩𝘆 𝘃𝗮̀ 𝗦𝗼𝗿𝗮 𝗻𝗵𝗮̂́𝘁",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "𝗜𝗩𝘆 𝗦𝗼𝗿𝗮",
+        "start": 101,
+        "end": 122,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "𝘆𝗲̂𝘂",
+        "start": 93,
+        "end": 100
+      }
+    ]
+  },
+  {
+    "text": "Có bộ nào chill kiểu kiểu này không mọi người,giới thiệu cho mình với",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 3,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chill",
+        "start": 10,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "Giọng nhỏ ciel có hơi lạc quẻ so với cái giao diện nhỉ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Giọng nhỏ ciel",
+        "start": 0,
+        "end": 14,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "lạc quẻ",
+        "start": 22,
+        "end": 29
+      }
+    ]
+  },
+  {
+    "text": "Bộ này hay , vì tôi đã xem nhiều bộ rác nên lúc đoán tình tiết phim thì ….. :))))) có ai giống tôi k",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 7,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "text": "Hay, hành trình nhẹ nhàng có xây dựng không như mấy cái vừa vào kêu cả thế giới này nọ xong toàn đánh đấm, không có tí nội dung.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "hành trình",
+        "start": 5,
+        "end": 15,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "Hay,",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng",
+        "start": 16,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Phim đáng iu, không biết có phim nào kiểu này mà full rồi không mọi người ?",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng iu,",
+        "start": 5,
+        "end": 13
+      }
+    ]
+  },
+  {
+    "text": "Giọng là lạ lúc thì giống con trai lúc thì con gái là sao nhỉ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "lạ",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "Giọng",
+        "start": 0,
+        "end": 5,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      }
+    ]
+  },
+  {
+    "text": "Anime này 9 sao bởi vì ko có lồng Tiếng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Anime",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "9 sao",
+        "start": 10,
+        "end": 15
+      }
+    ]
+  },
+  {
+    "text": "bộ Naruto mà bi thảm như bộ này thì kết cục của Na đã khác",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ bộ",
+        "start": 0,
+        "end": 27,
+        "emotion": "sadness",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "bi thảm",
+        "start": 13,
+        "end": 20
+      }
+    ]
+  },
+  {
+    "text": "tư tưởng của bố con bé thật làm hãm lol",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bố con bé",
+        "start": 13,
+        "end": 22,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "hãm lol",
+        "start": 32,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "Hoạt hình hay thì toàn kiểu viết cho cố xong vứt đó, thế giới anime ko thể hoàn thành cho xong 1 tác phẩm được à? Sao cứ viết xong drop xong chạy sang tác phẩm khác vậy có những bộ cả đời vẫn éo có kết thúc.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Hoạt hình",
+        "start": 0,
+        "end": 9,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "role": "OPINION",
+        "text": "viết cho cố xong vứt",
+        "start": 28,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "mặt roblox luôn , thích cách mấy bộ anime bựa bây giờ ref tôn vinh mấy bộ huyền thoại với meme thế này tương tác được với người xem luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 33,
+        "end": 35,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thích tôn vinh",
+        "start": 18,
+        "end": 66
+      }
+    ]
+  },
+  {
+    "text": "Tưởng lại anime theo mùa xem giết thời gian, hoá ra cũng khai thác những góc nhìn thú vị phết :))))))))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "anime",
+        "start": 10,
+        "end": 15,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị",
+        "start": 82,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "kết phim thì vẫn chưa thấy ông bố được thoát ra khỏi game và tỉnh lại nhỉ, bị thừa cái tình huống cho 2 mẹ con bên ngoài chơi game :v hơi cringe thật",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kết phim",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình huống",
+        "start": 87,
+        "end": 97,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "cringe",
+        "start": 138,
+        "end": 144
+      }
+    ]
+  },
+  {
+    "text": "Vẫn là bộ ông chú kia trở về bựa hơn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 7,
+        "end": 9,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "bựa",
+        "start": 29,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Bộ này hayy quá, coi mà e nhập tâm vào thế giới nội tâm của nhân vật luôn cảm đông ghê huhuhu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hayy",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm đông",
+        "start": 74,
+        "end": 82
+      }
+    ]
+  },
+  {
+    "text": "Phim này nhiều cú tiwst vãi , nhưng mà nó lại khiến phim càng hay , ban đầu coi gần cuối tưởng kết S.E , ai ngờ xem hết là kết H.E",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tiwst",
+        "start": 18,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 62,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "Từ 6h mà đến gần 23h tối mới xong  nói chung là truyện tuyệt vời",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "truyện",
+        "start": 47,
+        "end": 53,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 54,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "không biết có bộ nào nu9 mạnh mẽ với na9 như này không ạ, bộ này mê quá chuẩn gu của tui huhu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nu9 na9",
+        "start": 21,
+        "end": 40,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "mạnh mẽ",
+        "start": 25,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 58,
+        "end": 60,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "mê",
+        "start": 65,
+        "end": 67
+      },
+      {
+        "role": "OPINION",
+        "text": "chuẩn gu",
+        "start": 72,
+        "end": 80
+      }
+    ]
+  },
+  {
+    "text": "Isaac làm nhớ anh nhà m6 tui quá, giọng cũng hơi na ná mặt thì cọc y chang",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Isaac",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhớ anh nhà",
+        "start": 10,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "Mở đầu này giống bộ phim yuri isekai nhưng trọng tâm giống hoàn cảnh ông chú nào đó bị chuyển giới ở tuổi 50",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mở đầu",
+        "start": 0,
+        "end": 6,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "giống bộ phim yuri isekai",
+        "start": 11,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "bộ này xem bỏ não thôi các fen, trông dị mà xem theo kiểu hài cũng ổn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "xem bỏ não dị hài ổn",
+        "start": 7,
+        "end": 69
+      }
+    ]
+  },
+  {
+    "text": "Khúc cuối lúc ôm nhau tự nhiên tui khóc là sao",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Khúc cuối",
+        "start": 0,
+        "end": 9,
+        "emotion": "sadness",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "khóc",
+        "start": 35,
+        "end": 39
+      }
+    ]
+  },
+  {
+    "text": "ê h coi lại để í thì thấy isaac giống a máu sét thật á-))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "isaac",
+        "start": 26,
+        "end": 31,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "giống a máu sét",
+        "start": 32,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Thấy nó ngượng sau ý kiểu nó ko đc thật cho lắm cứ nhắc lại những gì mình nhớ nó ko đc tự nhiên cho lắm nên thấy ngượng. Bộ này cũng tạm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ",
+        "start": 121,
+        "end": 123,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "tạm",
+        "start": 133,
+        "end": 136
+      }
+    ]
+  },
+  {
+    "text": "Có bộ anime nào nét ntn nx ko ạ nội dung tương tự nx",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 3,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "nét",
+        "start": 16,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "bộ này quen nhỉ như chuyển thể từ anime thì ph",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "quen",
+        "start": 7,
+        "end": 11
+      }
+    ]
+  },
+  {
+    "text": "Riêng t chỉ thấy đồng cảm với thanh niên otaku vì thực sự t cũng nhận ra là cho dù có đem lòng thích 1 ai đó thì rồi họ cũng sẽ là của ng khác chứ chả có 1 ai quan tâm mình. Thật sự cảm thấy chán ghét mọi thứ.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "thanh niên otaku",
+        "start": 30,
+        "end": 46,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đồng cảm chán ghét",
+        "start": 17,
+        "end": 200
+      }
+    ]
+  },
+  {
+    "text": "Tôi đã mua full bộ đến thời điểm hiện tại và tôi đánh giá cao bộ này, nó hay và ý nghĩa một cách đáng ngạc nhiên",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 16,
+        "end": 18,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đánh giá cao",
+        "start": 49,
+        "end": 61
+      },
+      {
+        "role": "OPINION",
+        "text": "hay và ý nghĩa một cách đáng ngạc nhiên",
+        "start": 73,
+        "end": 112
+      }
+    ]
+  },
+  {
+    "text": "Xứng đáng làm bộ harem số 1,yêu chị asuka vkl",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 14,
+        "end": 16,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "Xứng đáng số 1,yêu",
+        "start": 0,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "Trong các bộ harem thì chắc bộ này khó đoán nhất rồi , chả biết em nào sẽ win đây",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 10,
+        "end": 12,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "khó đoán",
+        "start": 35,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "32:37 Má ơi main đập bể cái cửa luôn. Cơ mà ổng ngầu thiệt chứ như vị cứu tinh giang tay ra giúp đỡ cơ mà cái cửa tính sao đây ta",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "main",
+        "start": 12,
+        "end": 16,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "ngầu",
+        "start": 48,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "hồi hận khi xem bộ này, xem xong lại phải quằn quại chờ mỗi tuần",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 16,
+        "end": 18,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "quằn quại chờ mỗi tuần",
+        "start": 42,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "text": "bộ này oách vl, cá nhân t thấy chira xứng đáng được biết tới nhiều hơn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "oách",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "chira",
+        "start": 31,
+        "end": 36,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "xứng đáng được biết tới nhiều hơn",
+        "start": 37,
+        "end": 70
+      }
+    ]
+  },
+  {
+    "text": "Lâu lắm rồi có bộ main là winner",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Lâu lắm rồi",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ main là winner",
+        "start": 15,
+        "end": 32,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      }
+    ]
+  },
+  {
+    "text": "Xem main winner đã hơn là xem bọn loser\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "main winner",
+        "start": 4,
+        "end": 15,
+        "emotion": "optimism",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "đã",
+        "start": 16,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "text": "Yuuko lên anime siêu cấp dễ thương luôn, hơn trong light novel.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Yuuko",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu cấp dễ thương",
+        "start": 16,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "Tôi đã đợi ngày gặp đc bộ anime như này rất lâu :))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ anime",
+        "start": 23,
+        "end": 31,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đợi rất lâu",
+        "start": 7,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Giọng nam chính của bộ này là thầy giáo liêm khiết xứ Kivotos",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Giọng nam chính",
+        "start": 0,
+        "end": 15,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "thầy giáo liêm khiết xứ Kivotos",
+        "start": 30,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "Bộ yêu thích nhất của tôi đây rồi ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ",
+        "start": 0,
+        "end": 2,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "yêu thích nhất",
+        "start": 3,
+        "end": 17
+      }
+    ]
+  },
+  {
+    "text": "Tôi chx đọc novel cũng như manga nên ai đó cho tôi bt bộ ni sao lại chả có miếng NTR nào vậy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 54,
+        "end": 56,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chả có miếng NTR",
+        "start": 68,
+        "end": 84
+      }
+    ]
+  },
+  {
+    "text": "Âm thanh, hình ảnh chất lượng. Tâm lí nhân vật có chiều sâu. Nhưng cuối cùng tình tiết vẫn là 1 bộ Harem rẻ tiền.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Âm thanh,",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 10,
+        "end": 18,
+        "emotion": "optimism",
+        "aspectCategory": "vfx"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Tâm lí nhân vật",
+        "start": 31,
+        "end": 46,
+        "emotion": "optimism",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 77,
+        "end": 86,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "rẻ tiền.",
+        "start": 105,
+        "end": 113
+      },
+      {
+        "role": "OPINION",
+        "text": "chất lượng. chiều sâu.",
+        "start": 19,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Thêm 1 bộ khá bth làm liên tưởng tới Roshidere năm ngoái, điều hơi thất vọng là dù bộ này tên là Chitose trong chai ramune nhưng xuyên suốt tập 1 ko hề liên quan j tới chai ramune cả, LN ở VN thì vứt xó hơn 1 năm r ....",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 7,
+        "end": 9,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "bth",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "thất vọng",
+        "start": 67,
+        "end": 76
+      },
+      {
+        "role": "OPINION",
+        "text": "ko hề liên quan vứt xó",
+        "start": 146,
+        "end": 202
+      }
+    ]
+  },
+  {
+    "text": "Tập đầu bộ này dưới trung bình , mấy thk haremcon vậy cx khen đc ạ đã vậy Anime of the year nx chứ:) . Bộ này chê từ LN đến anime , thái độ tính cách thk main nhìn nản vc , trò đùa về quần chip rẻ tiền , main như z còn tag harem . Ngoài art xem đc ra t ko bt khen cái gì ?",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ",
+        "start": 8,
+        "end": 10,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "dưới trung bình",
+        "start": 15,
+        "end": 30
+      },
+      {
+        "role": "ASPECT",
+        "text": "main",
+        "start": 154,
+        "end": 158,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "nản rẻ tiền",
+        "start": 164,
+        "end": 201
+      }
+    ]
+  }
+]

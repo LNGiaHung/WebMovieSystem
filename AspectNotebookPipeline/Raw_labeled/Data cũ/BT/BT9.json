@@ -1,0 +1,172 @@
+[
+  {
+    "text": "Phim hay lắm, cốt truyện lôi cuốn dã man. Mạch phim diễn biến nhanh cộng với lượng thông tin dày đặc về tín ngưỡng, tâm linh trong văn hoá Hàn Quốc làm mình phải tập trung cao độ để kết bối các tình huống với nhau. Thế nhưng nội dung vẫn mạch lạc và hợp lý. Xong về đọc các bài phân tích để hiểu rõ hơn những tình tiết và ý nghĩa các nghi lễ cũng như quy luật phong thuỷ trong phim cái muốn đi coi lại lần nữa. Ahihi",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "lắm,",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 14,
+        "end": 24,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "lôi cuốn",
+        "start": 25,
+        "end": 33
+      },
+      {
+        "role": "ASPECT",
+        "text": "Mạch phim",
+        "start": 42,
+        "end": 51,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 225,
+        "end": 233,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "mạch lạc",
+        "start": 238,
+        "end": 246
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp lý.",
+        "start": 250,
+        "end": 257
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 309,
+        "end": 318,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 322,
+        "end": 329
+      }
+    ]
+  },
+  {
+    "text": "Mạch phim đi rất chậm, do cài cắm quá nhiều tình tiết nhỏ. Lịch sử nước bạn nên phải tìm hiểu trước rồi mới xem thì hiểu được tầm 40%, về xem giải mã thì hiểu tầm 30-40% nữa nchung phải có nghiên cứu trước mới hiểu mạch phim đang diễn biến gì. Không phải lịch sử nước mình nên với tôi thì phim này vô thưởng vô phạt, không hay cũng không phải dở. Đặc biệt ai thích jumpscare thì next luôn không có cảnh jumpscare nào hết",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mạch phim",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết nhỏ.",
+        "start": 44,
+        "end": 58,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 289,
+        "end": 293,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 323,
+        "end": 326
+      },
+      {
+        "role": "OPINION",
+        "text": "dở.",
+        "start": 343,
+        "end": 346
+      },
+      {
+        "role": "MODALITY",
+        "text": "không",
+        "start": 317,
+        "end": 322
+      }
+    ]
+  },
+  {
+    "text": "Hay lắm nhaaa đi xem liền. Ai hiểu rõ lịch sự Hàn Quốc thì xem mới dễ hiểu. Phim đậm chất văn hoá và lịch sử Hàn luôn á. Phim ko có hù nhiều nhưng xem cuốn và kịch tính, dàn diễn viên diễn đỉnh lắmmmm. Mấy cảnh bị nhập hồn của LDH đỉnh lắm luônn. Lúc xem có thể khó hiểu nhưng về xem giải thích trên mạng thấy hay lắm aaaaa. HIGHLY RCM",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 76,
+        "end": 80,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 174,
+        "end": 183,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh",
+        "start": 206,
+        "end": 210,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 231,
+        "end": 235
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 310,
+        "end": 313
+      }
+    ]
+  }
+]

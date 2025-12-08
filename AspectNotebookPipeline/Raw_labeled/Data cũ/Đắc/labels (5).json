@@ -1,0 +1,504 @@
+[
+  {
+    "text": "Phim này hay, nội dung ko lan man giải quyết đúng trọng tâm là con quỷ. Mấy nhân vật đi chung vô rừng báo vl, ko có thì cũng xong nhiệm vụ .  Anh nam chính đẹp trai còn ngon nữa quá chời đã với ảnh. Mang chất liệu nam chính nên giết mãi k chế và ông thày nvat phụ cũng k chết",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 14,
+        "end": 22,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko lan man",
+        "start": 23,
+        "end": 33
+      },
+      {
+        "role": "ASPECT",
+        "text": "Anh nam chính",
+        "start": 141,
+        "end": 154,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp trai",
+        "start": 155,
+        "end": 163
+      },
+      {
+        "role": "OPINION",
+        "text": "ngon",
+        "start": 168,
+        "end": 172
+      },
+      {
+        "role": "OPINION",
+        "text": "giết mãi k chế",
+        "start": 227,
+        "end": 241
+      }
+    ]
+  },
+  {
+    "text": "phim làm ra những hình ảnh rất thực không bị ô dề hay bị ảo những tình tiết hấp dẫn, những pha cười cũng banh nóc đấy nhưng mà những cảnh hù luôn ấn tượng với 1 đứa coi phim ma từ lớp 6 tới nay chưa 1 lần bị giật mình nhưng riêng bộ này thì tr oi xuất sắc đáng đồng tiền bỏ ra thật sự",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cười banh nóc",
+        "start": 95,
+        "end": 113
+      },
+      {
+        "role": "OPINION",
+        "text": "không bị ô dề hay bị ảo",
+        "start": 36,
+        "end": 59
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 66,
+        "end": 75,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 247,
+        "end": 255
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng đồng tiền",
+        "start": 256,
+        "end": 270
+      }
+    ]
+  },
+  {
+    "text": "Phần 1 ko ra gì cứ nghĩ phần 2 cũng thế, ai ngờ phần 2 hay hơn, mặc dù hơi ảo nhưng mà dù sao thì vốn dĩ đã ảo từ đầu r  nói chung là hay, nên xem nha, cái kết cuối cùng cũng đi vào lòng người chứ ko có đi thẳng vào lòng đất như phần 1 nữa, tuyệt vời",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phần 1",
+        "start": 0,
+        "end": 6,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần 2",
+        "start": 48,
+        "end": 54,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko ra gì",
+        "start": 7,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "hơi ảo",
+        "start": 71,
+        "end": 77
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 133,
+        "end": 137
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 240,
+        "end": 249
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết cuối cùng",
+        "start": 151,
+        "end": 168,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Tee yod soán ngôi đạo diễn viết kịch bản logic fim kinh dị hay nhất thái lan kkkk. Coi phim kinh dị thôi chưa đủ, khung cảnh & logic phải đạt nha. Bộ phim này xứng đáng 10/10 điểm. Từ diễn viên",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 32,
+        "end": 40,
+        "emotion": "fear"
+      },
+      {
+        "role": "ASPECT",
+        "text": "khung cảnh logic",
+        "start": 114,
+        "end": 132,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 147,
+        "end": 154,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 184,
+        "end": 193,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Bộ Phim Quá Là Tuyệt Vời Của Thái Lan trong những tháng gần đây, hồi hộp và giật mình mặc dù mình khó bị giật mình lắm. Hợp logic từ p1 sang p2, xem phần này sẽ rõ việc Tee Yod từ đâu ra và tại sao nó gây đảo lộn mọi thứ,, xuyên suốt bộ phim mình không rời mắt lôi cuốn lắm hong có bị buồn ngủ. Tội ông Puang (hong nhớ tên) nhờ có ổng mà mọi chuyện đc giải quyết chứ ko là dường như hong còn đường thắng, sound effects ta nói mún xuất vía. Nói nhiều quá sợ spoil, mình thấy phim hay và sẽ giới thiệu cho mọi người thưởng thức",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ Phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "hồi hộp",
+        "start": 65,
+        "end": 72
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 76,
+        "end": 85
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 93,
+        "end": 97
+      },
+      {
+        "role": "ASPECT",
+        "text": "p1 p2,",
+        "start": 133,
+        "end": 144,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn lắm",
+        "start": 265,
+        "end": 273
+      },
+      {
+        "role": "ASPECT",
+        "text": "sound effects",
+        "start": 405,
+        "end": 418,
+        "emotion": "fear"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay rất đáng xem từ p1 đến p2 này. Trái p1 kết mở p2 này đúng nghĩa kết thúc đẹp cho cả  gđ n9. Ma thật sự ko đáng sợ, cảnh hù có nhưng vs mình chưa đủ đô, vẫn như thể loại ma Thái khác yếu tố hài nhiều.Mạch phim liền mạch mảng miếng  tốt. Mn nên ra rạp để cảm nhận",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko đáng sợ,",
+        "start": 111,
+        "end": 122
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa đủ đô,",
+        "start": 148,
+        "end": 159
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh hù",
+        "start": 123,
+        "end": 130,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "thể loại ma Thái",
+        "start": 168,
+        "end": 184,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 197,
+        "end": 200
+      }
+    ]
+  },
+  {
+    "text": "Nếu phần 1 ở mức 7.0-7.5 thì phần 2 có thể đạt 8.5-9.0 xét về tiêu chí kinh dị. Về phần cốt truyện dễ hiểu, dễ xem, k có những plot twist quá căng, mình nghĩ do nhịp phim nhanh là đủ dồn dập người xem rồi nên cũng k cần thiết lắm. Diễn xuất khá ổn, IQ và EQ phù hợp với một bộ phim kinh dị. Phim pha lẫn xíu nét hài của phim Thái, tuy nhiên nhiều đoạn hài chen vào k hợp tình huống lắm, khá kiên cưỡng.Tóm lại đáng bỏ tiền đi xem",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 88,
+        "end": 98,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ xem,",
+        "start": 108,
+        "end": 115
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu,",
+        "start": 99,
+        "end": 107
+      },
+      {
+        "role": "OPINION",
+        "text": "k có những plot twist",
+        "start": 116,
+        "end": 137
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá căng,",
+        "start": 138,
+        "end": 147
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 231,
+        "end": 240,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 241,
+        "end": 244
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 245,
+        "end": 248
+      },
+      {
+        "role": "OPINION",
+        "text": "nét hài",
+        "start": 308,
+        "end": 315
+      },
+      {
+        "role": "OPINION",
+        "text": "kiên cưỡng.Tóm",
+        "start": 391,
+        "end": 405
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 387,
+        "end": 390
+      }
+    ]
+  },
+  {
+    "text": "Đỉnk nha lâu r mới xem bộ phim kinh dị ma ám mà thấy giật mình và khá rùng rợn như phim này. P1 đỉnk thì p2 mình thấy đỉnk hơn. Phim mạch nhanh k bị lòng vòng nhiều, có cái là phim có lúc hơi bị tối quá thôi còn đâu nội dung diễn xuất cốt phim đều ổn áp. Mọi ng phải xem p1 trc khi xem p2 nha nthe mới hiểu đc !!! Lâu r mới có phim khiến mình cho full điểm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Đỉnk",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim kinh dị ma ám",
+        "start": 26,
+        "end": 44,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 53,
+        "end": 62
+      },
+      {
+        "role": "OPINION",
+        "text": "rùng rợn",
+        "start": 70,
+        "end": 78
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 66,
+        "end": 69
+      },
+      {
+        "role": "OPINION",
+        "text": "mạch nhanh",
+        "start": 133,
+        "end": 143
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung diễn xuất",
+        "start": 216,
+        "end": 234,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn áp.",
+        "start": 248,
+        "end": 254
+      }
+    ]
+  },
+  {
+    "text": "Phần 1 hù doạ và mảng miếng hài nhiều hơn, phần này hài ít. bà nào thích 6 múi thì đi coi nha, giải trí ổn, hù doạ ổn, phần này ít hài hoen đợt trước, nma cảnh n9 sống lại hơi ảo ma ca na đa. Màu phim vẫn tối như phần 1. Thiếu điều lấy đèn pin rọi phim thôi :)) Con quỷ phần này biết nói với biết hù, phần 1 chỉ biết hù mà thôi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phần 1",
+        "start": 0,
+        "end": 6,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hù doạ",
+        "start": 7,
+        "end": 13
+      },
+      {
+        "role": "OPINION",
+        "text": "mảng miếng hài",
+        "start": 17,
+        "end": 31
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhiều hơn,",
+        "start": 32,
+        "end": 42
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần này",
+        "start": 43,
+        "end": 51,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 52,
+        "end": 55
+      },
+      {
+        "role": "MODALITY",
+        "text": "ít.",
+        "start": 56,
+        "end": 59
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí",
+        "start": 95,
+        "end": 103
+      },
+      {
+        "role": "OPINION",
+        "text": "hù doạ",
+        "start": 108,
+        "end": 114
+      },
+      {
+        "role": "ASPECT",
+        "text": "Màu phim",
+        "start": 192,
+        "end": 200,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "tối",
+        "start": 205,
+        "end": 208
+      }
+    ]
+  },
+  {
+    "text": "phim hay nha trời , phần 1 hay rồi phần 2 cũng hay nữa, coi nhiều phim ma rồi mà vẫn bị hù giựt mình pặc pặc, mà kh thích là gần hết phim lotte đà nẵng tắt điều hoà, nv không đóng cửa khi phim chiếu , ngồi nóng quá trời, chắc do coi suất cuối và vắng nên bị đối xử v hả",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hù giựt mình",
+        "start": 88,
+        "end": 100
+      }
+    ]
+  }
+]

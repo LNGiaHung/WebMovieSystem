@@ -1,0 +1,371 @@
+[
+  {
+    "text": "Phần 1 đã hay rồi phần 2 còn hay hơn nửa. Xứng đáng 10₫ không có nhưng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phần 1",
+        "start": 0,
+        "end": 6,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần 2",
+        "start": 18,
+        "end": 24,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 10,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơn",
+        "start": 33,
+        "end": 36
+      },
+      {
+        "role": "OPINION",
+        "text": "10₫",
+        "start": 52,
+        "end": 55
+      },
+      {
+        "role": "MODALITY",
+        "text": "Xứng đáng",
+        "start": 42,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Phim vui nha, khúc cuối cười hề luôn. Phim kịch bản hay, có đan xe tình cảm gia đình và diễn viên đẹp",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 43,
+        "end": 51,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 88,
+        "end": 97,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "cười hề",
+        "start": 24,
+        "end": 31
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc cuối",
+        "start": 14,
+        "end": 23,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 98,
+        "end": 101
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 52,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Sau khi đi ăn Bingsu cùng người ấy thì ngẫu hứng qua xem phim. Phim cốt truyện ổn nội dung tiết tấu nhanh có nhiều yếu tố gây sợ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 68,
+        "end": 78,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 82,
+        "end": 90,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 79,
+        "end": 81
+      },
+      {
+        "role": "OPINION",
+        "text": "tiết tấu nhanh",
+        "start": 91,
+        "end": 105
+      },
+      {
+        "role": "OPINION",
+        "text": "gây sợ",
+        "start": 122,
+        "end": 128
+      }
+    ]
+  },
+  {
+    "text": "Bị hù hơi nhiều nhaaa, phim hay. Mà tui chưa coi phần 1 nên là kh bt đánh giá sao. Phần 2 đỉnh đỉnh của chóp. Nhất là đoạn đấm con ma",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phần 2",
+        "start": 83,
+        "end": 89,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh đỉnh",
+        "start": 90,
+        "end": 99
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 28,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Kết thúc có hậu nhen. Mình bị yếu tim, rất rất nhiều đoạn hù làm mình giật bắn ngừoi, thêm âm thanh dồn dập kịch tích làm mình rất sợ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 22,
+        "end": 26
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 91,
+        "end": 99,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "dồn dập",
+        "start": 100,
+        "end": 107
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tích",
+        "start": 108,
+        "end": 117
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ",
+        "start": 131,
+        "end": 133
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 127,
+        "end": 130
+      }
+    ]
+  },
+  {
+    "text": "Phim nhiều cảnh giật mình nhưng cũng không đến mức kinh dị nặng đô với người rất sợ phim ma như mình. Nhưng nếu xem cùng người yêu thì cũng được . Ncl nên xem thử",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "kinh dị",
+        "start": 51,
+        "end": 58
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 16,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, nhiều đoạn giật mình, dẫn dắt câu chuyện cuốn, nhiều diễn viên đẹp và diễn rất hay.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình,",
+        "start": 21,
+        "end": 31
+      },
+      {
+        "role": "ASPECT",
+        "text": "câu chuyện",
+        "start": 40,
+        "end": 50,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn,",
+        "start": 51,
+        "end": 56
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 63,
+        "end": 72,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 73,
+        "end": 76
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn",
+        "start": 80,
+        "end": 84
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 89,
+        "end": 93
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 85,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, nhạc hay, nhân vật nhập tâm mà khỏi kể nx cái gì cx hay nên xemm 100 điểm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 10,
+        "end": 14,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 20,
+        "end": 28,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhập tâm",
+        "start": 29,
+        "end": 37
+      },
+      {
+        "role": "OPINION",
+        "text": "100 điểm",
+        "start": 75,
+        "end": 83
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 15,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "phim vừa hài vừa sợ nhưng mà đang xem nha xem về tối ngủ không được luôn vì bị ảo giác bạn nào mà thấy quý cụ sợ thì đi xem phim này nói chung là khá ổn ￼",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ",
+        "start": 17,
+        "end": 19
+      },
+      {
+        "role": "MODALITY",
+        "text": "vừa vừa",
+        "start": 5,
+        "end": 16
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 150,
+        "end": 152
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 146,
+        "end": 149
+      }
+    ]
+  },
+  {
+    "text": "Má ơi sợ muốn xỉu, xem cuốn. Nên xem, mà coi suất khuya sợ quá ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "sợ",
+        "start": 6,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "muốn xỉu,",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn.",
+        "start": 23,
+        "end": 28
+      }
+    ]
+  }
+]

@@ -1,0 +1,335 @@
+[
+  {
+    "text": "E mê phim này từ phần 1 rồi, năm ấy chiếu vì e bận học nên ko đi được, năm nay chiếu lại e đã dũng cảm đi xem 1 mìnhhh. Trời ơi nó vẫn hay như phần 1, e đi xem một mình nma ko hề buồn chán í vì phim nó hay, nó hài, nó tình cảm. E rất iu Khun Pi, O Chao, và cũng iu Lotte vì đã chiếu lại ạ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "e",
+        "start": 151,
+        "end": 152
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 202,
+        "end": 206
+      },
+      {
+        "role": "OPINION",
+        "text": "hài,",
+        "start": 210,
+        "end": 214
+      },
+      {
+        "role": "OPINION",
+        "text": "tình cảm.",
+        "start": 218,
+        "end": 227
+      }
+    ]
+  },
+  {
+    "text": "phim này xem bản truyền hình thích quá nên ra bản điện ảnh đi xem luôn. nội dung thì vẫn là chuyện tình cảm của cặp này nhưng ở kiếp sống khác hiện đại hơn bản truyền hình. Phim có những tình tiết hài hước dễ thương mỗi cái tình tiết liên quan đến nhân vật Mathus hơi ảo ma làm mình lấn cấn mãi. nhưng thôi bỏ qua cái đấy thì mọi thứ còn lại oke hết. Nam chính vs hoàng tử đẹp trai vãi đạn còn chị nữ chính cũng đẹp dã man mỗi cái góc quay làm chị trông hơi già. nói chung để xem lại lần nữa thì vẫn xem vì phim giải trí xả stress",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "những tình tiết",
+        "start": 181,
+        "end": 196,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước dễ thương",
+        "start": 197,
+        "end": 215
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 72,
+        "end": 80,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, hay và hay  Coi mà hài lòng dễ sợ, lồng ghép các chi tiết từ phần truyền hình rất khéo léo, mở đầu, cao trào và kết làm thoả mãn người xem. Quá ưng đii",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "hài lòng",
+        "start": 28,
+        "end": 36
+      },
+      {
+        "role": "ASPECT",
+        "text": "mở đầu,",
+        "start": 101,
+        "end": 108,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kết",
+        "start": 121,
+        "end": 124,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cao trào",
+        "start": 109,
+        "end": 117
+      },
+      {
+        "role": "OPINION",
+        "text": "thoả mãn",
+        "start": 129,
+        "end": 137
+      }
+    ]
+  },
+  {
+    "text": "Từng xem bản truyền hình nên giờ xem tiếp bản điện ảnh, cũng có đọc qua giới thiệu phim và xem teaser nên cảm thấy phim hay như mong đợi, xứng đáng để mình ra rạp xem nhiều lần. Cốt truyện, kịch bản hết sức hợp lý. Sub hết sức mặn mòi luôn.Với ai chưa xem bản truyền hình thì lời khuyên là hãy đọc giới thiệu phim trước, nếu thấy hợp gu và hấp dẫn thì mới coi nha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện, kịch bản",
+        "start": 178,
+        "end": 198,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp lý.",
+        "start": 207,
+        "end": 214
+      },
+      {
+        "role": "ASPECT",
+        "text": "Sub",
+        "start": 215,
+        "end": 218,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "mặn mòi",
+        "start": 227,
+        "end": 234
+      }
+    ]
+  },
+  {
+    "text": "phim quá hay. Hay từ bản truyền hình sang bản chiếu rạp. Vừa cảm động vừa hài hước. 1 bộ phim đáng để xem ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động hài hước.",
+        "start": 61,
+        "end": 83
+      },
+      {
+        "role": "MODALITY",
+        "text": "Vừa vừa",
+        "start": 57,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "text": "Ai đã từng xem bản truyền hình rồi mình nghĩ sẽ dễ hiểu cốt truyện của phim hơn. Kịch bản mình thấy ổn, và là bước đệm an toàn cho sự trở lại của phần 2 trong thời gian sắp tới.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 81,
+        "end": 89,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 100,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "text": "Trời ơi tui khóc rồi cười như khùng, tui thề coi rất nhiều phim, nhưng thể loại phim này cực kỳ hay, sao đạo diễn có thể nghỉ ra hay như vậy, kiểu như phim lật mặt á, cứ lật qua lật lại, dở khóc dở cười  10000000000000 điểm",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 96,
+        "end": 100
+      },
+      {
+        "role": "MODALITY",
+        "text": "kỳ",
+        "start": 93,
+        "end": 95
+      },
+      {
+        "role": "OPINION",
+        "text": "dở khóc dở cười",
+        "start": 187,
+        "end": 202
+      },
+      {
+        "role": "OPINION",
+        "text": "10000000000000 điểm",
+        "start": 203,
+        "end": 222
+      }
+    ]
+  },
+  {
+    "text": "Đầu phim thì lấy đi tiếng cười của khán giả,gần cuối phim thì lấy đi nước mắt của khán giả,toii khóc đến sưng mắt luôn huhu,ai còn do dự có nên xem kh thì xem thử đi ạ,tht sự rất đáng tiền và thời gian từ Châu Đốc xuống LX để xem phim!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Đầu phim",
+        "start": 0,
+        "end": 8,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "lấy đi tiếng cười",
+        "start": 13,
+        "end": 30
+      },
+      {
+        "role": "ASPECT",
+        "text": "cuối phim",
+        "start": 48,
+        "end": 57,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "lấy đi nước mắt",
+        "start": 62,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "mình thấy phim hay. phim khéo léo từ cách xây dựng tình tiết câu chuyện, những chuyển biến tâm lý khá mượt mà của nhân vật. cú twist cũng rất logic. phim lồng ghép tình cảm người cha và con trai rất sâu sắc, vì ở thời buổi ngày nay mqh giữa cha và con trai thường khá xa cách so với cha và con gái. một điều nữa mình đánh giá cao chính là phim cho người xem thấy đc những vất vả của nghề ghinh hàng, ma chay. có những đoạn cười nghiêng ngã, cungz có những đoạn cả rap im lặng lắng đọng cảm xúc theo phim mà rơi nước mắt. tuyệt vờiiiii",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 15,
+        "end": 19
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết câu chuyện,",
+        "start": 51,
+        "end": 72,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "chuyển biến tâm lý",
+        "start": 79,
+        "end": 97,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "mượt mà",
+        "start": 102,
+        "end": 109
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 98,
+        "end": 101
+      },
+      {
+        "role": "ASPECT",
+        "text": "cú twist",
+        "start": 124,
+        "end": 132,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "logic.",
+        "start": 142,
+        "end": 148
+      }
+    ]
+  },
+  {
+    "text": "tr oi lần đầu có bộ phim Việt khiến mình khóc đùng đùng luôn, ra khỏi rạp rồi còn khóc dữ hơn nữa. Dã man quá . Diễn viên diễn siêu nhập tâm quá tuyệt luon",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "khóc đùng đùng",
+        "start": 41,
+        "end": 55
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 112,
+        "end": 121,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhập tâm",
+        "start": 132,
+        "end": 140
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt",
+        "start": 145,
+        "end": 150
+      },
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 127,
+        "end": 131
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 141,
+        "end": 144
+      }
+    ]
+  }
+]

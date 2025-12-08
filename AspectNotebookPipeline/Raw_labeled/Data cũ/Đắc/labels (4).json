@@ -1,0 +1,514 @@
+[
+  {
+    "text": "Phim hay tình cảm, cú twist đoán được nhưng rất dễ chịu. Xem đi để yêu thương và trân trọng từng khoảnh khắc bên gia đình ng thân của mình hơn  đáng xem ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "tình cảm,",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "cú twist",
+        "start": 19,
+        "end": 27,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đoán được",
+        "start": 28,
+        "end": 37
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ chịu.",
+        "start": 48,
+        "end": 56
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 44,
+        "end": 47
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 134,
+        "end": 138
+      }
+    ]
+  },
+  {
+    "text": "Chưa xem phim, nhưng phim Việt mỗi năm mỗi phát triển. LM8 đóng ở Bình Thuận quê mình. Chưa sắp xếp được thời gian và con nhỏ để đi xem thử, mong là hữu duyên",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim Việt",
+        "start": 21,
+        "end": 30,
+        "emotion": "optimism"
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình.",
+        "start": 81,
+        "end": 86
+      }
+    ]
+  },
+  {
+    "text": "Phim khá ấn tượng từ diễn viên đến khung cảnh rất hấp dẫn nhiều cảnh siêu phẩm âm thanh sống  kĩ xảo chuyên nghiệp phim siêu siêu phẩm đáng để xem cần phát huy ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 21,
+        "end": 30,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "khung cảnh",
+        "start": 35,
+        "end": 45,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 79,
+        "end": 87,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo",
+        "start": 93,
+        "end": 99,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn",
+        "start": 50,
+        "end": 57
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu phẩm",
+        "start": 124,
+        "end": 133
+      },
+      {
+        "role": "OPINION",
+        "text": "chuyên nghiệp",
+        "start": 100,
+        "end": 113
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 46,
+        "end": 49
+      },
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 119,
+        "end": 123
+      }
+    ]
+  },
+  {
+    "text": "Phim hay lắm nha. Xem xong p1 ra kết mở nên hơi hụt xíu vì phải đợi p2. Nhưng đến khi xem p2 thì quá ok luôn. Rất đáng để đi xem nha. Còn tình tiết trong phim thì nên tự xem để cảm nhận nhé mn.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "HOLDER",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 101,
+        "end": 103
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 97,
+        "end": 100
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 138,
+        "end": 147
+      }
+    ]
+  },
+  {
+    "text": "Anh n9 gánh còng lưng cả gia đình :))) phim hay lắm mng ạ, diễn viên thực lực có khác, ai coi phần 1 rồi sẽ thấy phần 2 dễ hiểu như nào mà mình cảm giác ít kịch tính hơn phần 1 nma mấy con ma vẫn gớm như phần 1 nhé :)))) nói chung là mng nên xem ạ, k phí tiền đâu nè, body anh n9 cứ phải gọi là mlem mỗi tội ảnh có vợ rùii",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 39,
+        "end": 43,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 44,
+        "end": 47
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 59,
+        "end": 68,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "thực lực",
+        "start": 69,
+        "end": 77
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính",
+        "start": 156,
+        "end": 165
+      },
+      {
+        "role": "MODALITY",
+        "text": "ít",
+        "start": 153,
+        "end": 155
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, cả phần 1 và phần 2 đều là siêu phẩm! Anh cả Yak rất can đảm và khoẻ, nói tóm lại cảm giác như xp gia đình siêu nhơn, quỷ đánh đủ kiểu không tèo mà còn sống khoẻ, e trai bị đâm mấy nhát mà không toi mạng vẫn khoẻ như vâm cứu em gái!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần 1",
+        "start": 13,
+        "end": 19,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phần 2",
+        "start": 23,
+        "end": 29,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu phẩm!",
+        "start": 37,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Thật sự tuyệt phẩm . Từ hồi hộp , kích tính , tim đập run rẩy , hù nhiều kinh khủng . Đến cuối phim còn cảm thấy sợ bị hù phát nữa . Xem phê vcllll . Đáng tiền ước sau sẽ có nhiều phim như này nữa",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "tuyệt phẩm",
+        "start": 8,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "hồi hộp",
+        "start": 24,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "kích tính",
+        "start": 34,
+        "end": 43
+      },
+      {
+        "role": "OPINION",
+        "text": "run rẩy",
+        "start": 54,
+        "end": 61
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh khủng",
+        "start": 73,
+        "end": 83
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 95,
+        "end": 99,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "phê",
+        "start": 137,
+        "end": 140
+      }
+    ]
+  },
+  {
+    "text": "ko biết nói gì ngoài 3 chữ : Quá đẳng cấp !!!!! P1 quá hay, P2 lại x1000 P1 ( đỉnh nốc kịch trần, cờ bay phấp phới, không gì sánh lại ) thật ko sai khi nào phim ma thái lan đứng top 1. Diễn viên xuất sắc, hài hước nhưng k kém kịch tính, đặc biệt là đẹp trai =)))))",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "đẳng cấp",
+        "start": 33,
+        "end": 41
+      },
+      {
+        "role": "MODALITY",
+        "text": "Quá",
+        "start": 29,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "P1",
+        "start": 48,
+        "end": 50,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "P2",
+        "start": 60,
+        "end": 62,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 55,
+        "end": 59
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 51,
+        "end": 54
+      },
+      {
+        "role": "MODALITY",
+        "text": "x1000",
+        "start": 67,
+        "end": 72
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh nốc kịch trần, cờ bay phấp phới,",
+        "start": 78,
+        "end": 115
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim ma thái lan",
+        "start": 156,
+        "end": 172,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 185,
+        "end": 194,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc,",
+        "start": 195,
+        "end": 204
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 205,
+        "end": 213
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính,",
+        "start": 226,
+        "end": 236
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp trai",
+        "start": 249,
+        "end": 257
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhưng k kém",
+        "start": 214,
+        "end": 225
+      }
+    ]
+  },
+  {
+    "text": "Chời ơi, cày từ p1 sang đến p2 coi rạp thì đúng kiểu đánh vào tâm lý người xem. Ban đầu xem vì Apo nhưng phải đánh giá cao diễn xuất của Apo và tất cả các diễn viên trong 2 phần phim. Cách lồng ghép nhạc phim vào các cảnh hù doạ khiến tui suýt phải uống thuốc trợ tim. Siêu siêu rcm phim!!!!!",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "Chời ơi,",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "p1",
+        "start": 16,
+        "end": 18,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "p2",
+        "start": 28,
+        "end": 30,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 123,
+        "end": 132,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đánh giá cao",
+        "start": 110,
+        "end": 122
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 199,
+        "end": 208,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "suýt phải uống thuốc trợ",
+        "start": 239,
+        "end": 263
+      },
+      {
+        "role": "OPINION",
+        "text": "rcm phim!!!!!",
+        "start": 279,
+        "end": 292
+      },
+      {
+        "role": "MODALITY",
+        "text": "Siêu siêu",
+        "start": 269,
+        "end": 278
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nha mn, đáng xem nhưng theo cảm nhận của riêng mình thì phần 2 ko hay và ấn tượng bằng phần 1, tuy nhiên so vs các phim kinh dị khác dạo gần đây thì vẫn là ở một cái tầm khác, hay hơn nhiều",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "cái tầm khác,",
+        "start": 171,
+        "end": 184
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơn nhiều",
+        "start": 189,
+        "end": 198
+      }
+    ]
+  }
+]

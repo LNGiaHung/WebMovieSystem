@@ -1,0 +1,357 @@
+[
+  {
+    "text": "phim hay nha mng ơi, bộ phim đáng đồng tiền bát gạo luôn á tr, Nhạc phim hay điên, kịch bản hay thì khỏi phải bàn, những nét vẽ nhân vật kĩ xảo, chi tiết, xứng đáng 100đ à không 1000 điểm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 63,
+        "end": 72,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 83,
+        "end": 91,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 128,
+        "end": 136,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "kĩ xảo,",
+        "start": 137,
+        "end": 144,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 73,
+        "end": 76
+      },
+      {
+        "role": "MODALITY",
+        "text": "điên,",
+        "start": 77,
+        "end": 82
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 92,
+        "end": 95
+      },
+      {
+        "role": "MODALITY",
+        "text": "thì khỏi phải bàn,",
+        "start": 96,
+        "end": 114
+      },
+      {
+        "role": "OPINION",
+        "text": "chi tiết,",
+        "start": 145,
+        "end": 154
+      },
+      {
+        "role": "OPINION",
+        "text": "xứng đáng 100đ à không 1000 điểm",
+        "start": 155,
+        "end": 187
+      }
+    ]
+  },
+  {
+    "text": "Dễ thương lắm nha mn, đáng để xem đó. Có thời gian nên xem nha, vui hài hước mà cũng cảm động nha ạ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Dễ thương",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem",
+        "start": 22,
+        "end": 33
+      },
+      {
+        "role": "OPINION",
+        "text": "vui hài hước",
+        "start": 64,
+        "end": 76
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 85,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "text": "Phim hay quá đi, hài hước vui nhộn hấp dẫn rất đáng tiền",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 17,
+        "end": 25
+      },
+      {
+        "role": "OPINION",
+        "text": "vui nhộn",
+        "start": 26,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn",
+        "start": 35,
+        "end": 42
+      },
+      {
+        "role": "OPINION",
+        "text": "rất đáng tiền",
+        "start": 43,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Chắc ai thấy hay chứ trừ nhà mình ra, ng lớn xem cũng thấy chán mà trẻ con xem thì cứ hỏi bao giờ hết phim ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 29,
+        "end": 33
+      },
+      {
+        "role": "OPINION",
+        "text": "thấy chán",
+        "start": 54,
+        "end": 63
+      },
+      {
+        "role": "HOLDER",
+        "text": "ng lớn",
+        "start": 38,
+        "end": 44
+      },
+      {
+        "role": "HOLDER",
+        "text": "trẻ con",
+        "start": 67,
+        "end": 74
+      },
+      {
+        "role": "OPINION",
+        "text": "cứ hỏi bao giờ hết phim",
+        "start": 83,
+        "end": 106
+      }
+    ]
+  },
+  {
+    "text": "Dễ thương lắm nha mn, đáng để xem đó. Có thời gian nên xem nha, vui hài hước mà cũng cảm động nha ạ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Dễ thương",
+        "start": 0,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem",
+        "start": 22,
+        "end": 33
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 68,
+        "end": 76
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 85,
+        "end": 93
+      }
+    ]
+  },
+  {
+    "text": "Đi xem vì bài hát hay quá với cũng muốn ủng hộ phim nước nhà, mà tới lúc ra rạp xem cũng ổn, thú vị",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bài hát",
+        "start": 10,
+        "end": 17,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 89,
+        "end": 92
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị",
+        "start": 93,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim Việt hay và giải trí, phù hợp cho những buổi thư giãn cuối tuần. Các đoạn nhạc phim được chèn xuyên suốt rất hay. Cốt truyện cũng tàm tạm, có cố gắng lồng ghép càng thông điệp ý nghĩa, bài học nhân văn.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim Việt",
+        "start": 7,
+        "end": 16,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí,",
+        "start": 24,
+        "end": 33
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 86,
+        "end": 95,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 121,
+        "end": 125
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 117,
+        "end": 120
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện",
+        "start": 126,
+        "end": 136,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tàm tạm,",
+        "start": 142,
+        "end": 150
+      },
+      {
+        "role": "ASPECT",
+        "text": "thông điệp",
+        "start": 177,
+        "end": 187,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 188,
+        "end": 196
+      },
+      {
+        "role": "OPINION",
+        "text": "bài học nhân văn.",
+        "start": 197,
+        "end": 214
+      }
+    ]
+  },
+  {
+    "text": "Một người lớn xem bộ phim này thấy thông điệp bảo vệ môi trường và an ninh lương thực rất rõ ràng.",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "người lớn",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "thông điệp",
+        "start": 35,
+        "end": 45,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "sáng nay phim khá hay và lầy lắm … đáng thử xem nha",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 18,
+        "end": 21
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "lầy",
+        "start": 25,
+        "end": 28
+      }
+    ]
+  }
+]

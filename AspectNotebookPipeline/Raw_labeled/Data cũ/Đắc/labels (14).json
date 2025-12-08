@@ -1,0 +1,341 @@
+[
+  {
+    "text": "Ko quá ấn tượng nhưng cũng đáng xem . Ma da ko đáng sợ hiếu ms đáng sợ . Kỉ thuật hoá trang rất đỉnh 10",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Ko ấn tượng",
+        "start": 0,
+        "end": 15
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 3,
+        "end": 6
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 27,
+        "end": 35
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 22,
+        "end": 26
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kỉ thuật hoá trang",
+        "start": 73,
+        "end": 91,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh",
+        "start": 96,
+        "end": 100
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 92,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "text": "Phim đáng để xem , nhiều tình huống kinh dị giật mình , cốt truyện của phim khá lôi cuốn người xem",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tình huống",
+        "start": 25,
+        "end": 35,
+        "emotion": "fear"
+      },
+      {
+        "role": "HOLDER",
+        "text": "kinh dị giật mình",
+        "start": 36,
+        "end": 53
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 56,
+        "end": 66,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "lôi cuốn",
+        "start": 80,
+        "end": 88
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 76,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "Phim đa số là cảnh giật mình không í. Không đáng sợ lắm. Cuối phim thì cảm động khóc luôn á ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cảnh",
+        "start": 14,
+        "end": 18,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "giật mình",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "role": "OPINION",
+        "text": "Không đáng sợ",
+        "start": 38,
+        "end": 51
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cuối phim",
+        "start": 57,
+        "end": 66,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 71,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "Xem rất hay và ý nghĩa và hài hước bữa",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 15,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 26,
+        "end": 34
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 4,
+        "end": 7
+      }
+    ]
+  },
+  {
+    "text": "phim hay hù liên tục nhưng vẫn không thích đoạn kết lắm nên để 9đ nha ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hù liên tục",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn kết",
+        "start": 43,
+        "end": 51,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "không thích",
+        "start": 31,
+        "end": 42
+      },
+      {
+        "role": "OPINION",
+        "text": "9đ",
+        "start": 63,
+        "end": 65
+      }
+    ]
+  },
+  {
+    "text": "hmm xem mà muốn rớt tim ra ngoài :)) , không kì vọng nhiều lắm nhưng xem ở mức ổn nhưng được cái nhạc phim hay",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "rớt tim ra ngoài",
+        "start": 16,
+        "end": 32
+      },
+      {
+        "role": "OPINION",
+        "text": "không kì vọng",
+        "start": 39,
+        "end": 52
+      },
+      {
+        "role": "OPINION",
+        "text": "mức ổn",
+        "start": 75,
+        "end": 81
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 97,
+        "end": 106,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 107,
+        "end": 110
+      }
+    ]
+  },
+  {
+    "text": "phim có nhiều pha biến chuyển gây cấn , ảo tưởng của người ck và sự phát triển mạch phim , Diễn viên diễn đạt và chân thật có bi có hài chắc do bị spoi hơi nhiều nên ko sợ lắm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "pha biến chuyển",
+        "start": 14,
+        "end": 29,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "gây cấn",
+        "start": 30,
+        "end": 37
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 91,
+        "end": 100,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn đạt",
+        "start": 101,
+        "end": 109
+      },
+      {
+        "role": "OPINION",
+        "text": "chân thật",
+        "start": 113,
+        "end": 122
+      },
+      {
+        "role": "OPINION",
+        "text": "có bi có hài",
+        "start": 123,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "text": "Flim hay nội dung ổn.Do tính chất flim cũng như kiểm duyệt nên sẽ không hài lòng 1 số người xem ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 9,
+        "end": 17,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn.Do",
+        "start": 18,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "Film cho ta góc nhìn về yếu tố tâm linh, qua cách kể chuyện đan xen yếu tố tình cảm gia đình. Phê phán tệ nạn xã hội, film thuộc 1 loạt series kinh dị của đạo diễn Nhất Trung, dàn diễn viên diễn hợp vải, mang lại trải nghiệm thú vị. Đáng xem dịp cuối tuần. Đón chờ, loạt film trong series tiếp theo trong năm nay",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cách kể chuyện",
+        "start": 45,
+        "end": 59,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay hù về sợ ám ảnh luôn hình ảnh đẹp nội dung oke rất đáng thử đây là bộ phim kinh dị sợ nhất mà mình từng xem xem 2 tiếng che mắt 1 tiếng luôn :)))",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay hù",
+        "start": 5,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "ám ảnh",
+        "start": 18,
+        "end": 24
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 30,
+        "end": 38,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 43,
+        "end": 51,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 39,
+        "end": 42
+      },
+      {
+        "role": "OPINION",
+        "text": "oke",
+        "start": 52,
+        "end": 55
+      }
+    ]
+  }
+]

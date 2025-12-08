@@ -1,0 +1,476 @@
+[
+  {
+    "text": "Kiểu lâu mới quay lại coi doraemon rạp á.Thật sự là rất xứng đáng luôn á má kiểu cảm thấy kịch bản nó rất ý nghĩa, giuwx cái tinh thần hồn nhiên ghê, hihi recap chỉ được cái ảnh lúc coi xong thui do coi thấy hong muốn chụp ảnh để mất cảm giác hưởng thụ áaaaa ><",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 90,
+        "end": 98,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 106,
+        "end": 114
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 102,
+        "end": 105
+      }
+    ]
+  },
+  {
+    "text": "Phim hay có dịp dẫn con cái đi xem quây quần gia đình là hợp lý vừa gắn hết bố mẹ với con cái vừa cho con khám phá nhiều thứ. Phim hay ra tập nào cũng nên đi xem",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "text": "movie doraemon lần này tui thấy art đã mắt ghê lun, bộ phim như một bức tranh ấy, từ màu sắc, phong cảnh đến nhân vật cũm cute lém lém cực kì rcm đưa các bé đi xem trong mùa hè này nhé",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "art",
+        "start": 32,
+        "end": 35,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đã mắt",
+        "start": 36,
+        "end": 42
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 52,
+        "end": 59,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu sắc,",
+        "start": 85,
+        "end": 93,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phong cảnh",
+        "start": 94,
+        "end": 104,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 109,
+        "end": 117,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nha. Cả rạp cười banh xác. Nhân vật claire xinh quá đi. Tạo hình siêu dễ thương, đáng iu kute. Đúng xem phim giải trí, tạo tiếng cười thoải mái luôn, rạp chiếu khối nghỉ hè đi đông lắm, các cháu cười khanh khách luôn. Mình người lớn mà còn mê nữa. Mọi người không đi xem phí lắm nha!!!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhân vật",
+        "start": 36,
+        "end": 44,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Phim hay , dtd muốn xỉu, nên coiii phụ đề, không có gì để chê luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      }
+    ]
+  },
+  {
+    "text": "Mình phải nói là quâ tuyệt vời luôn lâu lắm mình ms đc xem bộ phim hay đến thế. Rất ý nghĩa. Kịch bản logix hấp dẫn. Diễm viên đẳng cấp. Nhạc phim hay đưa về tuổi thơ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 59,
+        "end": 66,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 67,
+        "end": 70
+      },
+      {
+        "role": "MODALITY",
+        "text": "đến thế.",
+        "start": 71,
+        "end": 79
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 93,
+        "end": 101,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn.",
+        "start": 108,
+        "end": 116
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễm viên",
+        "start": 117,
+        "end": 126,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẳng cấp.",
+        "start": 127,
+        "end": 136
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 137,
+        "end": 146,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 147,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "text": "Phim vui nhộn, các bé nên xem, giải trí vào mùa hè rất vui",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui nhộn,",
+        "start": 5,
+        "end": 14
+      }
+    ]
+  },
+  {
+    "text": "Hay lém lun, từ khi bác tác giả mất, thì đây là bộ phim dài hiếm hoi mình thấy xem ổn, từ cách tạo hình đến cốt truyền và chiều sâu nhân vật. Mọi thứ đều cân bằng và có sự khai thác cảm xúc cho người xem cảm nhận tốt. Nói chung ưng, mình chấm 9/10 cho movie này",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "MODALITY",
+        "text": "lém lun,",
+        "start": 4,
+        "end": 12
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 48,
+        "end": 55,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tạo hình",
+        "start": 95,
+        "end": 103,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyền",
+        "start": 108,
+        "end": 118,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "chiều sâu nhân vật.",
+        "start": 122,
+        "end": 141,
+        "emotion": "anticipation"
+      }
+    ]
+  },
+  {
+    "text": "Nói chung là mãi yêu Doraemon, xem hoài hông chán, mỗi bộ phim đều có ý nghĩa riêng. Hay thiệc nà hay, màu ảnh đẹp, tuyệt vời. Chữa lành vết thương rách của tui. Mãi iuuuu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 55,
+        "end": 62,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu ảnh",
+        "start": 103,
+        "end": 110,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 111,
+        "end": 115
+      }
+    ]
+  },
+  {
+    "text": "Hay nha, movie này hay hơn movie 43 nhiều luôn á, nhưng nhạc ở movie 43 thì lại hay hơn.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hay",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 56,
+        "end": 60,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "movie",
+        "start": 9,
+        "end": 14,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "phim ổn từ đầu đến cúi chỉ có giọng hoàng hậu với vua thì rất ấy k hợp phim lạc quẻ vô cùng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "role": "ASPECT",
+        "text": "giọng",
+        "start": 30,
+        "end": 35,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lạc quẻ",
+        "start": 76,
+        "end": 83
+      },
+      {
+        "role": "MODALITY",
+        "text": "vô cùng",
+        "start": 84,
+        "end": 91
+      }
+    ]
+  },
+  {
+    "text": "Rất là hay, có plot twist các kiểu, Shizuka ở movie này siêu xịn nha, boss movie này mạnh nhất trong những movie Doraemon gần đây luôn nha, coi mà hồi hộp theo =))))",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 7,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "Rất plot twist",
+        "start": 0,
+        "end": 25,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "phim hay nhưng mà lồng tiếng hơi ấy, tr ơi phụ đề cx đc mà, lồng tiếng dở tệ, lần đầu tiên xem bộ phim mà thấy chán thế này, nó kiểu kì kì sao á tr, nói chung cx đáng suy ngẫm có nên xem kh đó, lồng tiếng dở làm bộ phim mất hay",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 18,
+        "end": 28,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "dở tệ,",
+        "start": 71,
+        "end": 77
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 95,
+        "end": 102,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 224,
+        "end": 227
+      },
+      {
+        "role": "MODALITY",
+        "text": "mất",
+        "start": 220,
+        "end": 223
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, vì nói về chủ đề hội hoạ nên màu phim đẹp xuất sắc, nội dung cũng rất thú vị, bỏ qua đoạn thuyết minh giọng vua và hoàng hậu thì bộ phim rất đáng xem. P/s ly phim hình Doraemon mặc đồ pháp sư xinh xỉu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu phim",
+        "start": 39,
+        "end": 47,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 48,
+        "end": 51
+      },
+      {
+        "role": "MODALITY",
+        "text": "xuất sắc,",
+        "start": 52,
+        "end": 61
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 62,
+        "end": 70,
+        "emotion": "anticipation"
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị,",
+        "start": 80,
+        "end": 87
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 76,
+        "end": 79
+      }
+    ]
+  }
+]

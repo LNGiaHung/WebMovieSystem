@@ -1,0 +1,481 @@
+[
+  {
+    "text": "Phim hay lắm, phim xem đã luôn, nên đi coi nha mọi người, homg biết nói gì luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 14,
+        "end": 18,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "xem đã",
+        "start": 19,
+        "end": 25
+      }
+    ]
+  },
+  {
+    "text": "Phim hài dữ luôn á =))). Coi mà cười kh chịu nổi luôn. Cốt truyện tuyệt vời, nhân vật xuất sắc.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện",
+        "start": 55,
+        "end": 65,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 77,
+        "end": 85,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời,",
+        "start": 66,
+        "end": 76
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc.",
+        "start": 86,
+        "end": 95
+      }
+    ]
+  },
+  {
+    "text": "Phim rất giải trí, rất oke, không còn kinh dị nữa. Phim hài.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí,",
+        "start": 9,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "oke,",
+        "start": 23,
+        "end": 27
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 51,
+        "end": 55,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài.",
+        "start": 56,
+        "end": 60
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 19,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nha, hài hước, đáng yêu. Phim dễ hiểu. Mình k thích xem lồng tiếng lắm vì k hiểu rõ được bản chất cốt phim. ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 14,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng yêu.",
+        "start": 24,
+        "end": 33
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 34,
+        "end": 38,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu.",
+        "start": 39,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Phim hay tình cảm và ý nghĩ mình dẫn 2 đứa e đi xem mà nhỏ e gái khóc quá trời vừa cảm động vừa vui thích. Lồng tiếng phim nghe hay nha cũng dễ thương",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 83,
+        "end": 91
+      },
+      {
+        "role": "OPINION",
+        "text": "vui thích.",
+        "start": 96,
+        "end": 106
+      },
+      {
+        "role": "ASPECT",
+        "text": "Lồng tiếng",
+        "start": 107,
+        "end": 117,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 128,
+        "end": 131
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 141,
+        "end": 150
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 136,
+        "end": 140
+      }
+    ]
+  },
+  {
+    "text": "Phim hay stitch dễ thương, cảm động có hài cũng có nói chung đáng xem.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "stitch",
+        "start": 9,
+        "end": 15,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương,",
+        "start": 16,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 27,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 39,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "phim hay thật sự. Diễn viên đẹp, diễn xuất có hồn.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 18,
+        "end": 27,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 33,
+        "end": 42,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 28,
+        "end": 32
+      },
+      {
+        "role": "OPINION",
+        "text": "có hồn.",
+        "start": 43,
+        "end": 50
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nhưng nhiều cảnh đáng sợ ghê người luôn ấy mn ạ. Phim đáng để xem, tình tiết hay.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh",
+        "start": 21,
+        "end": 25,
+        "emotion": "fear"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 58,
+        "end": 62,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 76,
+        "end": 85,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng sợ",
+        "start": 26,
+        "end": 33
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem,",
+        "start": 63,
+        "end": 75
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 86,
+        "end": 90
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, diễn viên nào đóng cũng xuất sắc! Cảnh đẹp, nội dung ly kỳ, hấp dẫn,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 10,
+        "end": 19,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cảnh",
+        "start": 44,
+        "end": 48,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 54,
+        "end": 62,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc!",
+        "start": 34,
+        "end": 43
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 49,
+        "end": 53
+      },
+      {
+        "role": "OPINION",
+        "text": "ly kỳ,",
+        "start": 63,
+        "end": 69
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn,",
+        "start": 70,
+        "end": 78
+      }
+    ]
+  },
+  {
+    "text": "Phim hay lắm nhen, đáng xem. Đạo diễn ưu tú, nhân vật xuất sắc. ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Đạo diễn",
+        "start": 29,
+        "end": 37,
+        "emotion": "surprise"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 45,
+        "end": 53,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem.",
+        "start": 19,
+        "end": 28
+      },
+      {
+        "role": "OPINION",
+        "text": "ưu tú,",
+        "start": 38,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc.",
+        "start": 54,
+        "end": 63
+      }
+    ]
+  }
+]

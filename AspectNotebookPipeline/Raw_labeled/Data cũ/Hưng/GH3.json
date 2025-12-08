@@ -1,0 +1,707 @@
+[
+  {
+    "text": "Cô Việt Hương đóng phim có một màu hà, ý là phim nào của cô cũng hay y vậy á, sâu sắc ý nghĩa, kết hơi buồn. Phim gần gủi với những tình huống đời thường nhưng không kém phần bất ngờ, cả 2 vợ chồng đi xem đều xúc động và tự nói với nhau là \"\"\"\"\"\"\"\"Phim không quản cáo rầm rộ, nhưng mà đi xem không có tiếc tiền vé\"\"\"\"\"\"\"\". Các chị đại kết hợp chứ không phải là mấy bạn dv trẻ hot hit hiện nay. Tưởng không hay lại hay không tưởng!!!",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cô Việt Hương",
+        "start": 0,
+        "end": 13,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "một màu",
+        "start": 27,
+        "end": 34
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 44,
+        "end": 48,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 65,
+        "end": 68
+      },
+      {
+        "role": "OPINION",
+        "text": "sâu sắc",
+        "start": 78,
+        "end": 85
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 86,
+        "end": 94
+      },
+      {
+        "role": "ASPECT",
+        "text": "kết",
+        "start": 95,
+        "end": 98,
+        "emotion": "sadness"
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 99,
+        "end": 102
+      },
+      {
+        "role": "OPINION",
+        "text": "buồn.",
+        "start": 103,
+        "end": 108
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 109,
+        "end": 113,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "gần gủi",
+        "start": 114,
+        "end": 121
+      },
+      {
+        "role": "OPINION",
+        "text": "bất ngờ,",
+        "start": 175,
+        "end": 183
+      }
+    ]
+  },
+  {
+    "text": "Mình đã bỏ suy nghĩ kịch bản phim Việt sẽ nhảm nhưng bộ này thì không. Phim phản ánh đúng thực trạng ở nhiều gia đình ngày nay, mỗi nhân vật đều mang đến cảm xúc riêng cho người xem và không ai bị mờ nhạt. Mình ấn tượng Ngọc Trinh, không nghĩ rằng Trinh có thể diễn ổn và biểu lộ tâm trạng tốt như vậy. Diễn xuất của của cô Việt Hương, cô Hồng Đào, cô Đinh Y Nhung và cô Lê Khánh thì miễn chê, chạm đáy cảm xúc .Kết phim cảm động, không cụt lủn, nhịp phim vừa phải, rất đáng xem",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản phim Việt",
+        "start": 20,
+        "end": 38,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhảm",
+        "start": 42,
+        "end": 46
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 71,
+        "end": 75,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "phản ánh đúng",
+        "start": 76,
+        "end": 89
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 132,
+        "end": 140,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm xúc riêng",
+        "start": 154,
+        "end": 167
+      },
+      {
+        "role": "OPINION",
+        "text": "không bị mờ nhạt.",
+        "start": 185,
+        "end": 205
+      },
+      {
+        "role": "ASPECT",
+        "text": "Trinh",
+        "start": 248,
+        "end": 253,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 266,
+        "end": 268
+      },
+      {
+        "role": "ASPECT",
+        "text": "biểu lộ tâm trạng",
+        "start": 272,
+        "end": 289,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt",
+        "start": 290,
+        "end": 293
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 303,
+        "end": 312,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "miễn chê,",
+        "start": 384,
+        "end": 393
+      },
+      {
+        "role": "OPINION",
+        "text": "chạm đáy cảm xúc",
+        "start": 394,
+        "end": 410
+      },
+      {
+        "role": "ASPECT",
+        "text": ".Kết phim",
+        "start": 411,
+        "end": 420,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động,",
+        "start": 421,
+        "end": 430
+      },
+      {
+        "role": "OPINION",
+        "text": "không cụt lủn,",
+        "start": 431,
+        "end": 445
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhịp phim",
+        "start": 446,
+        "end": 455,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "vừa phải,",
+        "start": 456,
+        "end": 465
+      }
+    ]
+  },
+  {
+    "text": "Hôm nay xem được CHỊ DÂU. 1 phim Việt cực kì hay, highly recommend mọi người ra rạp xem phim này (kiểu tui cảm giác doanh thu phim này sẽ k cao như một số phim thương mại khác đang chiếu, huhu)",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim Việt",
+        "start": 28,
+        "end": 37,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực kì",
+        "start": 38,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 45,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "phim có motif như Đêm tối rực rỡ (một bộ phim đáng xem khác), kể một câu chuyện rất Việt Nam một cách vô cùng chỉn chu bằng điện ảnh, điều toi cực kì ấn tượng là cách phim xây dựng backstory mà không qua bất kì flashback nào, vì phim đủ làm mọi người tập trung qua từng lời nói, cử chỉ của nhân vật",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "câu chuyện",
+        "start": 69,
+        "end": 79,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 80,
+        "end": 83
+      },
+      {
+        "role": "OPINION",
+        "text": "Việt Nam",
+        "start": 84,
+        "end": 92
+      },
+      {
+        "role": "OPINION",
+        "text": "chỉn chu",
+        "start": 110,
+        "end": 118
+      },
+      {
+        "role": "HOLDER",
+        "text": "toi",
+        "start": 139,
+        "end": 142
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 167,
+        "end": 171,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 150,
+        "end": 158
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim ý nghĩa về chủ đề gia đình, những cung bậc buồn vui lẫn lộn, dẫn cảm xúc liền mạch từ đầu đến cuối. Với mình đây là bộ phim Cô Việt Hương đóng mình thấy ấn tượng nhất. Mạch chuyện gãy gọn, thu hút từ đầu đến cuối. Bộ phim đậm chất Miền Tây với những miến hài duyên dáng, xem xong nhớ đám giỗ ở quê gkeee. Cốt chuyện có những nội dung bất ngờ nhưng cũng rất thực tế.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 4,
+        "end": 11,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 12,
+        "end": 19
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cô Việt Hương",
+        "start": 136,
+        "end": 149,
+        "emotion": "surprise"
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 155,
+        "end": 159
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 165,
+        "end": 173
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhất.",
+        "start": 174,
+        "end": 179
+      },
+      {
+        "role": "ASPECT",
+        "text": "Mạch chuyện",
+        "start": 180,
+        "end": 191,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "gãy gọn,",
+        "start": 192,
+        "end": 200
+      },
+      {
+        "role": "OPINION",
+        "text": "thu hút",
+        "start": 201,
+        "end": 208
+      },
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 226,
+        "end": 233,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đậm chất Miền Tây",
+        "start": 234,
+        "end": 251
+      },
+      {
+        "role": "ASPECT",
+        "text": "miến hài",
+        "start": 262,
+        "end": 270,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "duyên dáng,",
+        "start": 271,
+        "end": 282
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cốt chuyện",
+        "start": 317,
+        "end": 327,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "bất ngờ",
+        "start": 346,
+        "end": 353
+      },
+      {
+        "role": "OPINION",
+        "text": "thực tế.",
+        "start": 369,
+        "end": 377
+      }
+    ]
+  },
+  {
+    "text": "Phim rất hay và rất đáng đi xem nhé mọi người, phim hài rất duyên nhưng khúc cuối lại cảm động và rất đời.  Mình thật sự rất khâm phục diễn xuất của cô Việt Hương và cô Hồng Đào- nó chân thật đến nổi da gà. Ban đầu mình xem phim với tâm lý thư giãn không quá kỳ vọng nhưng thật sự bộ phim đã trên mức mong đợi của mình rất nhiều. Bỏ ra tiền xứng đáng từng đồng một",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 16,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng",
+        "start": 20,
+        "end": 24
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim hài",
+        "start": 47,
+        "end": 55,
+        "emotion": "joy"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 56,
+        "end": 59
+      },
+      {
+        "role": "OPINION",
+        "text": "duyên",
+        "start": 60,
+        "end": 65
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc cuối",
+        "start": 72,
+        "end": 81,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 86,
+        "end": 94
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 98,
+        "end": 101
+      },
+      {
+        "role": "OPINION",
+        "text": "đời.",
+        "start": 102,
+        "end": 106
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 107,
+        "end": 111
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 134,
+        "end": 143,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "chân thật",
+        "start": 181,
+        "end": 190
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 214,
+        "end": 218
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 280,
+        "end": 287,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "trên mức mong đợi",
+        "start": 291,
+        "end": 308
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất nhiều.",
+        "start": 318,
+        "end": 328
+      }
+    ]
+  },
+  {
+    "text": "Đối với người coi phim như tôi, thì đây có lẽ là bộ phim đánh giá cao về diễn suất của từng nhân vật,nhất là chị Việt Hương . Con gái của chị gì quên tên òi diễn đúng với tính cách mà em gái mình hiện đang như vậy, từ cách nói chuyện , cử chỉ tui liên tưởng tới ngay em gái tui .Kịch bản thì quâ hoàn hảo rồi không chê vào đâu được ",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "tôi,",
+        "start": 27,
+        "end": 31
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 49,
+        "end": 56,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đánh giá cao",
+        "start": 57,
+        "end": 69
+      },
+      {
+        "role": "ASPECT",
+        "text": "Con gái",
+        "start": 126,
+        "end": 133,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn đúng",
+        "start": 157,
+        "end": 166
+      },
+      {
+        "role": "ASPECT",
+        "text": ".Kịch bản",
+        "start": 278,
+        "end": 287,
+        "emotion": "surprise"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quâ",
+        "start": 292,
+        "end": 295
+      },
+      {
+        "role": "OPINION",
+        "text": "hoàn hảo",
+        "start": 296,
+        "end": 304
+      },
+      {
+        "role": "OPINION",
+        "text": "không chê được",
+        "start": 309,
+        "end": 331
+      }
+    ]
+  },
+  {
+    "text": "không thích coi phim việt vì trước đó đã thất vọng k ít, nhưng thử coi thêm lần nữa.  Chưa cao trào cảm xúc lắm, nhưng Việt Hương đã làm tốt đoạn lấy nước mắt của người xem.Đồng cảm với những người có hoàn cảnh trong phim. Có bà nào trong phim văng hài miếng nào ăn trọn miếng đó. Tuy nhiên bộ phim xoay quanh việc \"\"\"\"\"\"\"\"xây nhà\"\"\"\"\"\"\"\" khá lâu, nó làm cho bộ phim cảm giác như một bộ phim ngắn vậy",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "không thích",
+        "start": 0,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim việt",
+        "start": 16,
+        "end": 25,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "thất vọng",
+        "start": 41,
+        "end": 50
+      },
+      {
+        "role": "MODALITY",
+        "text": "k ít,",
+        "start": 51,
+        "end": 56
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảm xúc",
+        "start": 99,
+        "end": 106,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "Chưa cao trào",
+        "start": 85,
+        "end": 98
+      },
+      {
+        "role": "ASPECT",
+        "text": "Việt Hương",
+        "start": 118,
+        "end": 128,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "làm tốt",
+        "start": 132,
+        "end": 139
+      }
+    ]
+  },
+  {
+    "text": "Phim ra rạp ko quảng cáo ko drama rầm rộ. Thấy một vài bài khen trên mạng nên mình đi coi thử. Cũng ko kỳ vọng gì nhiều nhưng mà lâu rồi mới coi được 1 phim Việt mình thấy đã cái nư như vậy. Chưa bao giờ viết review khen phim nào. Nhưng tình nguyện seeding free cho phim này. Diễn viên diễn đỉnh của đỉnh. Đoạn Việt Hương khóc mình cũng khóc ko kìm được. Phim này xứng đáng được mọi người ủng hộ nha",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko quảng cáo",
+        "start": 12,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "ko drama",
+        "start": 25,
+        "end": 33
+      },
+      {
+        "role": "MODALITY",
+        "text": "rầm rộ.",
+        "start": 34,
+        "end": 41
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim Việt",
+        "start": 152,
+        "end": 161,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "đã cái nư",
+        "start": 172,
+        "end": 181
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 276,
+        "end": 285,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh của đỉnh.",
+        "start": 291,
+        "end": 305
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 355,
+        "end": 359,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "xứng đáng",
+        "start": 364,
+        "end": 373
+      }
+    ]
+  }
+]

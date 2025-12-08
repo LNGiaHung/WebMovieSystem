@@ -1,0 +1,407 @@
+[
+  {
+    "text": "nói chung là phim hay, ý nghĩa và nhiều khía cạnh giúp viewer nhận ra để thay đổi thái độ với người thân bên cạnh",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 13,
+        "end": 17,
+        "emotion": "joy",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 18,
+        "end": 22
+      }
+    ]
+  },
+  {
+    "text": "Phim siêu dễ thương luôn á, hài cười banh rạp, mới đầu không hy vọng nhiều mà không ngờ phim vượt mong đợi ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 10,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "hài cười banh rạp,",
+        "start": 28,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "Phim khá hay, art ổn, không thiên hướng kịch tính nhiều như mình nghĩ, vì là phim về Miku nên sẽ đính kèm khá nhiều bài nhạc trong phim, tuy không rõ về nhân vật nhưng coi phim vẫn có thể hiểu được nội dung phim muốn truyền tải",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "art",
+        "start": 14,
+        "end": 17,
+        "emotion": "joy",
+        "aspectCategory": "cinematography"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 18,
+        "end": 21
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim hài lòng cho fan SEKAI. Suốt khoảng thời gian của phim, nó đã truyền tải về việc luôn hướng về phía trước, không bao giờ từ bỏ. Nhạc phim hay, phụ đề có lúc nhanh hơn hình ảnh. Tóm lại, có thể lựa chọn phim để xem trong mùa hè. ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 140,
+        "end": 149,
+        "emotion": "joy",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 150,
+        "end": 154
+      }
+    ]
+  },
+  {
+    "text": "Phim siêu hay luôn, đáng xem, mấy bài hát trong phim hay vãi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu hay luôn,",
+        "start": 5,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem,",
+        "start": 20,
+        "end": 29
+      },
+      {
+        "role": "ASPECT",
+        "text": "mấy bài hát",
+        "start": 30,
+        "end": 41,
+        "emotion": "surprise",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 53,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Không phải chơi project sekai cũng có thể hiểu nội dung phim. Thông điệp phim gửi gắm có thể hiểu đc đa chiều nhiều nghĩa, chưa kể nhạc phim cũng hay , after live thật sự xuất sắc, cgi trong phim là rất ích",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Thông điệp phim",
+        "start": 62,
+        "end": 77,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "đa chiều nhiều nghĩa,",
+        "start": 101,
+        "end": 122
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 131,
+        "end": 140,
+        "emotion": "joy",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "cũng hay",
+        "start": 141,
+        "end": 149
+      },
+      {
+        "role": "ASPECT",
+        "text": "after live",
+        "start": 152,
+        "end": 162,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "xuất sắc,",
+        "start": 171,
+        "end": 180
+      }
+    ]
+  },
+  {
+    "text": "Cũng hay vô tình nghe đc vài bài nhạc đã lâu không nghe kịch bản khá rõ ràng lồng tiếng tốt cũng lâu rồi mới đi xem phim lại và Miku không thể hát là Miku đi đóng phim à =))?",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 56,
+        "end": 64,
+        "emotion": "joy",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "khá rõ ràng",
+        "start": 65,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "text": "Mê cực. Siêu thích luôn. Nhạc hay phim mang thông điệp truyền tải phù hợp. Miku dễ thương quá trời luôn rồi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nhạc hay",
+        "start": 25,
+        "end": 33,
+        "emotion": "optimism",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 34,
+        "end": 38,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "mang thông điệp truyền tải",
+        "start": 39,
+        "end": 65,
+        "emotion": "joy",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp.",
+        "start": 66,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "text": "Hay thật sự, nội dung truyền tải vừa đủ, âm nhạc hay hợp gu tôi.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hay thật sự,",
+        "start": 0,
+        "end": 12
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 13,
+        "end": 21,
+        "emotion": "joy",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "vừa đủ,",
+        "start": 33,
+        "end": 40
+      },
+      {
+        "role": "ASPECT",
+        "text": "âm nhạc",
+        "start": 41,
+        "end": 48,
+        "emotion": "joy",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 49,
+        "end": 52
+      }
+    ]
+  },
+  {
+    "text": "Nhân vật dễ thương . Trai xinh gái đẹp. Nhạc hayyy.Nhạc deco*27 chất như nước cất",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nhân vật",
+        "start": 0,
+        "end": 8,
+        "emotion": "joy",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 9,
+        "end": 18
+      }
+    ]
+  },
+  {
+    "text": "Từ phim đến nhạc rất hay và riêng mấy cái cảnh ngôi sao tương lai tên T thì khá hài và vui=)))))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 3,
+        "end": 7,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 12,
+        "end": 16,
+        "emotion": "surprise",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 17,
+        "end": 20
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 21,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, các cảnh đều siêu ok, siêu điện ảnh, đáng xem nha mn. Xem tới các phần đua là hồi hộp y như diễn viên. Lần đầu mình xem phim về đua xe nhưng siêu rcm mn đi xemm 10 điểm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "các cảnh",
+        "start": 10,
+        "end": 18,
+        "emotion": "surprise",
+        "aspectCategory": "cinematography"
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu ok,",
+        "start": 23,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "siêu điện ảnh,",
+        "start": 32,
+        "end": 46
+      }
+    ]
+  },
+  {
+    "text": "Hay,rất hay .Một trong những phim về đua xe hay nhất mình từng xem.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 29,
+        "end": 33,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "về đua xe",
+        "start": 34,
+        "end": 43,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 44,
+        "end": 47
+      }
+    ]
+  }
+]

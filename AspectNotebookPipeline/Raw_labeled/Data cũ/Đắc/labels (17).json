@@ -1,0 +1,313 @@
+[
+  {
+    "text": "Hù liên hồi, tui với bạn tui bị liệu xem xong muốn tàn hình tại rạp luon",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hù",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "role": "HOLDER",
+        "text": "tui",
+        "start": 13,
+        "end": 16
+      }
+    ]
+  },
+  {
+    "text": "Hù quá nhiều, tạo cảm giác áp lực, cái kết gây nhiều hoang mang. Tuy là có lấy từ đời thực nhưng chưa chạm tới đc trái tim ng xem",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hù",
+        "start": 0,
+        "end": 2
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá nhiều,",
+        "start": 3,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "cái kết",
+        "start": 35,
+        "end": 42,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "hoang mang.",
+        "start": 53,
+        "end": 64
+      }
+    ]
+  },
+  {
+    "text": "phim ghê quáaaa nma hay mng nên xem nhé mỗi tội hù nhiều giật mik thon thót:))",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ghê",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hù nhiều",
+        "start": 48,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Quá hay lun nha , thằng bạn của tui giật mimhf hahaa ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "HOLDER",
+        "text": "tui",
+        "start": 32,
+        "end": 35
+      },
+      {
+        "role": "MODALITY",
+        "text": "Quá",
+        "start": 0,
+        "end": 3
+      }
+    ]
+  },
+  {
+    "text": "trời ơi đừng nghe ai nói là dài hay kịch bản không hay nha.Phim hay kinh khủn luôn đó,đừng nói 3 tiếng chứ 30 tiếng còn xem mà,xem bản truyền hình rồi xem lại càng hay luôn,vì thế mới hoeeir dược nhân vật rõ hơn ý,kiểu tình cảm của ac làm chúng ta quắn quéo luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 36,
+        "end": 44,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 64,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "text": "phim hay ấn tượng nhất là cảnh đánh nhau trên thuyền quá kịch tính cảnh quay quá đẹp, mấy cảnh thả thính của nam chính vô cùng dễ thương, chỉ tiếc là ko đưa nhạc phim vào cảnh 2 ac mà lại phát nhạc phim lúc hết",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cảnh đánh nhau",
+        "start": 26,
+        "end": 40,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính",
+        "start": 57,
+        "end": 66
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh quay",
+        "start": 67,
+        "end": 76,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 81,
+        "end": 85
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 77,
+        "end": 80
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc phim",
+        "start": 157,
+        "end": 166,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Một bộ phim hài - lãng mạn kết hợp với yếu tố lịch sử và ẩn giấu trong đó là phẩm cách con người (người tốt, kẻ xấu). Nhạc phim hay, mê mẩn luôn ròii Mỗi nhân vật đều có đất diễn cho riêng mình, từ tiểu thư, đại nhân cho đến nô tì, từ nhân vật trong nước đến nhân vật ngoại quốc đều có dấu ấn riêng biệt. Nói chung là mọi người nên xem vì hay và nhiều tầng ý nghĩa",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 118,
+        "end": 127,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 128,
+        "end": 132
+      },
+      {
+        "role": "OPINION",
+        "text": "mê mẩn",
+        "start": 133,
+        "end": 139
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 154,
+        "end": 162,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "có đất diễn",
+        "start": 167,
+        "end": 178
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 339,
+        "end": 342
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều tầng ý nghĩa",
+        "start": 346,
+        "end": 364
+      }
+    ]
+  },
+  {
+    "text": "Phim nhiều nút thắt, cách giải quyết hợp lý, chi tiết gây cười và lãng mạn hoà lẫn nên ko tạo cảm giác chán nản dù phim dài . Diễn viên xinh đẹp, diễn hay, người dịch, subteam dịch hài hước ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 126,
+        "end": 135,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh đẹp,",
+        "start": 136,
+        "end": 145
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn hay,",
+        "start": 146,
+        "end": 155
+      },
+      {
+        "role": "ASPECT",
+        "text": "người dịch, subteam",
+        "start": 156,
+        "end": 175,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 181,
+        "end": 189
+      }
+    ]
+  },
+  {
+    "text": "Quá tuyệt vời cho sự cho đợi. Vừa hài vừa lãng mạn và ý nghĩa nhân văn. 100đ",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 4,
+        "end": 13
+      },
+      {
+        "role": "MODALITY",
+        "text": "Quá",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "hài lãng mạn",
+        "start": 34,
+        "end": 50
+      },
+      {
+        "role": "MODALITY",
+        "text": "Vừa vừa",
+        "start": 30,
+        "end": 41
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa nhân văn.",
+        "start": 54,
+        "end": 71
+      },
+      {
+        "role": "OPINION",
+        "text": "100đ",
+        "start": 72,
+        "end": 76
+      }
+    ]
+  },
+  {
+    "text": "Phim hơi dài dòng mà cũng ok, cũng hay :)))",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "dài dòng",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "ok,",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 35,
+        "end": 38
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 21,
+        "end": 25
+      }
+    ]
+  }
+]

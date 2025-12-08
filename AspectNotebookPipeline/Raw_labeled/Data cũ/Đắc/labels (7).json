@@ -1,0 +1,369 @@
+[
+  {
+    "text": "Diễn viễn đẹp, phim khá hay, xem mà giật mình tim đập bình bịch bình bịch mún giớt ra ngoài lun á. Phim đáng xem nhé mọi người, ra rạp xem ngay thui ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Diễn viễn",
+        "start": 0,
+        "end": 9,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 10,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 24,
+        "end": 28
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 41,
+        "end": 45
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 99,
+        "end": 103,
+        "emotion": "fear"
+      }
+    ]
+  },
+  {
+    "text": "Hay, hấp dẫn. Giật cả mình đấy. Nó hay hơn tui nghĩ. Anh diễn viên đẹp zai vãi , trang phục cũng đẹp luôn. Được cái con ma nó hơi 6",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Hay,",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn.",
+        "start": 5,
+        "end": 13
+      },
+      {
+        "role": "OPINION",
+        "text": "Giật cả mình",
+        "start": 14,
+        "end": 26
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơn",
+        "start": 39,
+        "end": 42
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 57,
+        "end": 66,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp zai",
+        "start": 67,
+        "end": 74
+      },
+      {
+        "role": "MODALITY",
+        "text": "vãi",
+        "start": 75,
+        "end": 78
+      },
+      {
+        "role": "ASPECT",
+        "text": "trang phục",
+        "start": 81,
+        "end": 91,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 97,
+        "end": 100
+      }
+    ]
+  },
+  {
+    "text": "Phim ghê nha, đang xem, nhiều khúc hù muốn rớt tim ra ngoài luôn Á, có mấy phân cảnh khá kịch tính lúc mẹ bị con quỷ nhập r đi kiếm bé Yee để giết Á má ơi coi hồi hộp mà đúng sợ luônnn Á. Hong có ảnh nên lấy ảnh khác nhe mn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "ghê",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "rớt tim ra ngoài",
+        "start": 43,
+        "end": 59
+      },
+      {
+        "role": "ASPECT",
+        "text": "phân cảnh",
+        "start": 75,
+        "end": 84,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "kịch tính",
+        "start": 89,
+        "end": 98
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 85,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "Film hay, nhiều phân đoạn hài vl luôn=]] diễn viên rất đẹp luôn. Nhiều cảnh quay lấy cảm hứng từ mấy film hollywood, độ kinh dị hơn p1 nhé. Kết vậy là trọn vẹn cho cả 2p rồi ạ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Film",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 26,
+        "end": 29
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên",
+        "start": 41,
+        "end": 50,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 55,
+        "end": 58
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 51,
+        "end": 54
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh quay",
+        "start": 71,
+        "end": 80,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh dị",
+        "start": 120,
+        "end": 127
+      },
+      {
+        "role": "OPINION",
+        "text": "trọn vẹn",
+        "start": 151,
+        "end": 159
+      }
+    ]
+  },
+  {
+    "text": "Phim hay vui nhộn bé mình xem từ đầu đến cuối luôn nha, có ý nghĩa trong mùa hè này, taoh hình cũng dễ thương thích nhất mấy bài hát trong film á bé mê luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay vui nhộn",
+        "start": 5,
+        "end": 17
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 21,
+        "end": 25
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 100,
+        "end": 109
+      },
+      {
+        "role": "ASPECT",
+        "text": "bài hát",
+        "start": 125,
+        "end": 132,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "mê",
+        "start": 149,
+        "end": 151
+      }
+    ]
+  },
+  {
+    "text": "Hình ảnh đẹp , nhạc hay, phim nước mình nên cũng phải ủng hộ ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Hình ảnh",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhạc",
+        "start": 15,
+        "end": 19,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 20,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "Xứng đáng cho các bạn nhỏ tiểu học xem để biết giữ gìn vệ sinh môi trường, dũng cảm và đoàn kết",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Xứng đáng",
+        "start": 0,
+        "end": 9
+      }
+    ]
+  },
+  {
+    "text": "hấp dẫn, khá lôi cuốn, nhìu bản nhạc gây mỉm cười",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn,",
+        "start": 0,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "lôi cuốn,",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "role": "ASPECT",
+        "text": "bản nhạc",
+        "start": 28,
+        "end": 36,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "mỉm cười",
+        "start": 41,
+        "end": 49
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 9,
+        "end": 12
+      }
+    ]
+  },
+  {
+    "text": "Được lấy cảm hứng từ tác phẩm văn học Dế mèn phiêu lưu ký của nhà văn Tô Hoài, phim kể về cuộc phiêu lưu của hai anh em Dế mèn và Dế trũi ở xóm Lầy lội theo một cách mới mẻ và hiện đại, xuyên suốt bộ phim là những ca khúc bắt tai, đồ họa xây dựng đẹp mắt.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "mới mẻ",
+        "start": 166,
+        "end": 172
+      },
+      {
+        "role": "OPINION",
+        "text": "hiện đại,",
+        "start": 176,
+        "end": 185
+      },
+      {
+        "role": "ASPECT",
+        "text": "ca khúc",
+        "start": 214,
+        "end": 221,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "đồ họa",
+        "start": 231,
+        "end": 237,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "bắt tai,",
+        "start": 222,
+        "end": 230
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp mắt.",
+        "start": 247,
+        "end": 255
+      }
+    ]
+  }
+]

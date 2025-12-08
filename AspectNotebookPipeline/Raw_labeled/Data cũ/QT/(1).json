@@ -1,0 +1,2041 @@
+[
+  {
+    "text": "Phim hay, bối cảnh đẹp, đậm bản sắc dân gian, phù hợp với mọi lứa tuổi, bộ phim hoạt hình đáng xem trong mùa hè này cho cả gia đình,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bối cảnh",
+        "start": 10,
+        "end": 18,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 19,
+        "end": 23
+      }
+    ]
+  },
+  {
+    "text": "Phim cuốn từ đầu tới cuối, hình ảnh đẹp, nhất là Hồ ly. Rất nhiều yếu tố văn hóa dân gian được lồng ghép. 10đ cho tâm huyết của NSX, được gặp gỡ đoàn làm phim nữa, tuyệt vời ,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 27,
+        "end": 35,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 164,
+        "end": 173
+      }
+    ]
+  },
+  {
+    "text": "Phim đáng xem, nội dung phù hợp với gia đình và trẻ em. Đồ hoạ tốt. Mong chờ các sản phẩm từ hoạt hình Việt chất lượng như thế này hơn nữa. Thích nhất Bí mập ^^,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 15,
+        "end": 23,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Đồ hoạ",
+        "start": 56,
+        "end": 62,
+        "emotion": "joy"
+      },
+      {
+        "role": "ASPECT",
+        "text": "sản phẩm",
+        "start": 81,
+        "end": 89,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Bí mập",
+        "start": 151,
+        "end": 157,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem,",
+        "start": 5,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt.",
+        "start": 63,
+        "end": 67
+      },
+      {
+        "role": "OPINION",
+        "text": "chất lượng",
+        "start": 108,
+        "end": 118
+      },
+      {
+        "role": "OPINION",
+        "text": "Thích",
+        "start": 140,
+        "end": 145
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 24,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "Mong chờ",
+        "start": 68,
+        "end": 76
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhất",
+        "start": 146,
+        "end": 150
+      }
+    ]
+  },
+  {
+    "text": "Phim hay nha mn, nội dung lồng ghép nhiều yếu tố về văn hoá Việt Nam. Xây dựng nhân vật gần gũi và hài hước, các bạn nhỏ đi xem sẽ thích.,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 17,
+        "end": 25,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 79,
+        "end": 87,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "lồng ghép",
+        "start": 26,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "gần gũi",
+        "start": 88,
+        "end": 95
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 99,
+        "end": 108
+      }
+    ]
+  },
+  {
+    "text": "Êy thật sự tui k quá mong chờ, nhưng mà phim của Việt Nam rất ok, hài hước, có ý nghĩa nha, đáng tiền hehe,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 40,
+        "end": 44,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ok,",
+        "start": 62,
+        "end": 65
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 66,
+        "end": 75
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 79,
+        "end": 86
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng tiền",
+        "start": 92,
+        "end": 101
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 58,
+        "end": 61
+      }
+    ]
+  },
+  {
+    "text": "Phim hay lắm á cho bạn nhà mình 11 tuổi đi xem mà bạn ý vui cười và rất thích. Bình thường bạn í hay xem doraemon mà hnay đổi món sang phim này, lúc đầu không chịu đâu mà lúc vào rạp xem xong rồi thì khen tấm tắc. Mình người lớn đi xem còn thấy hay và hài. Mình dễ tính nên thấy phim như vậy là quá tuyệt vời. Lần đầu bình luận nhận xét cho 1 bộ phim vì ủng hộ phim Việt Nam mình, thế là quá xuất sắc rùi. Nên đi xem mọi người ơik,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "vui",
+        "start": 56,
+        "end": 59
+      },
+      {
+        "role": "OPINION",
+        "text": "cười",
+        "start": 60,
+        "end": 64
+      },
+      {
+        "role": "OPINION",
+        "text": "thích.",
+        "start": 72,
+        "end": 78
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 68,
+        "end": 71
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 214,
+        "end": 218
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 245,
+        "end": 248
+      },
+      {
+        "role": "OPINION",
+        "text": "hài.",
+        "start": 252,
+        "end": 256
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ tính",
+        "start": 262,
+        "end": 269
+      },
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 257,
+        "end": 261
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 279,
+        "end": 283,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời.",
+        "start": 299,
+        "end": 309
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 295,
+        "end": 298
+      },
+      {
+        "role": "OPINION",
+        "text": "xuất sắc",
+        "start": 392,
+        "end": 400
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 388,
+        "end": 391
+      }
+    ]
+  },
+  {
+    "text": "Phim hay ổn lăm nha mẫy bà, cũng vui nữa xem phim với tâm thế đừng đặt quá nhiều kì vọng là được thôi chứ đừng đánh giá cao quá nha. Vui vẻ mà đi xem thôi là được rồi nè nên đi xem nha,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 9,
+        "end": 11
+      },
+      {
+        "role": "MODALITY",
+        "text": "lăm",
+        "start": 12,
+        "end": 15
+      },
+      {
+        "role": "OPINION",
+        "text": "vui",
+        "start": 33,
+        "end": 36
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 28,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Phim vui, hình ảnh đẹp. Khắc hoạ đc cảnh làng quê thân thuộc, đặc biệt mấy cảnh ở Ninh Bình thì quá đỉnh. Nội dung nhẹ nhàng, hài hước, dễ xem, đậm chất dân gian. Nói chung đi xem đi mí mom, không phí 90p đâu, tôy thật! Hẹ hẹ,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp.",
+        "start": 19,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh.",
+        "start": 100,
+        "end": 105
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 10,
+        "end": 18,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh",
+        "start": 75,
+        "end": 79,
+        "emotion": "surprise"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 96,
+        "end": 99
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 106,
+        "end": 114,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhẹ nhàng,",
+        "start": 115,
+        "end": 125
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 126,
+        "end": 135
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ xem,",
+        "start": 136,
+        "end": 143
+      },
+      {
+        "role": "OPINION",
+        "text": "chất dân gian.",
+        "start": 148,
+        "end": 162
+      }
+    ]
+  },
+  {
+    "text": "\"\"Trạng Quỳnh Nhi: Truyền thuyết Kim Ngưu\"\" là một làn gió mới mẻ và đầy sáng tạo cho dòng phim cổ tích – hài hước dành cho gia đình Việt. Bộ phim không chỉ mang đậm màu sắc dân gian với những tích truyện gần gũi, mà còn khéo léo lồng ghép thông điệp hiện đại về lòng dũng cảm, trí tuệ và tình yêu thương\",,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "mới mẻ",
+        "start": 59,
+        "end": 65
+      },
+      {
+        "role": "OPINION",
+        "text": "sáng tạo",
+        "start": 73,
+        "end": 81
+      },
+      {
+        "role": "MODALITY",
+        "text": "đầy",
+        "start": 69,
+        "end": 72
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim cổ tích",
+        "start": 91,
+        "end": 103,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước",
+        "start": 106,
+        "end": 114
+      },
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 139,
+        "end": 146,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "gần gũi, khéo léo",
+        "start": 205,
+        "end": 229
+      }
+    ]
+  },
+  {
+    "text": "Mình thực sự ấn tượng với chất lượng hình ảnh, màu sắc tươi sáng và phong cách nhân vật vô cùng dễ thương, gần gũi với thiếu nhi Việt Nam. Cốt truyện vừa hài hước, vừa khéo léo lồng ghép yếu tố văn hóa dân gian, giúp trẻ em hiểu hơn về các nhân vật lịch sử theo cách hiện đại sinh động. Mong rằng sẽ có thêm nhiều sản phẩm như Trạng Quỳnh Nhí để hoạt hình Việt ngày càng khẳng định vị thế!,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "MODALITY",
+        "text": "thực sự",
+        "start": 5,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 13,
+        "end": 21
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh,",
+        "start": 37,
+        "end": 46,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu sắc",
+        "start": 47,
+        "end": 54,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tươi sáng",
+        "start": 55,
+        "end": 64
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 79,
+        "end": 87,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương,",
+        "start": 96,
+        "end": 106
+      },
+      {
+        "role": "MODALITY",
+        "text": "vô cùng",
+        "start": 88,
+        "end": 95
+      },
+      {
+        "role": "MODALITY",
+        "text": "gần gũi",
+        "start": 107,
+        "end": 114
+      },
+      {
+        "role": "ASPECT",
+        "text": "Cốt truyện",
+        "start": 139,
+        "end": 149,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "hài hước,",
+        "start": 154,
+        "end": 163
+      },
+      {
+        "role": "OPINION",
+        "text": "khéo léo",
+        "start": 168,
+        "end": 176
+      }
+    ]
+  },
+  {
+    "text": "Film quá hay và chất lượng, cả người lớn và trẻ em xem đều mê. Kịch bản logic, tạo hình các nhân vật đẹp, nội dung nhiều đoạn hài cười chảy nước mắt. Các gia đình nên đi xem.,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Film",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "chất lượng,",
+        "start": 16,
+        "end": 27
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "mê.",
+        "start": 59,
+        "end": 62
+      },
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 63,
+        "end": 71,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "logic,",
+        "start": 72,
+        "end": 78
+      },
+      {
+        "role": "ASPECT",
+        "text": "tạo hình",
+        "start": 79,
+        "end": 87,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 101,
+        "end": 105
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 126,
+        "end": 129
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 106,
+        "end": 114,
+        "emotion": "joy"
+      }
+    ]
+  },
+  {
+    "text": "Phim ra đúng dịp khối nhi đồng nghỉ hè  phim hay, ý nghĩa, cho trẻ con đi xem đứa nào cũng thích cười suốt 10 điểm nhé ,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 39,
+        "end": 43,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 49,
+        "end": 57
+      },
+      {
+        "role": "OPINION",
+        "text": "10 điểm",
+        "start": 106,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "text": "Phim hay lắm nha, nhiều cung bậc cảm xúc, nói chung là đáng để mọi người đi xem. Nội dung phù hợp với mọi lứa tuổi. Mình đặt 9 vé cho cả gia đình đi xem luôn.,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nội dung",
+        "start": 81,
+        "end": 89,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 90,
+        "end": 97
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim đáng xem cho tháng 6 này. Bố mẹ nên đưa các bạn nhỏ đi để có một mùa hè thật thú vị nhé. Chắc chắn sẽ không làm các bạn thất vọng đâu,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 8,
+        "end": 16
+      },
+      {
+        "role": "OPINION",
+        "text": "không thất vọng",
+        "start": 110,
+        "end": 137
+      }
+    ]
+  },
+  {
+    "text": "Phong cảnh và văn hoá Việt Nam được truyền tải quá đỉnhhhhh ạ, Tràng An Ninh Bình quê mình được khắc hoạ rất chân thực lun, nể đoàn làm phim làm được kỹ xảo xịn v, thông điệp cũng ý nghĩa,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phong cảnh",
+        "start": 0,
+        "end": 10,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "văn hoá",
+        "start": 14,
+        "end": 21,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnhhhhh",
+        "start": 51,
+        "end": 59
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 47,
+        "end": 50
+      },
+      {
+        "role": "ASPECT",
+        "text": "kỹ xảo",
+        "start": 150,
+        "end": 156,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "xịn",
+        "start": 157,
+        "end": 160
+      },
+      {
+        "role": "ASPECT",
+        "text": "thông điệp",
+        "start": 164,
+        "end": 174,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,,,,,,,,,,",
+        "start": 180,
+        "end": 197
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 175,
+        "end": 179
+      }
+    ]
+  },
+  {
+    "text": "Đã có cơ hội xem film qua sự kiện premiere, chắc chắn rằng ai ko xem sẽ rất tiếc cho 1 bộ phim hoạt hình VN hay như vậy: kịch bản lôi cuốn, hấp dẫn, nhiều tình tiết bất ngờ thú vị, kỹ xảo tốt, càng về sau càng mượt.,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "kịch bản",
+        "start": 121,
+        "end": 129,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "lôi cuốn,",
+        "start": 130,
+        "end": 139
+      },
+      {
+        "role": "OPINION",
+        "text": "hấp dẫn,",
+        "start": 140,
+        "end": 148
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 155,
+        "end": 164,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "bất ngờ",
+        "start": 165,
+        "end": 172
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị,",
+        "start": 173,
+        "end": 180
+      },
+      {
+        "role": "ASPECT",
+        "text": "kỹ xảo",
+        "start": 181,
+        "end": 187,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt,",
+        "start": 188,
+        "end": 192
+      }
+    ]
+  },
+  {
+    "text": "Đi xem phim với một tâm trạng chưa được tốt, cứ nghĩ sẽ mất một buổi xem phim trọn vẹn, nhưng vào phim, năng lượng BTBT mang lại giúp mình quên đi câu chuyện của bản thân, miếng hài tuy hơi ồn nhưng cũng rất vui và thư giãn, về sau những đoạn thoại giữa các nhân vật làm mình ko thể quên được, phần là vì mình thấy mình trong đó, phần thì nó thật sự rất  ĐÚNG, rất THẬT.Rất mong mn ủng hộ và cảm nhận bộ phim một cách tích cực và trọn vẹn,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "miếng hài",
+        "start": 172,
+        "end": 181,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "vui",
+        "start": 208,
+        "end": 211
+      },
+      {
+        "role": "OPINION",
+        "text": "thư giãn,",
+        "start": 215,
+        "end": 224
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 204,
+        "end": 207
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn thoại",
+        "start": 238,
+        "end": 248,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko thể quên",
+        "start": 276,
+        "end": 287
+      },
+      {
+        "role": "OPINION",
+        "text": "ĐÚNG,",
+        "start": 354,
+        "end": 359
+      }
+    ]
+  },
+  {
+    "text": "phim này có một nét riêng biệt hơn về hai bộ phim trước nó nghiêng về tình yêu đôi lứa của tuổi trẻ vẫn nêu cao những hi sinh của ng phụ nữ trong một mối quan hệ vẫn có thể hiện tình thân nhưng tâm lý phim mình thấy khá phù hợp với độ tuổi của mình những tình huống vô cùng thực tế làm mình cảm nhận được những cảm xúc chân thật bộ phim xen lẫn những mảng hài mang đậm chất Trấn Thành cười dữ lắm luôn không quá xúc động nhưng đưm lại sự bồi hồi xao xuyến về câu chuyện tình yêu của trong phim lẫn cách yêu ở ngoài đời . Hay lắm đáng xem !,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "nét riêng biệt",
+        "start": 16,
+        "end": 30
+      },
+      {
+        "role": "OPINION",
+        "text": "cười",
+        "start": 385,
+        "end": 389
+      },
+      {
+        "role": "MODALITY",
+        "text": "dữ lắm",
+        "start": 390,
+        "end": 396
+      },
+      {
+        "role": "OPINION",
+        "text": "không quá xúc động",
+        "start": 402,
+        "end": 420
+      },
+      {
+        "role": "OPINION",
+        "text": "bồi hồi",
+        "start": 438,
+        "end": 445
+      },
+      {
+        "role": "OPINION",
+        "text": "xao xuyến",
+        "start": 446,
+        "end": 455
+      },
+      {
+        "role": "ASPECT",
+        "text": "câu chuyện",
+        "start": 459,
+        "end": 469,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Nghe mọi người nói phim không hay, nhưng sau khi đi xem thấy cũng hay. Diễn viên diễn đúng tâm lí nhân vật, cốt truyện cũng hợp lí, hay nha.,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 61,
+        "end": 65
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 66,
+        "end": 70
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 19,
+        "end": 23,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "không hay,",
+        "start": 24,
+        "end": 34
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 71,
+        "end": 80,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "diễn đúng",
+        "start": 81,
+        "end": 90
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 132,
+        "end": 135
+      },
+      {
+        "role": "ASPECT",
+        "text": "cốt truyện",
+        "start": 108,
+        "end": 118,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 119,
+        "end": 123
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp lí,",
+        "start": 124,
+        "end": 131
+      }
+    ]
+  },
+  {
+    "text": "Noi chung phim cung hay cung ý nghĩa nh so với mây bộ truoc của Trần thanh như nha ba nữ mai bố gia cua lại c bầu. Thi phim nay k qa dc nha. Theo cam nghi của minh z thui. Nh nhiều câu nói trong phim của a xin lam minh thích ne.,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 10,
+        "end": 14,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 20,
+        "end": 23
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa",
+        "start": 29,
+        "end": 36
+      },
+      {
+        "role": "MODALITY",
+        "text": "cung",
+        "start": 15,
+        "end": 19
+      },
+      {
+        "role": "MODALITY",
+        "text": "cung",
+        "start": 24,
+        "end": 28
+      },
+      {
+        "role": "OPINION",
+        "text": "k qa dc",
+        "start": 128,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "text": "Nghe nhiều ng chê thấy cũng tò mò xem thử. Thấy cũng ổn, k đến nỗi như mng nói, vài khúc hài hơi lố xíu thôi. Nchung là xem được, giải trí cũng okkkkk,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 48,
+        "end": 52
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn,",
+        "start": 53,
+        "end": 56
+      },
+      {
+        "role": "OPINION",
+        "text": "k đến nỗi",
+        "start": 57,
+        "end": 66
+      },
+      {
+        "role": "OPINION",
+        "text": "hài lố",
+        "start": 89,
+        "end": 99
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 93,
+        "end": 96
+      },
+      {
+        "role": "OPINION",
+        "text": "okkkkk,,,,,,,,,,",
+        "start": 144,
+        "end": 160
+      }
+    ]
+  },
+  {
+    "text": "Bộ Tứ Báo Thủ là một bộ phim rất hay về mặt giải trí mang lại rất nhiều niềm vui và trong câu chuyện của phim đâu đó cũng có rất nhiều bài học về cuộc sống để chúng ta chiêm nghiệm với chỉnh bản thân mình. Cảm ơn anh Trấn Thành và ekip Bộ Tứ Báo Thủ,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 21,
+        "end": 28,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 33,
+        "end": 36
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 29,
+        "end": 32
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều bài học",
+        "start": 129,
+        "end": 142
+      }
+    ]
+  },
+  {
+    "text": "đọc rv thấy mng chê dữ lun nma bản thân mình lại thấy phim hay k quá xuất sắc như những phim trước nhưng k đến nỗi tệ như mng nói mng vẫn nên đi coi để bản thân tự trải nghiệm nha,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 40,
+        "end": 44
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 54,
+        "end": 58,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 59,
+        "end": 62
+      },
+      {
+        "role": "OPINION",
+        "text": "k xuất sắc",
+        "start": 63,
+        "end": 77
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 65,
+        "end": 68
+      },
+      {
+        "role": "OPINION",
+        "text": "k tệ",
+        "start": 105,
+        "end": 117
+      },
+      {
+        "role": "MODALITY",
+        "text": "đến nỗi",
+        "start": 107,
+        "end": 114
+      }
+    ]
+  },
+  {
+    "text": "thấy mn chê quá trời nhma xem thì vẫn ổn chỉ có cái hài hơi nhiều quá nó bị nhàm. Đối với mình chỉ có đoạn hai bạn nữ cãi nhau là có chút cảm động còn lại thì bth,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 38,
+        "end": 40
+      },
+      {
+        "role": "OPINION",
+        "text": "nhàm.",
+        "start": 76,
+        "end": 81
+      },
+      {
+        "role": "MODALITY",
+        "text": "vẫn",
+        "start": 34,
+        "end": 37
+      },
+      {
+        "role": "OPINION",
+        "text": "hài nhiều",
+        "start": 52,
+        "end": 65
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 56,
+        "end": 59
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn cãi nhau",
+        "start": 102,
+        "end": 126,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 138,
+        "end": 146
+      },
+      {
+        "role": "MODALITY",
+        "text": "chút",
+        "start": 133,
+        "end": 137
+      }
+    ]
+  },
+  {
+    "text": "Phim quá hay nói về cuộc sống hôn nhau chắc trở .Tuyệt vời lắm mn ko xem là phí lắm đó nha cảm động thật sự!,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": ".Tuyệt vời",
+        "start": 48,
+        "end": 58
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 91,
+        "end": 99
+      },
+      {
+        "role": "MODALITY",
+        "text": "thật sự!,,,,,,,,,,,,,",
+        "start": 100,
+        "end": 121
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 59,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "text": "Phim trấn thành làm năm nay hk bằg năm ngoái nhưng nói chug kịch bản phim cug hay tạm ổn….diễn viên  thì ấn tượng với Kỳ Duyên và Quốc Anh…………………………..,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hk bằg năm ngoái",
+        "start": 28,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 78,
+        "end": 81
+      },
+      {
+        "role": "MODALITY",
+        "text": "cug",
+        "start": 74,
+        "end": 77
+      },
+      {
+        "role": "ASPECT",
+        "text": "kịch bản phim",
+        "start": 60,
+        "end": 73,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 104,
+        "end": 112
+      }
+    ]
+  },
+  {
+    "text": "tr oi xem phim từ đợt tết rồi mà giờ mới nhớ đến phần đánh giá =)))) phim hay nhé mọi người, thề 0 sít đing. Đừng nghe rì viu trên mạng mà tự trải nghiệm đi các mày,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 69,
+        "end": 73,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 74,
+        "end": 77
+      }
+    ]
+  },
+  {
+    "text": "Mình thấy mọi người chê phim không đáng, mà mình đi coi thấy phim này ok để xem mùa tết cùng với gd hay bạn bè, hài có mà cảm động có. Nói chung là cũng okela,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 61,
+        "end": 65,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 70,
+        "end": 72
+      },
+      {
+        "role": "OPINION",
+        "text": "hài",
+        "start": 112,
+        "end": 115
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 122,
+        "end": 130
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 148,
+        "end": 152
+      },
+      {
+        "role": "OPINION",
+        "text": "okela,,,,,,,,,,,",
+        "start": 153,
+        "end": 169
+      }
+    ]
+  },
+  {
+    "text": "Phim hay chất lượng , đáng xem , tuyệt vời ,siêu phẩm,Phim hay chất lượng , đáng xem , tuyệt vời ,siêu phẩm.Phim hay chất lượng , đáng xem , tuyệt vời ,siêu phẩm,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "chất lượng",
+        "start": 9,
+        "end": 19
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 22,
+        "end": 30
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời",
+        "start": 33,
+        "end": 42
+      },
+      {
+        "role": "OPINION",
+        "text": ",siêu phẩm,,,",
+        "start": 151,
+        "end": 164
+      }
+    ]
+  },
+  {
+    "text": "Phim hay là do cảm nhận và cảm xúc của mỗi người xem. Riêng mình thấy rất hợp với phim này 10₫.Mọi người hay xem và cảm nhận nhé, đừng bỏ lỡ khi nghe ngkh đánh giá nha.,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 60,
+        "end": 64
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 70,
+        "end": 73
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp",
+        "start": 74,
+        "end": 77
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 82,
+        "end": 86,
+        "emotion": "optimism"
+      }
+    ]
+  },
+  {
+    "text": "Đối với tôi đây là một bộ phim hay, phù hợp với tôi. Nhạc phim hay và được lồng vào 1 cách hợp lý. Mạch cảm xúc không bị quá ào ạt. Diễn viên cùng lời thoại mộc mạc, gần gũi.,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "tôi",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 23,
+        "end": 30,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 31,
+        "end": 35
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 36,
+        "end": 43
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 63,
+        "end": 66
+      },
+      {
+        "role": "OPINION",
+        "text": "hợp lý.",
+        "start": 91,
+        "end": 98
+      },
+      {
+        "role": "ASPECT",
+        "text": "Nhạc phim",
+        "start": 53,
+        "end": 62,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Mạch cảm xúc",
+        "start": 99,
+        "end": 111,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "không ào ạt.",
+        "start": 112,
+        "end": 131
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 121,
+        "end": 124
+      },
+      {
+        "role": "ASPECT",
+        "text": "Diễn viên",
+        "start": 132,
+        "end": 141,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "lời thoại",
+        "start": 147,
+        "end": 156,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "mộc mạc,",
+        "start": 157,
+        "end": 165
+      },
+      {
+        "role": "OPINION",
+        "text": "gần gũi.,,,,,,,,,,,",
+        "start": 166,
+        "end": 185
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim xem ổn không đến mức quá hay nhưng ổn để giải trí cuối tuần với người thân. Phim này thì thấy Quốc Anh làm khá tốt vai trò của mình. Còn 2 nữ diễn viên thì chưa ổn lắm vẫn hơi đơ và sượng,,,,,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "xem ổn",
+        "start": 8,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "không hay",
+        "start": 15,
+        "end": 36
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 29,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "Quốc Anh",
+        "start": 102,
+        "end": 110,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt",
+        "start": 119,
+        "end": 122
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 115,
+        "end": 118
+      },
+      {
+        "role": "ASPECT",
+        "text": "2 nữ diễn viên",
+        "start": 145,
+        "end": 159,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa ổn",
+        "start": 164,
+        "end": 171
+      },
+      {
+        "role": "OPINION",
+        "text": "đơ sượng,,,,,,,,,,,,,",
+        "start": 184,
+        "end": 208
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 180,
+        "end": 183
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 172,
+        "end": 175
+      }
+    ]
+  },
+  {
+    "text": "Phim tuyệt vời, điện ảnh Hong Kong vẫn là lựa chọn của tôi, nội dung phim hay, tình cảm và sâu sắt, diễn viên thần tượng gạo cội .  ,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "tuyệt vời,",
+        "start": 5,
+        "end": 15
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 60,
+        "end": 68,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 74,
+        "end": 78
+      },
+      {
+        "role": "OPINION",
+        "text": "tình cảm",
+        "start": 79,
+        "end": 87
+      },
+      {
+        "role": "OPINION",
+        "text": "sâu sắt,",
+        "start": 91,
+        "end": 99
+      }
+    ]
+  },
+  {
+    "text": "Phim có bối cảnh ấn tượng, góc quay đẹp, các cảnh hành động chân thật. Gặp lại các diễn viên côe thiên lạc, quách phú thành,... rất mãn nhãn. Các diễn viên trẻ cũng rất ấn tượng đặc biệt là tín nhất. Phim khá cảm động là 1 bộ phim đáng xem 9/10,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bối cảnh",
+        "start": 8,
+        "end": 16,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng,",
+        "start": 17,
+        "end": 26
+      },
+      {
+        "role": "ASPECT",
+        "text": "góc quay",
+        "start": 27,
+        "end": 35,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 36,
+        "end": 40
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh hành động",
+        "start": 45,
+        "end": 59,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "chân thật.",
+        "start": 60,
+        "end": 70
+      },
+      {
+        "role": "OPINION",
+        "text": "mãn nhãn.",
+        "start": 132,
+        "end": 141
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 128,
+        "end": 131
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn viên trẻ",
+        "start": 146,
+        "end": 159,
+        "emotion": "surprise"
+      },
+      {
+        "role": "OPINION",
+        "text": "ấn tượng",
+        "start": 169,
+        "end": 177
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng rất",
+        "start": 160,
+        "end": 168
+      },
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 200,
+        "end": 204,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 205,
+        "end": 208
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 209,
+        "end": 217
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 231,
+        "end": 239
+      },
+      {
+        "role": "OPINION",
+        "text": "9/10,,,,,,,,,",
+        "start": 240,
+        "end": 253
+      }
+    ]
+  },
+  {
+    "text": "Fim rất hay đáng xem lắm nha, biết là fim hành động kịch tính mà khúc giữa t khóc như mưa zậy, đúng là fim HK lúc nào cũng đề cao tính nhân văn tình xưa nghĩa cũ coi trọng lời hứa, xem mà nhớ một thời ngồi hóng tới giờ fim của TVB. Sau khi coi về xong t chính thức fan của anh Tín Nhất nha 9 ảnh dẹp mún rụng rời. Điện ảnh HK qua bao nhiêu năm vẫn là một điều rất đặc biệt trong lòng tuiii, không thể lẫn vào đâu được,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Fim",
+        "start": 0,
+        "end": 3,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem",
+        "start": 12,
+        "end": 20
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 4,
+        "end": 7
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 21,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "khóc như mưa",
+        "start": 77,
+        "end": 89
+      },
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 75,
+        "end": 76
+      },
+      {
+        "role": "ASPECT",
+        "text": "fim HK",
+        "start": 103,
+        "end": 109,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đề cao tính nhân văn",
+        "start": 123,
+        "end": 143
+      },
+      {
+        "role": "HOLDER",
+        "text": "t",
+        "start": 252,
+        "end": 253
+      },
+      {
+        "role": "OPINION",
+        "text": "chính thức fan",
+        "start": 254,
+        "end": 268
+      },
+      {
+        "role": "ASPECT",
+        "text": "anh Tín Nhất",
+        "start": 273,
+        "end": 285,
+        "emotion": "joy"
+      },
+      {
+        "role": "OPINION",
+        "text": "dẹp rụng rời.",
+        "start": 296,
+        "end": 313
+      },
+      {
+        "role": "OPINION",
+        "text": "điều đặc biệt",
+        "start": 355,
+        "end": 372
+      },
+      {
+        "role": "ASPECT",
+        "text": "Điện ảnh HK",
+        "start": 314,
+        "end": 325,
+        "emotion": "optimism"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 360,
+        "end": 363
+      }
+    ]
+  },
+  {
+    "text": "Ai thích coi mấy phim võ như này thì hợp vì trong đây cảnh đ.ánh đ.ấm đã mắt, nội dung phim cũng dễ hiểu, thể hiện rõ được tâm lý nhân vật, mấy khúc cuối có một tí yếu tố không thực tế lắm nhưng cũng mãn nhãn ^^ dv đẹp, phối đồ cũng đẹp luon,,,,,,,,,",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cảnh đ.ánh đ.ấm",
+        "start": 54,
+        "end": 69,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "đã mắt,",
+        "start": 70,
+        "end": 77
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ hiểu,",
+        "start": 97,
+        "end": 105
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 92,
+        "end": 96
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung phim",
+        "start": 78,
+        "end": 91,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "không thực tế",
+        "start": 171,
+        "end": 184
+      },
+      {
+        "role": "MODALITY",
+        "text": "lắm",
+        "start": 185,
+        "end": 188
+      },
+      {
+        "role": "ASPECT",
+        "text": "yếu tố",
+        "start": 164,
+        "end": 170,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "mãn nhãn",
+        "start": 200,
+        "end": 208
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 195,
+        "end": 199
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp,",
+        "start": 215,
+        "end": 219
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 233,
+        "end": 236
+      },
+      {
+        "role": "MODALITY",
+        "text": "cũng",
+        "start": 228,
+        "end": 232
+      },
+      {
+        "role": "ASPECT",
+        "text": "dv",
+        "start": 212,
+        "end": 214,
+        "emotion": "optimism"
+      },
+      {
+        "role": "ASPECT",
+        "text": "phối đồ",
+        "start": 220,
+        "end": 227,
+        "emotion": "optimism"
+      }
+    ]
+  }
+]

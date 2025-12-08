@@ -1,0 +1,3340 @@
+[
+  {
+    "text": "phim ổn từ đầu đến cúi chỉ có giọng hoàng hậu với vua thì rất ấy k hợp phim lạc quẻ vô cùng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "role": "ASPECT",
+        "text": "giọng hoàng hậu với vua",
+        "start": 30,
+        "end": 53,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 58,
+        "end": 61
+      },
+      {
+        "role": "OPINION",
+        "text": "ấy",
+        "start": 62,
+        "end": 64
+      },
+      {
+        "role": "OPINION",
+        "text": "k hợp",
+        "start": 65,
+        "end": 70
+      },
+      {
+        "role": "OPINION",
+        "text": "lạc quẻ",
+        "start": 76,
+        "end": 83
+      },
+      {
+        "role": "MODALITY",
+        "text": "vô cùng",
+        "start": 84,
+        "end": 91
+      }
+    ]
+  },
+  {
+    "text": "Rất là hay, có plot twist các kiểu, Shizuka ở movie này siêu xịn nha, boss movie này mạnh nhất trong những movie Doraemon gần đây luôn nha, coi mà hồi hộp theo =))))",
+    "labels": [
+      {
+        "role": "MODALITY",
+        "text": "Rất",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "là hay,",
+        "start": 4,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "plot twist",
+        "start": 15,
+        "end": 25
+      },
+      {
+        "role": "ASPECT",
+        "text": "Shizuka ở movie này",
+        "start": 36,
+        "end": 55,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 56,
+        "end": 60
+      },
+      {
+        "role": "OPINION",
+        "text": "xịn",
+        "start": 61,
+        "end": 64
+      },
+      {
+        "role": "ASPECT",
+        "text": "boss movie này",
+        "start": 70,
+        "end": 84,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "mạnh",
+        "start": 85,
+        "end": 89
+      },
+      {
+        "role": "OPINION",
+        "text": "hồi hộp",
+        "start": 147,
+        "end": 154
+      }
+    ]
+  },
+  {
+    "text": "phim hay nhưng mà lồng tiếng hơi ấy, tr ơi phụ đề cx đc mà, lồng tiếng dở tệ, lần đầu tiên xem bộ phim mà thấy chán thế này, nó kiểu kì kì sao á tr, nói chung cx đáng suy ngẫm có nên xem kh đó, lồng tiếng dở làm bộ phim mất hay",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 18,
+        "end": 28,
+        "emotion": "sadness",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "hơi ấy,",
+        "start": 29,
+        "end": 36
+      },
+      {
+        "role": "ASPECT",
+        "text": "phụ đề",
+        "start": 43,
+        "end": 49,
+        "emotion": "optimism",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "cx đc mà,",
+        "start": 50,
+        "end": 59
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 60,
+        "end": 70,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "dở tệ,",
+        "start": 71,
+        "end": 77
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 95,
+        "end": 102,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chán thế này,",
+        "start": 111,
+        "end": 124
+      },
+      {
+        "role": "OPINION",
+        "text": "kiểu kì kì",
+        "start": 128,
+        "end": 138
+      },
+      {
+        "role": "ASPECT",
+        "text": "lồng tiếng",
+        "start": 194,
+        "end": 204,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "dở",
+        "start": 205,
+        "end": 207
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 212,
+        "end": 219,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "mất hay",
+        "start": 220,
+        "end": 227
+      }
+    ]
+  },
+  {
+    "text": "Phim hay bổ ích cho trẻ em mà khúc cuối hơi lãng, nhưng vẫn ok",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "bổ ích",
+        "start": 9,
+        "end": 15
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc cuối",
+        "start": 30,
+        "end": 39,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "hơi lãng,",
+        "start": 40,
+        "end": 49
+      },
+      {
+        "role": "OPINION",
+        "text": "nhưng vẫn ok",
+        "start": 50,
+        "end": 62
+      }
+    ]
+  },
+  {
+    "text": "Trời ơii phim siêu hay luôn ạ đáng để xem 🫶 Vẫn muốn xem lại lần 2",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 9,
+        "end": 13,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "siêu",
+        "start": 14,
+        "end": 18
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 19,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng để xem",
+        "start": 30,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "Phim hay cực kỳ, phản diện rất xứng danh phản diện👍",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực kỳ,",
+        "start": 9,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "phản diện",
+        "start": 17,
+        "end": 26,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 27,
+        "end": 30
+      },
+      {
+        "role": "OPINION",
+        "text": "xứng danh",
+        "start": 31,
+        "end": 40
+      }
+    ]
+  },
+  {
+    "text": "Nếu không có đoạn lồng tiếng dở hơi là 10 điểm rùi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "đoạn lồng tiếng",
+        "start": 13,
+        "end": 28,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "dở hơi",
+        "start": 29,
+        "end": 35
+      }
+    ]
+  },
+  {
+    "text": "Phim hay, vì nói về chủ đề hội hoạ nên màu phim đẹp xuất sắc, nội dung cũng rất thú vị, bỏ qua đoạn thuyết minh giọng vua và hoàng hậu thì bộ phim rất đáng xem. P/s ly phim hình Doraemon mặc đồ pháp sư xinh xỉu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 5,
+        "end": 9
+      },
+      {
+        "role": "ASPECT",
+        "text": "màu phim",
+        "start": 39,
+        "end": 47,
+        "emotion": "surprise",
+        "aspectCategory": "vfx"
+      },
+      {
+        "role": "OPINION",
+        "text": "đẹp",
+        "start": 48,
+        "end": 51
+      },
+      {
+        "role": "MODALITY",
+        "text": "xuất sắc,",
+        "start": 52,
+        "end": 61
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 62,
+        "end": 70,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 76,
+        "end": 79
+      },
+      {
+        "role": "OPINION",
+        "text": "thú vị,",
+        "start": 80,
+        "end": 87
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn thuyết minh giọng vua và hoàng hậu",
+        "start": 95,
+        "end": 134,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "bỏ qua",
+        "start": 88,
+        "end": 94
+      },
+      {
+        "role": "ASPECT",
+        "text": "bộ phim",
+        "start": 139,
+        "end": 146,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 147,
+        "end": 150
+      },
+      {
+        "role": "OPINION",
+        "text": "đáng xem.",
+        "start": 151,
+        "end": 160
+      },
+      {
+        "role": "ASPECT",
+        "text": "Doraemon mặc đồ pháp sư",
+        "start": 178,
+        "end": 201,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "xinh",
+        "start": 202,
+        "end": 206
+      },
+      {
+        "role": "MODALITY",
+        "text": "xỉu",
+        "start": 207,
+        "end": 210
+      }
+    ]
+  },
+  {
+    "text": "Phim doraemon rất hayy, nhân vật dễ thương đồ hoạ màu sắc tươi sáng phù hợp với độ tuổi thiếu nhi, nội dung ý nghĩa, mình coi bản lồng tiếng vì tò mò nhưng cũng không đến nỗi nào",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim doraemon",
+        "start": 0,
+        "end": 13,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 14,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "hayy,",
+        "start": 18,
+        "end": 23
+      },
+      {
+        "role": "ASPECT",
+        "text": "nhân vật",
+        "start": 24,
+        "end": 32,
+        "emotion": "joy",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 33,
+        "end": 42
+      },
+      {
+        "role": "ASPECT",
+        "text": "đồ hoạ màu sắc",
+        "start": 43,
+        "end": 57,
+        "emotion": "joy",
+        "aspectCategory": "vfx"
+      },
+      {
+        "role": "OPINION",
+        "text": "tươi sáng",
+        "start": 58,
+        "end": 67
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 68,
+        "end": 75
+      },
+      {
+        "role": "ASPECT",
+        "text": "nội dung",
+        "start": 99,
+        "end": 107,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý nghĩa,",
+        "start": 108,
+        "end": 116
+      },
+      {
+        "role": "ASPECT",
+        "text": "bản lồng tiếng",
+        "start": 126,
+        "end": 140,
+        "emotion": "optimism",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "cũng không đến nỗi nào",
+        "start": 156,
+        "end": 178
+      }
+    ]
+  },
+  {
+    "text": "Phim dễ thương mắc cười, phù hợp cho mọi lứa tuổi ❤️",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "joy",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 5,
+        "end": 14
+      },
+      {
+        "role": "OPINION",
+        "text": "mắc cười,",
+        "start": 15,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "phù hợp",
+        "start": 25,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "Má t đoán quá đỉnh hay do phim dễ đoán nhỉ =))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 26,
+        "end": 30,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ đoán",
+        "start": 31,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "mình rất thích mấy bộ kiểu mafia thế này, hy vọng phê phim giới thiệu nhiều hơn những bộ phim có đề tài mafia, cảm ơn phê phim rất nhiều",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "thích",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "role": "ASPECT",
+        "text": "mấy bộ kiểu mafia",
+        "start": 15,
+        "end": 32,
+        "emotion": "joy",
+        "aspectCategory": "overall"
+      }
+    ]
+  },
+  {
+    "text": "wow cảm ơn phê phim, bộ phim này tui xem thì hồi rất bé trên chiếc tivi cũ. Khi đó bỏ lỡ đoạn đầu  , mà bh muốn tìm lại mà k nhớ . happy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bộ phim này",
+        "start": 21,
+        "end": 32,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "bỏ lỡ đoạn đầu",
+        "start": 83,
+        "end": 97
+      },
+      {
+        "role": "OPINION",
+        "text": "muốn tìm lại",
+        "start": 106,
+        "end": 118
+      },
+      {
+        "role": "OPINION",
+        "text": "happy",
+        "start": 130,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "text": "Tưởng đang nghe truyện ko á. Văn hay ghê. Giọng cũng hút nữa",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Văn",
+        "start": 29,
+        "end": 32,
+        "emotion": "optimism",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay ghê.",
+        "start": 33,
+        "end": 41
+      },
+      {
+        "role": "ASPECT",
+        "text": "Giọng",
+        "start": 42,
+        "end": 47,
+        "emotion": "surprise",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "cũng hút nữa",
+        "start": 48,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Cô bé người u nhưng trong video nói quê ở siberiabest địa lý",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cô bé người u",
+        "start": 0,
+        "end": 13,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "quê ở siberiabest",
+        "start": 36,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "Aragorn sống lâu tới mức làm mafia luôn rồi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Aragorn",
+        "start": 0,
+        "end": 7,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "sống lâu",
+        "start": 8,
+        "end": 17
+      },
+      {
+        "role": "OPINION",
+        "text": "tới mức làm mafia",
+        "start": 18,
+        "end": 38
+      }
+    ]
+  },
+  {
+    "text": "Tôi đã suýt quên được cảnh Vigo cởi chuồng đánh nhau cho đến khi tôi thấy video này",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Tôi",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "suýt quên",
+        "start": 7,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảnh Vigo cởi chuồng",
+        "start": 22,
+        "end": 42,
+        "emotion": "joy",
+        "aspectCategory": "plot"
+      }
+    ]
+  },
+  {
+    "text": "đúng là phải có mấy đứa nhiều chuyện như con bé đỡ đẻ này mới có phim mà coi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "con bé đỡ đẻ",
+        "start": 41,
+        "end": 53,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều chuyện",
+        "start": 24,
+        "end": 36
+      }
+    ]
+  },
+  {
+    "text": "Giọng nói, ngữ điệu, lời văn hay. Nhưng hình ảnh cứ dừng & lặp lại, xem như thế quá khó chịu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Giọng nói,",
+        "start": 0,
+        "end": 10,
+        "emotion": "optimism",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "ASPECT",
+        "text": "ngữ điệu,",
+        "start": 11,
+        "end": 20,
+        "emotion": "optimism",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "ASPECT",
+        "text": "lời văn",
+        "start": 21,
+        "end": 28,
+        "emotion": "joy",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 29,
+        "end": 33
+      },
+      {
+        "role": "ASPECT",
+        "text": "hình ảnh",
+        "start": 40,
+        "end": 48,
+        "emotion": "disgust",
+        "aspectCategory": "vfx"
+      },
+      {
+        "role": "OPINION",
+        "text": "dừng & lặp lại,",
+        "start": 52,
+        "end": 67
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 80,
+        "end": 83
+      },
+      {
+        "role": "OPINION",
+        "text": "khó chịu",
+        "start": 84,
+        "end": 92
+      }
+    ]
+  },
+  {
+    "text": "Dv bill skarsgård diễn đỉnh thiệt, mới đầu tưởng ổng có ý xấu với Tess do đã quen với vai diễn Pennywise nhưng ko, ổng tốt bụng đến nỗi lúc ông die thấy thương dùm .Tính ra ông đạo diễn biết chơi đùa tâm lý người xem thiệt",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Dv bill skarsgård",
+        "start": 0,
+        "end": 17,
+        "emotion": "surprise",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "đỉnh thiệt,",
+        "start": 23,
+        "end": 34
+      },
+      {
+        "role": "ASPECT",
+        "text": "ổng",
+        "start": 49,
+        "end": 52,
+        "emotion": "sadness",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "có ý xấu",
+        "start": 53,
+        "end": 61
+      },
+      {
+        "role": "OPINION",
+        "text": "quen với vai diễn Pennywise",
+        "start": 77,
+        "end": 104
+      },
+      {
+        "role": "ASPECT",
+        "text": "ổng",
+        "start": 115,
+        "end": 118,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "tốt bụng",
+        "start": 119,
+        "end": 127
+      },
+      {
+        "role": "OPINION",
+        "text": "thấy thương dùm",
+        "start": 148,
+        "end": 163
+      },
+      {
+        "role": "ASPECT",
+        "text": "ông đạo diễn",
+        "start": 173,
+        "end": 185,
+        "emotion": "surprise",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "biết chơi đùa tâm lý",
+        "start": 186,
+        "end": 206
+      }
+    ]
+  },
+  {
+    "text": "Điều Kinh hãi nhất đối với tôi là trong vụ Học sinh lớp 7 giật tóc, ghìm đầu cô giáo là cả lớp có hàng chục đứa trẻ lại thờ ơ, dửng dưng với việc sai trái của chính người bạn của mình, trong phim BARBARIAN lực lượng hành pháp cũng cư xư y chang.Những đứa trẻ đó học rất nhiều duy chỉ có Đạo đức và lên tiếng trước cái sai là chúng chưa từng được biết.",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "Điều Kinh hãi nhất",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "vụ Học sinh lớp 7",
+        "start": 40,
+        "end": 57,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hàng chục đứa trẻ",
+        "start": 98,
+        "end": 115,
+        "emotion": "sadness",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "thờ ơ,",
+        "start": 120,
+        "end": 126
+      },
+      {
+        "role": "OPINION",
+        "text": "dửng dưng",
+        "start": 127,
+        "end": 136
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim BARBARIAN",
+        "start": 191,
+        "end": 205,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "lực lượng hành pháp",
+        "start": 206,
+        "end": 225,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "cư xư y chang.Những đứa trẻ",
+        "start": 231,
+        "end": 258
+      }
+    ]
+  },
+  {
+    "text": "Chi tiết của Frank được lấy cảm hứng từ 1 vụ án có thật của Elisabeth Fritzl. Tình tiết vụ này mình thấy còn kinh khủng hơn cả phim.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Chi tiết của Frank",
+        "start": 0,
+        "end": 18,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "lấy cảm hứng từ 1 vụ án có thật",
+        "start": 24,
+        "end": 55
+      },
+      {
+        "role": "ASPECT",
+        "text": "Tình tiết vụ này",
+        "start": 78,
+        "end": 94,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "kinh khủng hơn cả phim.",
+        "start": 109,
+        "end": 132
+      }
+    ]
+  },
+  {
+    "text": "những bệnh nhân ung thư họ đã cùng đường, đau khổ vì bệnh tật lại được mua thuốc ung thư giả, vừa nghe podcast xong thì xem dc clip này của Phê phim",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "những bệnh nhân ung thư",
+        "start": 0,
+        "end": 23,
+        "emotion": "sadness",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "đã cùng đường,",
+        "start": 27,
+        "end": 41
+      },
+      {
+        "role": "OPINION",
+        "text": "đau khổ",
+        "start": 42,
+        "end": 49
+      }
+    ]
+  },
+  {
+    "text": "Vậy thằng học sinh đó có bị tống vô trại cải tạo chưa. Nó hết giáo dục nổi rồi.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "thằng học sinh đó",
+        "start": 4,
+        "end": 21,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "bị tống vô trại cải tạo chưa.",
+        "start": 25,
+        "end": 54
+      },
+      {
+        "role": "OPINION",
+        "text": "hết giáo dục nổi rồi.",
+        "start": 58,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "Bộ phim có nữa đầu phim rất rất gây cấn và có triễn vọng với diễn xuất đầy ám ảnh của diễn viên. Nhưng nữa còn lại, nhất là từ đoạn quái vật lộ diện, phim thực sự rất tầm thường. Khá đang tiếc dù phải công nhận phim rất độc đáo và khác xa so với các trải nghiệm xem phim kinh di thông thường.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bộ phim",
+        "start": 0,
+        "end": 7,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "nữa đầu phim",
+        "start": 11,
+        "end": 23,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất rất",
+        "start": 24,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "gây cấn",
+        "start": 32,
+        "end": 39
+      },
+      {
+        "role": "OPINION",
+        "text": "có triễn vọng",
+        "start": 43,
+        "end": 56
+      },
+      {
+        "role": "ASPECT",
+        "text": "diễn xuất",
+        "start": 61,
+        "end": 70,
+        "emotion": "surprise",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "đầy ám ảnh",
+        "start": 71,
+        "end": 81
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn quái vật lộ diện,",
+        "start": 127,
+        "end": 149,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "thực sự rất",
+        "start": 155,
+        "end": 166
+      },
+      {
+        "role": "OPINION",
+        "text": "tầm thường.",
+        "start": 167,
+        "end": 178
+      },
+      {
+        "role": "OPINION",
+        "text": "Khá đang tiếc",
+        "start": 179,
+        "end": 192
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 211,
+        "end": 215,
+        "emotion": "joy",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 216,
+        "end": 219
+      },
+      {
+        "role": "OPINION",
+        "text": "độc đáo",
+        "start": 220,
+        "end": 227
+      },
+      {
+        "role": "OPINION",
+        "text": "khác xa",
+        "start": 231,
+        "end": 238
+      }
+    ]
+  },
+  {
+    "text": "ah yea... mô týp đàn ông xấu, đàn bà tốt. hay",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "mô týp đàn ông xấu, đàn bà tốt.",
+        "start": 10,
+        "end": 41,
+        "emotion": "optimism",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 42,
+        "end": 45
+      }
+    ]
+  },
+  {
+    "text": "Kênh quá nghiêm túc cho một người xem u tube để giải trí như tôi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kênh",
+        "start": 0,
+        "end": 4,
+        "emotion": "sadness",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "OPINION",
+        "text": "nghiêm túc",
+        "start": 9,
+        "end": 19
+      },
+      {
+        "role": "HOLDER",
+        "text": "người xem u tube",
+        "start": 28,
+        "end": 44
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí",
+        "start": 48,
+        "end": 56
+      },
+      {
+        "role": "ASPECT",
+        "text": "tôi",
+        "start": 61,
+        "end": 64,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      }
+    ]
+  },
+  {
+    "text": "Chính bản thân tôi cũng vậy, tôi rất muốn giúp, nhưng não không có function nào là how to giúp ng khác hoàn cảnh vậy.\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Chính bản thân tôi",
+        "start": 0,
+        "end": 18
+      },
+      {
+        "role": "ASPECT",
+        "text": "tôi",
+        "start": 29,
+        "end": 32,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "rất muốn giúp,",
+        "start": 33,
+        "end": 47
+      },
+      {
+        "role": "ASPECT",
+        "text": "não",
+        "start": 54,
+        "end": 57,
+        "emotion": "sadness",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "không có function nào là how to giúp ng khác hoàn cảnh",
+        "start": 58,
+        "end": 112
+      }
+    ]
+  },
+  {
+    "text": "Vũ trụ Alien này mà biết khai thác làm thành phim dài tập nhiều phần thì sẽ rất hấp dẫn, quan trọng nhất là ông viết kịch bản như nào thôi",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Vũ trụ Alien",
+        "start": 0,
+        "end": 12,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "biết khai thác",
+        "start": 20,
+        "end": 34
+      },
+      {
+        "role": "OPINION",
+        "text": "rất hấp dẫn,",
+        "start": 76,
+        "end": 88
+      }
+    ]
+  },
+  {
+    "text": "Chắc Xenomorph con nó biết Wendy solo 1v1 vs Xenomorph trưởng thành nên nó hốt , đi theo làm pet cưng luôn… bó tay chấm com, giống loài đến Predator còn phải rén, Engineer còn tôn sùng khắc tượng mà lại phải đi theo Hybrid mang tâm hồn trẻ thơ thì đúng lạy các bố",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Xenomorph con",
+        "start": 5,
+        "end": 18,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "biết",
+        "start": 22,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "đi theo làm pet",
+        "start": 81,
+        "end": 96
+      },
+      {
+        "role": "OPINION",
+        "text": "bó tay chấm com,",
+        "start": 108,
+        "end": 124
+      },
+      {
+        "role": "ASPECT",
+        "text": "giống loài",
+        "start": 125,
+        "end": 135,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "Predator còn phải rén,",
+        "start": 140,
+        "end": 162
+      },
+      {
+        "role": "OPINION",
+        "text": "Engineer còn tôn sùng khắc tượng",
+        "start": 163,
+        "end": 195
+      },
+      {
+        "role": "OPINION",
+        "text": "đi theo Hybrid",
+        "start": 208,
+        "end": 222
+      },
+      {
+        "role": "OPINION",
+        "text": "đúng lạy các bố",
+        "start": 248,
+        "end": 263
+      }
+    ]
+  },
+  {
+    "text": "Phim này cũng là phim về khủng long.\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim này",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "phim về khủng long.\"\"\"\"\"\"\"\"",
+        "start": 17,
+        "end": 44
+      }
+    ]
+  },
+  {
+    "text": "Phim này tình tiết ly kỳ nhưng tính logic lại gây hoang mang dư luận :))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim này",
+        "start": 0,
+        "end": 8,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 9,
+        "end": 18,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "ly kỳ",
+        "start": 19,
+        "end": 24
+      },
+      {
+        "role": "ASPECT",
+        "text": "tính logic",
+        "start": 31,
+        "end": 41,
+        "emotion": "disgust",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "gây hoang mang dư luận",
+        "start": 46,
+        "end": 68
+      }
+    ]
+  },
+  {
+    "text": "Phim có rất nhiều tiềm năng hứa hẹn ở các tập đầu, nhưng về sau ta nhận lại được là 1 series kinh dị máu me rẻ tiền",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều tiềm năng",
+        "start": 12,
+        "end": 27
+      },
+      {
+        "role": "OPINION",
+        "text": "hứa hẹn",
+        "start": 28,
+        "end": 35
+      },
+      {
+        "role": "ASPECT",
+        "text": "các tập",
+        "start": 38,
+        "end": 45,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "về sau",
+        "start": 57,
+        "end": 63,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "series kinh dị",
+        "start": 86,
+        "end": 100
+      },
+      {
+        "role": "OPINION",
+        "text": "máu me",
+        "start": 101,
+        "end": 107
+      },
+      {
+        "role": "OPINION",
+        "text": "rẻ tiền",
+        "start": 108,
+        "end": 115
+      }
+    ]
+  },
+  {
+    "text": "Mấy em Xenomorph trong phần này cute, dễ thương quá",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mấy em Xenomorph",
+        "start": 0,
+        "end": 16,
+        "emotion": "joy",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "cute,",
+        "start": 32,
+        "end": 37
+      },
+      {
+        "role": "OPINION",
+        "text": "dễ thương",
+        "start": 38,
+        "end": 47
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 48,
+        "end": 51
+      }
+    ]
+  },
+  {
+    "text": "Alien vừa có dấu hiệu hồi sinh từ Alien Romulus thì Alien Earth xuất hiện và rút ống thở của cả cái vũ trụ Alien cmnl =)) Alien Earth đúng chất là 1 mớ hỗn tạp nhưng ít nhất nó vẫn truyền tải trọn vẹn 1 thứ : cách Prodigy thất bại với đám Hybrid chính là cách Noah Hawley thất bại trong việc cook ra Alien Earth =))))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Alien",
+        "start": 0,
+        "end": 5,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "có dấu hiệu hồi sinh",
+        "start": 10,
+        "end": 30
+      },
+      {
+        "role": "ASPECT",
+        "text": "Alien Earth xuất hiện",
+        "start": 52,
+        "end": 73,
+        "emotion": "sadness",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "rút ống",
+        "start": 77,
+        "end": 84
+      },
+      {
+        "role": "ASPECT",
+        "text": "Alien Earth",
+        "start": 122,
+        "end": 133,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "1 mớ hỗn tạp",
+        "start": 147,
+        "end": 159
+      },
+      {
+        "role": "OPINION",
+        "text": "truyền tải trọn vẹn",
+        "start": 181,
+        "end": 200
+      },
+      {
+        "role": "ASPECT",
+        "text": "Noah Hawley",
+        "start": 260,
+        "end": 271,
+        "emotion": "sadness",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "thất bại",
+        "start": 272,
+        "end": 280
+      }
+    ]
+  },
+  {
+    "text": "Xây dựng quả thiên tài ối dồi ôi đến cả Doofenshmirzt còn biết chế ra nút tự hủy đây không 1 tí backup hay thể hiện tí thiên tài nào :D",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Xây dựng",
+        "start": 0,
+        "end": 8,
+        "emotion": "surprise",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quả",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "thiên tài",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "role": "MODALITY",
+        "text": "ối dồi ôi",
+        "start": 23,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "Doofenshmirzt",
+        "start": 40,
+        "end": 53,
+        "emotion": "joy",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "biết chế ra nút tự hủy",
+        "start": 58,
+        "end": 80
+      }
+    ]
+  },
+  {
+    "text": "Bao h bọn khoa học gia trong mấy cái phim quái vật mới làm đúng quy trình cách ly sinh vật lạ nhỉ.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bọn khoa học gia",
+        "start": 6,
+        "end": 22,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "mới làm đúng quy trình cách ly sinh vật lạ nhỉ.",
+        "start": 51,
+        "end": 98
+      }
+    ]
+  },
+  {
+    "text": "Xenomorph trong phần này thấy giống pet nuôi dắt đi chơi.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Xenomorph trong phần",
+        "start": 0,
+        "end": 20,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "giống pet nuôi dắt đi chơi.",
+        "start": 30,
+        "end": 57
+      }
+    ]
+  },
+  {
+    "text": "Cá nhân thấy có mỗi đoạn trên phi thuyền là hay, còn lại thì rất là 3 chấm.",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "Cá nhân",
+        "start": 0,
+        "end": 7
+      },
+      {
+        "role": "ASPECT",
+        "text": "mỗi đoạn trên phi thuyền",
+        "start": 16,
+        "end": 40,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay,",
+        "start": 44,
+        "end": 48
+      },
+      {
+        "role": "ASPECT",
+        "text": "còn lại",
+        "start": 49,
+        "end": 56,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất là",
+        "start": 61,
+        "end": 67
+      },
+      {
+        "role": "OPINION",
+        "text": "3 chấm.",
+        "start": 68,
+        "end": 75
+      }
+    ]
+  },
+  {
+    "text": "Alien: Ớt này đúng như cái tên Series, phần đầu promising mà đoạn sau coi cay v nhất là Boy K đoạn sau chả có thể hiện gì 1 là thiên tài tỷ phú cả =.=",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phần đầu",
+        "start": 39,
+        "end": 47,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "promising",
+        "start": 48,
+        "end": 57
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn sau",
+        "start": 61,
+        "end": 69,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "cay",
+        "start": 74,
+        "end": 77
+      },
+      {
+        "role": "OPINION",
+        "text": "chả có thể hiện gì",
+        "start": 103,
+        "end": 121
+      }
+    ]
+  },
+  {
+    "text": "Wendy được buff kinh quá  đến David là cha đẻ của Xenomorph còn không bá như vậy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Wendy",
+        "start": 0,
+        "end": 5,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "buff",
+        "start": 11,
+        "end": 15
+      },
+      {
+        "role": "MODALITY",
+        "text": "kinh quá",
+        "start": 16,
+        "end": 24
+      },
+      {
+        "role": "ASPECT",
+        "text": "David là cha đẻ của Xenomorph",
+        "start": 29,
+        "end": 58,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "còn không bá như vậy",
+        "start": 59,
+        "end": 79
+      }
+    ]
+  },
+  {
+    "text": "Mong phê phim 1 lần làm và giải thích cốt truyện của  phim khoa học viễn tưởng  \"\"\"\"\"\"\"\" năm 2067 \"\"\"\"\"\"\"\" giup minh được không ạ? Cái kết hơi hack não quá.. Mặc dù bộ phim co tình tiết khá chậm để ai đó có theo theo dc , nhưng thật sự phim rất hay.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cái kết",
+        "start": 129,
+        "end": 136,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "hơi hack não quá..",
+        "start": 137,
+        "end": 155
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 174,
+        "end": 183,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "khá chậm",
+        "start": 184,
+        "end": 192
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 234,
+        "end": 238,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "MODALITY",
+        "text": "thật sự",
+        "start": 226,
+        "end": 233
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 239,
+        "end": 242
+      },
+      {
+        "role": "OPINION",
+        "text": "hay.",
+        "start": 243,
+        "end": 247
+      }
+    ]
+  },
+  {
+    "text": "Mic lỏ r phê phim ơi , nó cứ rè rè",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mic",
+        "start": 0,
+        "end": 3,
+        "emotion": "disgust",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "lỏ",
+        "start": 4,
+        "end": 6
+      },
+      {
+        "role": "OPINION",
+        "text": "rè rè",
+        "start": 29,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "clip có tiếng loa hay mic bị lỗi phải ko?",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tiếng loa",
+        "start": 8,
+        "end": 17,
+        "emotion": "disgust",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "mic bị lỗi",
+        "start": 22,
+        "end": 32
+      }
+    ]
+  },
+  {
+    "text": "coi 2 tập đầu tưởng siêu phẩm, tới tập cuối thất vọng -_-",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "2 tập đầu",
+        "start": 4,
+        "end": 13,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "tưởng siêu phẩm,",
+        "start": 14,
+        "end": 30
+      },
+      {
+        "role": "ASPECT",
+        "text": "tập cuối",
+        "start": 35,
+        "end": 43,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "thất vọng",
+        "start": 44,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "Nói thật chứ còn xeno trong phần này khác vs các phim khác ae cs nghĩ giống tôi ko",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "xeno trong phần này",
+        "start": 17,
+        "end": 36,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "khác vs các phim khác",
+        "start": 37,
+        "end": 58
+      }
+    ]
+  },
+  {
+    "text": "đã là phim quái vật cần gì chiều sâu cứ ra nhiều loại alien mới là vui rồi, giống như phim khủng long thôi cả ai cần chiều sâu hay ý nghĩa gì mấy phần chiếu rạp trước làm quái gì cũng có chiều sâu",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim quái vật",
+        "start": 6,
+        "end": 19,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "cần gì chiều sâu",
+        "start": 20,
+        "end": 36
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều loại alien mới là vui rồi,",
+        "start": 43,
+        "end": 75
+      },
+      {
+        "role": "OPINION",
+        "text": "giống như phim khủng long",
+        "start": 76,
+        "end": 101
+      }
+    ]
+  },
+  {
+    "text": "Cái phim thách thức IQ người xem ghê gớm... tập đoàn nghìn tỷ, là prodigy - sự thiên tài, phi thường nhưng mà là kiểu \"\"\"\"\"\"\"\"thông minh\"\"\"\"\"\"\"\" đi vào lòng đất một cách phi thường",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cái phim",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "thách thức IQ",
+        "start": 9,
+        "end": 22
+      },
+      {
+        "role": "ASPECT",
+        "text": "tập đoàn nghìn tỷ,",
+        "start": 44,
+        "end": 62,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "sự thiên tài, phi thường",
+        "start": 76,
+        "end": 100
+      },
+      {
+        "role": "OPINION",
+        "text": "\"\"\"\"\"\"\"\"thông minh\"\"\"\"\"\"\"\" đi vào lòng đất",
+        "start": 118,
+        "end": 160
+      }
+    ]
+  },
+  {
+    "text": "cai series Alien nay van con ha, mong se co phan Alien vs Predator moi ^.^ xem tu hoi 10 nam truoc toi h van con nho",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "series Alien",
+        "start": 4,
+        "end": 16,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "van con ha,",
+        "start": 21,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "phan Alien vs Predator",
+        "start": 44,
+        "end": 66,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "mong",
+        "start": 33,
+        "end": 37
+      },
+      {
+        "role": "OPINION",
+        "text": "van con nho",
+        "start": 105,
+        "end": 116
+      }
+    ]
+  },
+  {
+    "text": "So lo tay không với aliens trưởng thành, wendy quá bá. Predator cũng không bá như vậy",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "wendy",
+        "start": 41,
+        "end": 46,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "quá bá.",
+        "start": 47,
+        "end": 54
+      },
+      {
+        "role": "ASPECT",
+        "text": "Predator",
+        "start": 55,
+        "end": 63,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "cũng không bá như vậy",
+        "start": 64,
+        "end": 85
+      }
+    ]
+  },
+  {
+    "text": "để nhạc nền lặp đi lặp lại nghe khó chịu vô cùng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "nhạc nền",
+        "start": 3,
+        "end": 11,
+        "emotion": "disgust",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "lặp đi lặp lại",
+        "start": 12,
+        "end": 26
+      },
+      {
+        "role": "OPINION",
+        "text": "nghe khó chịu",
+        "start": 27,
+        "end": 40
+      },
+      {
+        "role": "MODALITY",
+        "text": "vô cùng",
+        "start": 41,
+        "end": 48
+      }
+    ]
+  },
+  {
+    "text": "Phim hay từ đầu đến cuối luôn:)",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay từ đầu đến cuối",
+        "start": 5,
+        "end": 24
+      }
+    ]
+  },
+  {
+    "text": "Bé thiên tài chỉ muốn nói chuyện với người giỏi hơn mình là điểm nhấn. Rồi đến tập cuối bé không có ngu đâu. Toàn là ý đồ của bé thôi:)",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Bé thiên tài",
+        "start": 0,
+        "end": 12,
+        "emotion": "optimism",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "là điểm nhấn.",
+        "start": 57,
+        "end": 70
+      },
+      {
+        "role": "ASPECT",
+        "text": "tập cuối",
+        "start": 79,
+        "end": 87,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bé",
+        "start": 88,
+        "end": 90,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "không có ngu",
+        "start": 91,
+        "end": 103
+      },
+      {
+        "role": "OPINION",
+        "text": "ý đồ của bé thôi:)",
+        "start": 117,
+        "end": 135
+      }
+    ]
+  },
+  {
+    "text": "film buff nhân vật chính đúng hài, buff vậy chơi gì nữa =))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "film",
+        "start": 0,
+        "end": 4,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "buff nhân vật chính",
+        "start": 5,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "đúng hài,",
+        "start": 25,
+        "end": 34
+      }
+    ]
+  },
+  {
+    "text": "phim cập nhật khoa học sinh học và trí tuệ AI phát triển hay đấy chứ. AI huấn luyện hẳn đc quái vật thì rõ ràng sinh vật săn mồi ko còn là mối đe doạ nữa.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "cập nhật khoa học",
+        "start": 5,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "phát triển hay",
+        "start": 46,
+        "end": 60
+      },
+      {
+        "role": "ASPECT",
+        "text": "AI huấn luyện hẳn đc quái vật",
+        "start": 70,
+        "end": 99,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "sinh vật săn mồi",
+        "start": 112,
+        "end": 128,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "ko còn là mối đe doạ",
+        "start": 129,
+        "end": 149
+      }
+    ]
+  },
+  {
+    "text": "Mấy cái màn hình trên tàu nhìn nó cứ cổ cổ như bản 1979",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "cái màn hình trên tàu",
+        "start": 4,
+        "end": 25,
+        "emotion": "optimism",
+        "aspectCategory": "cinematography"
+      },
+      {
+        "role": "OPINION",
+        "text": "cổ cổ",
+        "start": 37,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "Phần này vẫn kém xa so với 4 phần mà mình xem",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phần này",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "kém xa",
+        "start": 13,
+        "end": 19
+      }
+    ]
+  },
+  {
+    "text": "Cảm giác như đầu voi đuôi chuột, mấy tập đầu coi cuốn mấy tập sau coi chán",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Cảm giác",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust",
+        "aspectCategory": "emotion_theme"
+      },
+      {
+        "role": "OPINION",
+        "text": "đầu voi đuôi chuột,",
+        "start": 13,
+        "end": 32
+      },
+      {
+        "role": "ASPECT",
+        "text": "mấy tập đầu",
+        "start": 33,
+        "end": 44,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn",
+        "start": 49,
+        "end": 53
+      },
+      {
+        "role": "ASPECT",
+        "text": "mấy tập sau",
+        "start": 54,
+        "end": 65,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "chán",
+        "start": 70,
+        "end": 74
+      }
+    ]
+  },
+  {
+    "text": "Kịch bản chung của mấy phim kinh dị quái vật: tất cả rất bình thường cho đến khi bác học điên xuất hiện",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản chung",
+        "start": 0,
+        "end": 14,
+        "emotion": "optimism",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "tất cả rất bình thường",
+        "start": 46,
+        "end": 68
+      },
+      {
+        "role": "OPINION",
+        "text": "bác học điên xuất hiện",
+        "start": 81,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "text": "Lỗi âm thanh rồi. Nghe cứ như tiếng tivi mất tín hiệu antena",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 4,
+        "end": 12,
+        "emotion": "disgust",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "Lỗi",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "Nghe cứ như tiếng tivi mất tín hiệu antena",
+        "start": 18,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "     Sao lại có chuyện David chế tạo ra Xeno ?\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "chuyện David chế tạo ra Xeno",
+        "start": 11,
+        "end": 39,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "Sao lại có",
+        "start": 0,
+        "end": 10
+      }
+    ]
+  },
+  {
+    "text": "lỗi âm thanh làm t phải check lại điện thoại, sợ hỏng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 4,
+        "end": 12,
+        "emotion": "disgust",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "lỗi",
+        "start": 0,
+        "end": 3
+      },
+      {
+        "role": "OPINION",
+        "text": "check lại điện thoại,",
+        "start": 24,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "sợ hỏng",
+        "start": 46,
+        "end": 53
+      }
+    ]
+  },
+  {
+    "text": "may quá, comment toàn người chê phim. Cuối cùng tôi cũng được xem phần 2 một mình",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim.",
+        "start": 32,
+        "end": 37,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chê",
+        "start": 28,
+        "end": 31
+      }
+    ]
+  },
+  {
+    "text": "Dạo đầu rất mượt đến khúc giữa và end thì tụt cảm xúc. Xem giải trí",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Dạo đầu",
+        "start": 0,
+        "end": 7,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 8,
+        "end": 11
+      },
+      {
+        "role": "OPINION",
+        "text": "mượt",
+        "start": 12,
+        "end": 16
+      },
+      {
+        "role": "ASPECT",
+        "text": "khúc giữa và end",
+        "start": 21,
+        "end": 37,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "tụt cảm xúc.",
+        "start": 42,
+        "end": 54
+      },
+      {
+        "role": "OPINION",
+        "text": "giải trí",
+        "start": 59,
+        "end": 67
+      }
+    ]
+  },
+  {
+    "text": "Kịch bản quá tệ vài tập đầu còn có vẻ hứng thú đoạn sau thì càng đi xuống",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kịch bản",
+        "start": 0,
+        "end": 8,
+        "emotion": "disgust",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 9,
+        "end": 12
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ",
+        "start": 13,
+        "end": 15
+      },
+      {
+        "role": "ASPECT",
+        "text": "vài tập đầu",
+        "start": 16,
+        "end": 27,
+        "emotion": "joy",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "còn có vẻ hứng thú",
+        "start": 28,
+        "end": 46
+      },
+      {
+        "role": "ASPECT",
+        "text": "đoạn sau",
+        "start": 47,
+        "end": 55,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "càng đi xuống",
+        "start": 60,
+        "end": 73
+      }
+    ]
+  },
+  {
+    "text": "Kĩ năng gì toàn hack, còn gọi thêm cả pet ai chơi cho lại\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Kĩ năng",
+        "start": 0,
+        "end": 7,
+        "emotion": "disgust",
+        "aspectCategory": "acting"
+      },
+      {
+        "role": "OPINION",
+        "text": "toàn hack,",
+        "start": 11,
+        "end": 21
+      },
+      {
+        "role": "OPINION",
+        "text": "gọi thêm cả pet",
+        "start": 26,
+        "end": 41
+      }
+    ]
+  },
+  {
+    "text": "điều tôi bực mình nhất là cái đám con người thế méo nào miêu tả toàn tỉ phú thông minh này kia mà sao thiếu cẩn thận lẫn kế hoạch sơ hở như vậy. cảm giác ý hệt như hồi mấy ông mẽo làm cái tàu vũ trụ lưu trữ mọi thông tin về trái đất, bao gồm cả vị trí trong hệ mặt trời rồi phóng ra ngoài vũ trụ với hi vọng có ai đó tìm thấy. cực kỳ ngáo đá và vô trách nhiệm",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "đám con người thế méo nào miêu tả toàn tỉ phú thông minh",
+        "start": 30,
+        "end": 86,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "bực mình",
+        "start": 9,
+        "end": 17
+      },
+      {
+        "role": "MODALITY",
+        "text": "nhất",
+        "start": 18,
+        "end": 22
+      },
+      {
+        "role": "OPINION",
+        "text": "thiếu cẩn thận",
+        "start": 102,
+        "end": 116
+      },
+      {
+        "role": "ASPECT",
+        "text": "cảm giác",
+        "start": 145,
+        "end": 153,
+        "emotion": "disgust",
+        "aspectCategory": "emotion_theme"
+      },
+      {
+        "role": "OPINION",
+        "text": "ý hệt như hồi mấy ông mẽo làm cái tàu vũ trụ",
+        "start": 154,
+        "end": 198
+      },
+      {
+        "role": "MODALITY",
+        "text": "cực kỳ",
+        "start": 327,
+        "end": 333
+      },
+      {
+        "role": "OPINION",
+        "text": "ngáo đá",
+        "start": 334,
+        "end": 341
+      },
+      {
+        "role": "OPINION",
+        "text": "vô trách nhiệm",
+        "start": 345,
+        "end": 359
+      }
+    ]
+  },
+  {
+    "text": "Phần này coi cũng cuốn vãi,  mà thấy nhiều người chê,  nói chung vẫn có nhiều thứ để khai thác, mấy đứa nhóc giờ nó mạnh vl rồi, trước sau gì mấy cái tập đoàn cũng tìm cách diệt tụi này",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phần này",
+        "start": 0,
+        "end": 8,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "cuốn vãi,",
+        "start": 18,
+        "end": 27
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều người chê,",
+        "start": 36,
+        "end": 52
+      },
+      {
+        "role": "OPINION",
+        "text": "nhiều thứ để khai thác,",
+        "start": 70,
+        "end": 93
+      },
+      {
+        "role": "ASPECT",
+        "text": "mấy đứa nhóc",
+        "start": 94,
+        "end": 106,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "mạnh",
+        "start": 114,
+        "end": 118
+      },
+      {
+        "role": "MODALITY",
+        "text": "vl",
+        "start": 119,
+        "end": 121
+      }
+    ]
+  },
+  {
+    "text": "có tiếng lạch cạch mn chú ý không phải loa hỏng",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "tiếng lạch cạch",
+        "start": 3,
+        "end": 18,
+        "emotion": "disgust",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "không phải loa hỏng",
+        "start": 28,
+        "end": 47
+      }
+    ]
+  },
+  {
+    "text": "Trời ạ âm thanh video lỗi làm mình mất 30p loay hoay sửa loa",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "âm thanh video",
+        "start": 7,
+        "end": 21,
+        "emotion": "disgust",
+        "aspectCategory": "music"
+      },
+      {
+        "role": "OPINION",
+        "text": "lỗi",
+        "start": 22,
+        "end": 25
+      },
+      {
+        "role": "OPINION",
+        "text": "mất 30p loay hoay sửa",
+        "start": 35,
+        "end": 56
+      }
+    ]
+  },
+  {
+    "text": "Buff ông chủ cho cố vô rùi cuối phim bị đám lính cho ăn hành",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "ông chủ",
+        "start": 5,
+        "end": 12,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "Buff",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "MODALITY",
+        "text": "cho cố vô",
+        "start": 13,
+        "end": 22
+      },
+      {
+        "role": "ASPECT",
+        "text": "cuối phim",
+        "start": 27,
+        "end": 36,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "bị đám lính cho ăn hành",
+        "start": 37,
+        "end": 60
+      }
+    ]
+  },
+  {
+    "text": "Nói thật mình nhiều khi không thích mấy phim lẻ vì đa số phim không đủ thời gian để kể một câu truyện hay và hoàn chỉnh, nên chuyển qua phim bộ. Nhưng mà phim bộ mấy năm gần đây lại bắt đầu kết cụt kiểu này ... chán hết muốn nói luôn.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim lẻ",
+        "start": 40,
+        "end": 47,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không thích",
+        "start": 24,
+        "end": 35
+      },
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 9,
+        "end": 13
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 57,
+        "end": 61,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không đủ thời gian",
+        "start": 62,
+        "end": 80
+      },
+      {
+        "role": "ASPECT",
+        "text": "kể một câu truyện",
+        "start": 84,
+        "end": 101,
+        "emotion": "sadness",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 102,
+        "end": 105
+      },
+      {
+        "role": "OPINION",
+        "text": "hoàn chỉnh,",
+        "start": 109,
+        "end": 120
+      },
+      {
+        "role": "ASPECT",
+        "text": "phim bộ",
+        "start": 154,
+        "end": 161,
+        "emotion": "optimism",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "kết cụt",
+        "start": 190,
+        "end": 197
+      },
+      {
+        "role": "OPINION",
+        "text": "chán",
+        "start": 211,
+        "end": 215
+      },
+      {
+        "role": "MODALITY",
+        "text": "hết muốn nói luôn.",
+        "start": 216,
+        "end": 234
+      }
+    ]
+  },
+  {
+    "text": "Về cuối Wendy được buff quá lố. Team AI thì ngờ ngệch đến khó tin. Đoạn solo vs Arthur. AI có hệ thống độc lập mà Wendy n tắt cái bụp. Nhìn chán đời",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Về cuối",
+        "start": 0,
+        "end": 7,
+        "emotion": "surprise",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "Wendy",
+        "start": 8,
+        "end": 13,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "được buff",
+        "start": 14,
+        "end": 23
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá lố.",
+        "start": 24,
+        "end": 31
+      },
+      {
+        "role": "ASPECT",
+        "text": "Team AI",
+        "start": 32,
+        "end": 39,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "ngờ ngệch",
+        "start": 44,
+        "end": 53
+      },
+      {
+        "role": "MODALITY",
+        "text": "khó tin.",
+        "start": 58,
+        "end": 66
+      },
+      {
+        "role": "ASPECT",
+        "text": "Đoạn solo vs Arthur. AI",
+        "start": 67,
+        "end": 90,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "Nhìn chán đời",
+        "start": 135,
+        "end": 148
+      }
+    ]
+  },
+  {
+    "text": "Tên phim là Alien nhưng bọn Alien lại làm nền cho đám nhân vật nhạt nhoà =))",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bọn Alien",
+        "start": 24,
+        "end": 33,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "làm nền",
+        "start": 38,
+        "end": 45
+      },
+      {
+        "role": "OPINION",
+        "text": "nhạt nhoà",
+        "start": 63,
+        "end": 72
+      }
+    ]
+  },
+  {
+    "text": "Phim này không thiếu phân đoạn hành động. Nhưng mà bằng cách nào đó thì bên nhà sản xuất họ giấu đi hếttttt =)) Mấy tập đầu theo dõi mình còn nghĩ là dụng ý của nhà làm phim, nhưng đến tập 7 8 thì thật sự là ức chế vcl",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim này",
+        "start": 0,
+        "end": 8,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "không thiếu",
+        "start": 9,
+        "end": 20
+      },
+      {
+        "role": "ASPECT",
+        "text": "phân đoạn hành động.",
+        "start": 21,
+        "end": 41,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "ASPECT",
+        "text": "bên nhà sản xuất",
+        "start": 72,
+        "end": 88,
+        "emotion": "disgust",
+        "aspectCategory": "direction"
+      },
+      {
+        "role": "OPINION",
+        "text": "giấu đi hếttttt",
+        "start": 92,
+        "end": 107
+      },
+      {
+        "role": "ASPECT",
+        "text": "Mấy tập đầu",
+        "start": 112,
+        "end": 123,
+        "emotion": "optimism",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "nghĩ là dụng ý",
+        "start": 142,
+        "end": 156
+      },
+      {
+        "role": "ASPECT",
+        "text": "tập 7 8",
+        "start": 185,
+        "end": 192,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "thật sự là",
+        "start": 197,
+        "end": 207
+      },
+      {
+        "role": "OPINION",
+        "text": "ức chế",
+        "start": 208,
+        "end": 214
+      },
+      {
+        "role": "MODALITY",
+        "text": "vcl",
+        "start": 215,
+        "end": 218
+      }
+    ]
+  },
+  {
+    "text": "Mới đầu ổn nhưng càng xem càng thấy nhảm nhí. Đúng là Alien chỉ nên theo motip kinh dị không gian thôi. Giờ thành con pet của 1 sản phẩm thử nghiệm của con người.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Mới đầu",
+        "start": 0,
+        "end": 7,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "ổn",
+        "start": 8,
+        "end": 10
+      },
+      {
+        "role": "OPINION",
+        "text": "nhảm nhí.",
+        "start": 36,
+        "end": 45
+      },
+      {
+        "role": "ASPECT",
+        "text": "Alien",
+        "start": 54,
+        "end": 59,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chỉ nên theo motip kinh dị",
+        "start": 60,
+        "end": 86
+      }
+    ]
+  },
+  {
+    "text": "mà máy tính, công nghệ trong phim nhìn đần dell chịu đc\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "máy tính, công nghệ trong phim",
+        "start": 3,
+        "end": 33,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "OPINION",
+        "text": "nhìn đần",
+        "start": 34,
+        "end": 42
+      },
+      {
+        "role": "MODALITY",
+        "text": "dell chịu đc\"\"\"\"\"\"\"\"",
+        "start": 43,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "Phim đầu voi đuôi chuột vãi ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Phim",
+        "start": 0,
+        "end": 4,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "đầu voi đuôi chuột vãi",
+        "start": 5,
+        "end": 27
+      }
+    ]
+  },
+  {
+    "text": "Từ 1 bộ phim kinh dị sinh tồn vũ trụ ở p1 p2 và mới đây Romulus cx quay lại vs thể loại này và HIỆU QUẢ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Romulus",
+        "start": 56,
+        "end": 63,
+        "emotion": "surprise",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "HIỆU QUẢ",
+        "start": 95,
+        "end": 103
+      }
+    ]
+  },
+  {
+    "text": "Series này nó đang cố gắng ôm đồm quá nhiều thứ như sự sống sáng tạo r này kia mà chẳng cái nào ra hồn\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Series này",
+        "start": 0,
+        "end": 10,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "ôm đồm quá nhiều thứ",
+        "start": 27,
+        "end": 47
+      },
+      {
+        "role": "OPINION",
+        "text": "chẳng cái nào ra hồn\"\"\"\"\"\"\"\"",
+        "start": 82,
+        "end": 110
+      }
+    ]
+  },
+  {
+    "text": "Xem mà thấy bọn nv mất tri lạ nên drop luôn",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bọn nv",
+        "start": 12,
+        "end": 18,
+        "emotion": "disgust",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "mất tri lạ",
+        "start": 19,
+        "end": 29
+      },
+      {
+        "role": "OPINION",
+        "text": "drop luôn",
+        "start": 34,
+        "end": 43
+      }
+    ]
+  },
+  {
+    "text": "Cũng ráng nuốt được tới tập 8 chứ phim dở đến mức không xem nổi . Phim này nên là Bí kíp luyện... quái vật không gian. ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "phim",
+        "start": 34,
+        "end": 38,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "dở",
+        "start": 39,
+        "end": 41
+      },
+      {
+        "role": "MODALITY",
+        "text": "đến mức không xem nổi",
+        "start": 42,
+        "end": 63
+      }
+    ]
+  },
+  {
+    "text": "Alien Romulus tuy chưa xuất sắc nhưng nó cũng đủ tốt để tái xuất thương hiệu Alien , đến Alien earth thì nó rớt cái chẹp , chèm nhẹp , phá hủy hình tượng Xenomorph , 1 sinh vật tàn bạo không khoan nhượng không thể thương lượng, trở thành thú cưng cho máy con android bị lỗi hệ điều hành.\"\"\"\"\"\"\"\"",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Alien Romulus",
+        "start": 0,
+        "end": 13,
+        "emotion": "optimism",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "chưa xuất sắc",
+        "start": 18,
+        "end": 31
+      },
+      {
+        "role": "OPINION",
+        "text": "đủ tốt",
+        "start": 46,
+        "end": 52
+      },
+      {
+        "role": "ASPECT",
+        "text": "Alien earth",
+        "start": 89,
+        "end": 100,
+        "emotion": "disgust",
+        "aspectCategory": "overall"
+      },
+      {
+        "role": "OPINION",
+        "text": "rớt cái chẹp",
+        "start": 108,
+        "end": 120
+      },
+      {
+        "role": "OPINION",
+        "text": "chèm nhẹp",
+        "start": 123,
+        "end": 132
+      },
+      {
+        "role": "OPINION",
+        "text": "phá hủy hình tượng Xenomorph",
+        "start": 135,
+        "end": 163
+      },
+      {
+        "role": "ASPECT",
+        "text": "1 sinh vật",
+        "start": 166,
+        "end": 176,
+        "emotion": "surprise",
+        "aspectCategory": "character"
+      },
+      {
+        "role": "OPINION",
+        "text": "tàn bạo",
+        "start": 177,
+        "end": 184
+      },
+      {
+        "role": "OPINION",
+        "text": "không khoan nhượng",
+        "start": 185,
+        "end": 203
+      },
+      {
+        "role": "OPINION",
+        "text": "không thể thương lượng,",
+        "start": 204,
+        "end": 227
+      }
+    ]
+  },
+  {
+    "text": "Càng về sau càng tệ ",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "về sau",
+        "start": 5,
+        "end": 11,
+        "emotion": "disgust",
+        "aspectCategory": "plot"
+      },
+      {
+        "role": "MODALITY",
+        "text": "Càng",
+        "start": 0,
+        "end": 4
+      },
+      {
+        "role": "MODALITY",
+        "text": "càng",
+        "start": 12,
+        "end": 16
+      },
+      {
+        "role": "OPINION",
+        "text": "tệ",
+        "start": 17,
+        "end": 19
+      }
+    ]
+  }
+]

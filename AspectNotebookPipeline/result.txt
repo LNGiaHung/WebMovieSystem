@@ -1,0 +1,555 @@
+TEXT: lồng tiếng ocee lắm mng ơi , phim hay mà cuốn lắm
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay lắm á cho bạn nhà mình 11 tuổi đi xem mà bạn ý vui cười và rất thích . bình thường bạn í hay xem doraemon mà hnay đổi món sang phim này , lúc đầu không chịu đâu mà lúc vào rạp xem xong rồi thì khen
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: đi xem phim với tâm thế không mong đợi gì lắm nhưng lại bất ngờ . cảnh quay đẹp , dàn diễn viên đóng đỉnh , nhập vai trừ em bé đóng hơi chán . nsut kim oanh thì vẫn chua ngoa như chị mây trong sóng ở đáy sông
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim khá ổn . có sự gay cấn trong phim . các chi tiết khá lôi cuốn , tuy nhiên nếu nội dung phim được mở rộng ra , truyền tải sâu sắc hơn sẽ thú vị hơn .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: chưa đủ wow , kịch bản bị dài dòng , hù nhiều và liên tục , khúc cao trago cảm xúc cũng được nhưng mà không đủ để cứu cả bộ phim . nhiều nhân vật xuất hiện làm loãng mạch phim .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: món ăn có quá nhiều gia vị . mỗi thứ một chút nên chưa thỏa mãn về nội dung lắm . điểm cộng là phần nhìn mãn nhãn với nhiều pha hành động giống đang coi phim hành động hollywood .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: diễn viên ai cũng lm tròn vai diễn của mình hết , rất tự nhiên , 10đ cho dàn diễn ạ
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim khá là hay , chủ yếu nói về tình cảm gia đình , cảm xúc phim cứ đan xen lẫn vui vẻ và man mác buồn . nói chung phim như vậy là quá tuyệt rồi . vui vẻ mà xem thôi ạ , đừng khắ khe quá .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: bộ phim đã mang lại cho mình nhiều cung bậc cảm xúc và những điều thiêng liêng về tình mẫu tử , giúp mình hiểu được rằng tình cảm đáng trân quý nhất trên cuộc đời này là tình yêu của mẹ dành cho những đứa con của mình ,
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay nha . khúc đầu phim hài cười tuột quần . khúc sau thì khóc như mưa . nội dung cũng ý nghĩa . đáng xem nha
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: cá nhân mình thấy phim rất hay đó ạ , series lật mặt mình xem chưa xót phần nào , với lật mặt 7 mình ấn tượng nhất bởi gia đình tư hậu , dễ thương , diễn rất đạt luôn , cười quá trời cười . cảm ơn các
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: giọng nói , ngữ điệu , lời văn hay . nhưng hình ảnh cứ dừng lặp lại , xem như thế quá khó chịu
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim rất hay , phim tình cảm gia đình , càng đến cuối càng thấy ý nghĩa , xúc động , gần hết phim mình còn khóc sướt mướt , rất đáng xem , trình tự phim cũng rất hợp lí
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: theo như cảm nhận của mình và bạn mình thì bộ phim này không hay và chán , cả rạp mình xem chauw tới 10 người và dường như họ rất chán về bộ phim , một bộ phim xem xong mình thấy rất chán , buồn ngủ , không
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim xem cũng tạm ổn , rạp megas lý chính thắng hơi nhỏ , nhân viên thì hơi tđ
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim làm từ hồi hộp này đến hồi hộp khác , phim rất ý nghĩa luunnn
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: hay , hù cũng cũng đó , nội dung plot twist khó đoán nha bạn tui khóc dữ lắm , mà tui thấy ch đủ chạm , chắc tuỳ cảm nhận á mấy boà , mà ost hay nha , bài nào cũng hay , diễn viên khỏi bàn diễn
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: hay thật sự sợ có cười có khóc có , đủ cung bậc cảm xúc khác nhau , cú twist khúc cuối shock kh ngậm đc mồm . ê mà hù cú nào là đứng tim cú đó nhen
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: từng xem bản truyền hình nên giờ xem tiếp bản điện ảnh , cũng có đọc qua giới thiệu phim và xem teaser nên cảm thấy phim hay như mong đợi , xứng đáng để mình ra rạp xem nhiều lần . cốt truyện , kịch bản hết sức hợp
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: bộ phim hành động đáng xem nhưng có 1 điểm trừ là phim thoại nhiều quá kiểu tác giả đã cố gắng đêm lại những cảnh phần trước để cho khán giả dễ hiểu nhưng mà khá dài dòng . .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim khá hay người phụ nữ mà k có chồng trụ cột đúng khổ thật
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim về đề tài gia đình , rất gần gũi với cuộc sống . tựa đề phim gây tò mò , 1 tác phẩm nghệ thuật sâu sắc , có tính nhân văn .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: cốt truyện nguyên tác của stephen king nên cốt truyện ổn , đa dạng
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: chỉ tiếc mợ 3 triều châu hơi ít cảnh chứ nhân vật cổ trấtttttt
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: tiếng nói chung thì cũng bình thường không có gì đặc biệt cả mà diễn suất của cô bé giống bà giúp việc khá là hay tuy nhiên , tính thực tế thì phim này chưa có thực tế lắm mọi người có thể xem cho vui nha còn đối
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: thật sự mà nói tôi rất thích cảnh trong phim , các cảnh về chợ nổi và miền sông nước . còn về diễn viên thì tôi thấy dù là bản điện ảnh hay truyền hình thì diễn rất đạt . còn về nội dung phim tôi không bình luận
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim bị cắt nhiều quá nên cảm giác bị cụt lủn . thiết lập nhân vật vợ chồng lĩnh mờ nhạt , người chồng ngoài khoe cơ bắp ra thì ko thấy gì ấn tượng . kết phim chưng hửng
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay , chưa từng xem bản hoạt hình , nhưng xem xong bản live này cũng hiểu đại khái câu chuyện xung quanh stitch . cốt truyện hay , nhân vật ok , kỹ xảo ổn áp , nhạc hay
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: buff ông chủ cho cố vô rùi cuối phim bị đám lính cho ăn hành
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: nếu nói về phim kinh dị phim này đủ kinh dị . cốt truyện có thay đổi , nhưng cũng tương tự . chỉ có khúc cuối nếu tấm sống lại thì hay hơn . nói chung là đáng xem . tấm và cám ai cũng xinh
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim vui nha mn ơi . ai muốn xem giải trí thì phim này best nhé . toàn diễn viên kì cựu thui
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim 10 ko có nhưng , đã xem 4 lần , rất xúc động , và hồi hợp từng giây
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: cốt truyện nhìn vào thì cũng dễ đoán , nhưng mình rất cảm động khi em bộ phim này , cảnh quay tình cha con khiến mình rớt nước mắt mọi người ạ . phim hay lắm nha , không chê chỗ nào hết mọi người nếu có dịp thì
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay , vui và ý nghĩa lắm luôn ạ . nhiều cảnh bất ngờ hấp dẫn chứ ko phải nội dung quen thuộc dễ đoán đâu . xem hơn 2 tiếng cười đã luôn á . nay mình xem trúng cinetour nữa nên 1010 lun . nhạc phim hay
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim siêu hay , nhiều tình tiết hấp dẫn bất ngờ , bản lồng tiếng dễ thương nhất là nhân vật anh cá mập do ca sĩ tăng phúc lồng tiếng
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay nha . . dàn cast nhức nhối , nội dung hay , khá nhiều ng chê nhưng đối vs mình 810 á . cực kì sợ ma k bh xem fim ma nhưng đọc đc 1 đoạn giải thích về lịch sử liên quan nên qđ đi xemm
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: dàn diễn viên thân quen , gần gũi và những ý nghĩa đằng sau .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim okela duyệt nên xem , khá hay phim hay , kĩ xảo hay , đỉnh , nhạc phim hay , kịch bản tốt , diễn viên biểu cảm xuất sắc , phim hay kĩ xảo tuyệt vời anh em k nên bỏ qua
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim đầu tư cảnh quay đẹp , diễn viên đẹp , nội dung nhẹ nhàng , kịch bản dễ chịu , riêng tui thích cái kết chỉ với anh quậy quậy nhoi nhoi cho cuộc đời có chút không khí trẻ trung
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim xem ổn , anh sú thì mình cảm nhận ổng cực kì tâm huyết trong mỗi dự án , phim có nhiều cảnh hài hước của anh sú và duy khánh , khánh duyên lắm mong sẽ có nhiều vai cho khánh ở tương lai , với lại sao
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: aisss mọi người ơi phim đáng tiền lắmm đi coi lẹ cho tui . phim hấp dẫn vl bom tấn riel luôn í tui giật đùng đùng luôn mà
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay lắm nha mọi người từ nhẹ nhàng , từ thân tới yêu xong lại cưới 1 tình yêu vun đắp cho người xem thấy chỉ cần có nhau thì luôn vui vẻ hạnh phúc , nói chung cái kết khác viên mãn mọi người nên xem thử nhé
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim tuyệt vời , điện ảnh hong kong vẫn là lựa chọn của tôi , nội dung phim hay , tình cảm và sâu sắt , diễn viên thần tượng gạo cội .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim ma mà cười chết với hường , thêm quả ông gào to nhất rặp nữa kaka . dv kim ngọc diễn hay vch , mà điểm trừ là điều hoà giọt ướt áo em huhu . nma phim hayy
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: hic phim coi đúng kiểu dark horror , sợ ghê , cốt truyện nhiều plot twist bất ngờ , cái vibes đạo diễn nhìn là biết chung với làng địa ngục và kẻ ăn hồn , vừa coi vừa rén , tạo hình nhân vật kì công và đáng sợ
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim có bối cảnh ấn tượng , góc quay đẹp , các cảnh hành động chân thật . gặp lại các diễn viên côe thiên lạc , quách phú thành , . . . rất mãn nhãn . các diễn viên trẻ cũng rất ấn tượng đặc biệt là tín
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: một bộ phim ý nghĩa về chủ đề gia đình , những cung bậc buồn vui lẫn lộn , dẫn cảm xúc liền mạch từ đầu đến cuối . với mình đây là bộ phim cô việt hương đóng mình thấy ấn tượng nhất . mạch chuyện gãy gọn ,
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: từ kịch bản diễn viên góc máy âm thanh thực sự vô cùng tốt luôn . lần đầu tiên mình xem 1 bộ phim mà cuốn tới nỗi không để ý thời gian trôi qua luôn á má ơi ta nói nó đã đầu óc thực sự
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: kịch bản của phim không rõ ràng , không rõ phim hướng tới cái gì , thông điệp gì , hay chỉ là phô bày trình độ làm phim hoạt hình của người việt nam mà thôi , thỉnh thoảng chèn vào mấy đoạn rap rất vô tri
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: review phim lật mặt 7 một điều ước của anh lý hải chắc chỉ chấm 710 thui vì không hợp gu của mình lắm thoại nhiều lúc hơi sến
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: thề là nó rất cuốn , coi không rời mắt được luôn á , phim này mà nói 200k vé tui thấy cũng xứng đáng lắm luôn á
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay ạ , có vui có buồn , dễ thương lắm luôn
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: ai đã từng xem bản truyền hình rồi mình nghĩ sẽ dễ hiểu cốt truyện của phim hơn . kịch bản mình thấy ổn , và là bước đệm an toàn cho sự trở lại của phần 2 trong thời gian sắp tới .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: kịch bản như kiểu một đứa trẻ 10t viết ra
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: anyways 7 , 510 hi vọng những thể loại phim như này vẫn sẽ được tiết tục phát triển
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: 10đ ko có nhưng 100đ luon đến cái nhạc nó cũng hay quá xuất sắc hình ảnh đẹp mắt quá nhìu bất ngờ và hài hước
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim rata hay và ý nghĩa đối với người dân việt nam . cảm ơn tất cả những diễn viên đã hoàn thành xuất sắc vai diễn của mình . thông qua bộ phim mà những người con việt nam thế hệ sau này mới thấm hiểu được những công
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim quá dở , xem mà buồn ngủ luôn á trời , phim quá dài dòng , quá nhạt , may đi với bạn nên phải ráng ngồi chứ đi xem 1 mình là bỏ về lúc giữa phim rồi
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: mình thấy phim cũng không quá tệ về mặt ý nghĩa , mình cũng hay xem các bộ phim về tâm lý tình cảm nên cảm giác phim cũng đáp ứng được phần nào về mặt lấy đi cảm xúc người xem . hôm mình đi là cinertour được chụp
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: giọng đợt này nghe chán quá với phim hơi nhạt hơn mọi năm , mà cũng ok phim dễ thương đáng xem
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: thật sự rất thất vọng một bộ phim không thể nào dở hơn nam 9 dính vào vòng lặp vô tận cho đến khi có cậu bé cứu vớt vẫn k thoát ra vòng lặp chính mình vẫn vô tâm với người khác như vòng lặp ban đầu quay góc
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim xứng đáng bỏ tiền ra rạp xem , cách tạo nút thắt và cách giải quyết hợp lý . nhiều người nhận xét là nhạc nhiều thì nhạc nhiều thiệt nhưng mà hayyyy mà . phim xứng đáng được ủng hộ nha
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phải nói rằng phim mưa đỏ là mọt bộ phim đáng để xem từng câu thoại từng hành động từng hình ảnh diễn biến trong bộ phim đều cho thấy những sự khắc nghiệt của chiến tranh cho thấy được những sự mất đi những đồng đội những người con
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: nhớ ngồi tới cuối để xem hết phim giải thích nha , phim hài nhma chưa đủ đô cũng bth . cái kết dễ đoán
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: hay nhưng để mà nói siêu phẩm thì chưa tới , phim hơi lê thê . ai thích thể loại chậm rãi thì ok chứ mình xem hơi buồn ngủ
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: đoạn đầu cười lõi trĩ nha , dần dần đến đoạn cuối là khóc cả thau nước . nói chung phim siu hay nhe mng mng đi coi nhớ cầm theo giấy nha anh tú siêu hài và đẹp traiiiiiiiiiiii , dàn diễn viên hài nói chung 10 điểm ko
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: miếng hài duyên dáng , phim nhẹ nhàng dễ xem , phần kết thì chưa ưng lâm
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: có khi là tệ nhất trong cả series
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: dàn diễn viên xuất sắc dàn diễn viên trẻ tuổi trong phim đã thể hiện xuất sắc vai diễn của mình , mang lại cảm giác chân thực và sâu sắc cho câu chuyện .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: nhạc phim cực kì hay , lồng ghép cải lương vào hợp lý
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: kịch bản chung của mấy phim kinh dị quái vật tất cả rất bình thường cho đến khi bác học điên xuất hiện
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay nha , siu hài lun , giọng lồng tiếng siu ổn áp , diễn tròn vai . rất ưng phim nha
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim được mạc văn khoa diễn hay hài , còn lại chán , nội dung phim thì rời rạc lủng củng , hù ma thì giả chân sử dụng hình thức tạo dựng giả nhiều , mấy khúc hù lãng xẹt , phim dở chán , mang tiếng kêu lấy
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: không kể đến việc lồng tiếng thì phim 10 điểm không có nhưng nha doraemon
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: một bộ phim rất ý nghĩa và tuyệt vời , viết về một nhóm người yếu thế trong xã hội mà ít khi được mọi người quan tâm đó là người cao tuổi . bộ phim khắc hoạ tâm lí của bà hai quá xuất sắc , là một người
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay kể về lịch sử chiến tranh việt nam . rất phù hợp cho các bạn trẻ tiếp cận lịch sử , học hỏi , mở mang kiến thức . rất đáng để ra rạp thưởng thức
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim do dàn dv gạo cội nên hay là bt , cốt truyện tuy khôg mới nhưng vẫn tạo cảm giác ly kì đúng ra cái kết là tìm ra cái đầu xong bà mẹ tự thú là hay nhất
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: hình ảnh , âm thanh chỉn chu . kết mở khá hợp lí . diễn xuất của lâm thanh mỹ tốt , rima thanh vy bthg hay bị nói là đơ thì giờ oke hơn nhiều chắc hợp vai tấm . đáng xem nha
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: mưa đỏ là một bộ phim chiến tranh đầy cảm xúc và hào hùng , tái hiện chân thực trận chiến tại quảng trị năm 1972 . dưới đây là một số đánh giá tốt về bộ phim này
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: các nhân vật phụ bị giết hơi đơn giản chắc do series có mỗi 8 tập
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: cảm ơn phê phim đã xem và review để mình không phải xem cái phim củ chuối này
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim rất hay xem mà chữa lành , học hỏi yêu thương , tại vì diễn viên đẹp , diễn hay , học giỏi và tài năng , tôi rất thích và người yêu tôi cũng vậy
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay lắm mọi người nên xem , lần đầu đi xem phim có diễn viên tới rạp
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim nhân văn , ý nghĩa mình đã cbi khăn giấy để được khóc , mình rất mít ướt nha , nhưng mà khóc được mỗi lúc gia đình hậu gặp chuyện thôi . cá nhân mình thấy thoại phim hơi khoa trương , nó không gần gũi với cuộc
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: cốt truyện đơn giản , nhưng cái cách phim khơi gợi sự bất lực con người trước cái ác là quá ám ảnh .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: nếu có meme cho cái bộ phim . này thì phải là meme con ngựa . 1 2 3 4 như rồng như hổ , đủ thứ khiến ng ta bàn tán và bùm 5 6 7 8 như 1 cục shit quăng vào mặt khán giả , nguyên tác
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: nội dung không có gì đặc biệt , nhưng animation diễn live của các group khá đẹp . cho 710 vì mình chỉ xem vì live , bốc secret rạp sẽ có nhiều người hát theo phim
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: nội dung phim k hề mới với câu chuyện chị dâu em chồng nhưng cảm giác nó đậm đà hơn nhưng phim khác , hài hước và cảm động có đủ trong phim . mặc dù đang tết nhưng t rất hài lòng khi ngồi khóc huhu trong rạp .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim không sợ lắm đâu , ý nghĩa muốn truyền tải luật nhân quả , trả nghiệp báo
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: tui cơ bản đã mau nước mắt dễ xúc động r mà còn đi coi phim này xong khóc thì thôi nhé luôn . bữa đó 2 vch đi coi tới mấy đoạn cảm động tui cứ ngồi khóc thút thít mà chồng tui im re . đến lúc hết
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay có dịp dẫn con cái đi xem quây quần gia đình là hợp lý vừa gắn hết bố mẹ với con cái vừa cho con khám phá nhiều thứ . phim hay ra tập nào cũng nên đi xem
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay , kịch bản chặt chẽ . quay đẹp , diễn xuất tròn trịa , nhạc cũng hay . bối cảnh quay đẹp lắm , việt nam mình đẹp dã mang dưới mây quay của đạo diễn họ vũ .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim xem rất hay , phản ánh rất chân thực cuộc sống chiến đấu khắc nghiệt nhưng rất anh dũng , kiên cường và đầy tình người của các thế hệ cha ông . cảm ơn đạo diễn bùi thạc chuyên và các dv cùng đoàn làm phim đã tạo
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: tuy nhiên phim có vài đoạn lồng tiếng nghe không được xuôi tai lắm , hụt mood .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay đỉnh chóp . hành động mãn nhãn . kết thúc serie như vậy là ổn rồi . kịch bản , diễn viên đều chắc chắn . là phim hành động đáng tiền , và cứng đáng xem lại lần nữa .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay cực lâu rồi mới được xem lại một bộ phim hong kong có hành động kịch tính , các màn đấu võ hay xuất sắc . lại được nghe các diễn viên nói bằng tiếng quảng đông tiếng mẹ đẻ của mình thì quá tuyệt . phim lại
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay chất lượng , đáng xem , tuyệt vời , siêu phẩm , phim hay chất lượng , đáng xem , tuyệt vời , siêu phẩm . phim hay chất lượng , đáng xem , tuyệt vời , siêu phẩm
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: tưởng chừng sẽ bỏ dở ở nửa đoạn phim nhưng có điều gì đó đã làm mình xem đến cuối cùng và sau đó phải lên mạng để tìm hiểu giải thích để hiểu nội dung phim
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: cảnh đẹp , màu phim đẹp , góc quay siu siu đẹp . thật ra khó có bản remake nào có thể vượt qua đc bản chính , đặc biệt là bản nổi tiếng như đất phương nam . nhưng với góc nhìn của những thế hệ trẻ như mình
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: đỉnk nha lâu r mới xem bộ phim kinh dị ma ám mà thấy giật mình và khá rùng rợn như phim này . p1 đỉnk thì p2 mình thấy đỉnk hơn . phim mạch nhanh k bị lòng vòng nhiều , có cái là phim có lúc hơi bị
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: điểm cộng là góc quay của đạo diễn rất cuốn nha , cách diễn của . . . xem thêm
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim thuộc thể loại chill chill nghe nhạc đồ á , nhạc phim hay cực nha , nghe rất bắt tai , cảm động . must try
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: chắc chưa đủ trải nghiệm nên coi phim cũng thấy bình thường , cuộc đời mai bị đẩy vào nghịch cảnh từ nhỏ hết bán lo cho mẹ nằm bv xong tự t , lớn lên thì cha báo cờ bạc từ 50tr lên 500tr , xong khúc cuối phim
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: một bộ phim mà mình phải coi lại tận hai lần , coi xong 3 ngày sau vẫn còn buồn . thương cho mai quá , cả sâu nữa vì ko có sự lựa chọn . đúng người sai thời điểm , họ đã rất yêu nhau nhưng cuộc đời
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: hmm xem mà muốn rớt tim ra ngoài , không kì vọng nhiều lắm nhưng xem ở mức ổn nhưng được cái nhạc phim hay
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: thấy mọi người chê cảnh sẽ cuối phim nma mình thấy ổn , vì lúc đó cả 2 đều không biết liệu sau khi địa đạo bị phát hiện và thêm mấy cuộc dội bom nữa thì liệu có còn sống trở ra hay không , nên tình cảm dồn
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay rất đáng xem từ p1 đến p2 này . trái p1 kết mở p2 này đúng nghĩa kết thúc đẹp cho cả gđ n9 . ma thật sự ko đáng sợ , cảnh hù có nhưng vs mình chưa đủ đô , vẫn như thể loại ma thái
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: sao thấy nhiều ng chê nhưng mình thấy phim ổn ạ . không phải phim ma hù doạ , nội dung phim có yếu tố chính trị và nghi thức tâm linh , hồi hộp và nhiều chi tiết thú vị , nam nữ chính đẹp điên , nên coi
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: phim hay nhaa , khung cảnh hiệu ứng phải nói là siêu siêu đẹp lun , mọi người nên xem .
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: mê cực . siêu thích luôn . nhạc hay phim mang thông điệp truyền tải phù hợp . miku dễ thương quá trời luôn rồi
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------
+TEXT: aisss mọi người ơi phim đáng tiền lắmm đi coi lẹ cho tui . phim hấp dẫn vl bom tấn riel luôn í tui giật đùng đùng luôn mà
+GOLD: []
+PRED: []
+EM=1.0000 | F1=1.0000
+------------------------------------------------------------

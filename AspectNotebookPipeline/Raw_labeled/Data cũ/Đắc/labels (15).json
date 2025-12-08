@@ -1,0 +1,222 @@
+[
+  {
+    "text": "Đi xem cùng người thân cho biết chứ không phải thể loại mình yêu thích , khá ghê . 7/10",
+    "labels": [
+      {
+        "role": "HOLDER",
+        "text": "mình",
+        "start": 56,
+        "end": 60
+      },
+      {
+        "role": "OPINION",
+        "text": "khá ghê",
+        "start": 73,
+        "end": 80
+      },
+      {
+        "role": "OPINION",
+        "text": "7/10",
+        "start": 83,
+        "end": 87
+      }
+    ]
+  },
+  {
+    "text": "Phim hơi nhàm! 1 tình tiết lặp đi lặp lại! Mình là người không kén lắm nhưng phim bình thường thật!",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "nhàm!",
+        "start": 9,
+        "end": 14
+      },
+      {
+        "role": "MODALITY",
+        "text": "hơi",
+        "start": 5,
+        "end": 8
+      },
+      {
+        "role": "ASPECT",
+        "text": "tình tiết",
+        "start": 17,
+        "end": 26,
+        "emotion": "disgust"
+      },
+      {
+        "role": "OPINION",
+        "text": "lặp đi lặp lại!",
+        "start": 27,
+        "end": 42
+      }
+    ]
+  },
+  {
+    "text": "phim thành công trong việc hù doạ người, xem mà sớn",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "thành công việc hù doạ",
+        "start": 5,
+        "end": 33
+      }
+    ]
+  },
+  {
+    "text": "Ai nhát như tui thỉ đừng đi coi nha. Phim dọa tui từ đầu tới cuối luôn. Cuối phim ms biết dc thì ra mình theo phim do diễn biến tâm lý hok bình thường của anh ck thui ak. Dc cái bài hát kết phim rất hay và cảm động",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "bài hát kết phim",
+        "start": 178,
+        "end": 194,
+        "emotion": "sadness"
+      },
+      {
+        "role": "OPINION",
+        "text": "hay",
+        "start": 199,
+        "end": 202
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm động",
+        "start": 206,
+        "end": 214
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 195,
+        "end": 198
+      }
+    ]
+  },
+  {
+    "text": "Không thể gọi là hài lòng mà thật sự sợ rạp thì đúng hơn tối thui ko thấy j hết, hình con me khá cơ bản hù cũng cơ bản ko có j quá bất ngờ.",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "hình con me",
+        "start": 81,
+        "end": 92,
+        "emotion": "disgust"
+      },
+      {
+        "role": "ASPECT",
+        "text": "hù",
+        "start": 104,
+        "end": 106,
+        "emotion": "disgust"
+      },
+      {
+        "role": "MODALITY",
+        "text": "cơ bản",
+        "start": 97,
+        "end": 103
+      },
+      {
+        "role": "MODALITY",
+        "text": "ko bất ngờ.",
+        "start": 119,
+        "end": 139
+      },
+      {
+        "role": "MODALITY",
+        "text": "quá",
+        "start": 127,
+        "end": 130
+      },
+      {
+        "role": "MODALITY",
+        "text": "khá",
+        "start": 93,
+        "end": 96
+      }
+    ]
+  },
+  {
+    "text": "Diễn xuất ấn tượng các diễn viên, đặc biệt là nhân vật thầy pháp và những người bị quỷ nhập, thể hiện cảm xúc rất tốt, góp phần tăng sự kịch tín",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "Diễn xuất",
+        "start": 0,
+        "end": 9,
+        "emotion": "optimism"
+      },
+      {
+        "role": "OPINION",
+        "text": "cảm xúc tốt,",
+        "start": 102,
+        "end": 118
+      },
+      {
+        "role": "MODALITY",
+        "text": "rất",
+        "start": 110,
+        "end": 113
+      }
+    ]
+  },
+  {
+    "text": "i chang phim ma da tui coi luôn vật dẫn là cộng dây cuối phim lại mất trí hỏng sợ cho lắm gán ngồi coi thì chơi đc 3 trận game nói chung là hỏng đi xem phim ma VN nữa chỉ hù bằng âm thanh",
+    "labels": [
+      {
+        "role": "ASPECT",
+        "text": "âm thanh",
+        "start": 179,
+        "end": 187,
+        "emotion": "fear"
+      },
+      {
+        "role": "OPINION",
+        "text": "hù",
+        "start": 171,
+        "end": 173
+      }
+    ]
+  },
+  {
+    "text": "Phim gì coi không hiểu thứ gì hết. Đoạn cuối là sao tâm thần à",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "không hiểu thứ gì hết.",
+        "start": 12,
+        "end": 34
+      },
+      {
+        "role": "ASPECT",
+        "text": "Đoạn cuối",
+        "start": 35,
+        "end": 44,
+        "emotion": "disgust"
+      }
+    ]
+  },
+  {
+    "text": "Phim ok nma kết lãng xẹt gây khó hiểu cho người xem",
+    "labels": [
+      {
+        "role": "OPINION",
+        "text": "ok",
+        "start": 5,
+        "end": 7
+      },
+      {
+        "role": "OPINION",
+        "text": "lãng xẹt",
+        "start": 16,
+        "end": 24
+      },
+      {
+        "role": "OPINION",
+        "text": "khó hiểu",
+        "start": 29,
+        "end": 37
+      }
+    ]
+  }
+]
